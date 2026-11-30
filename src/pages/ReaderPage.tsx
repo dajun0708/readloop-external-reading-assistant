@@ -20,8 +20,13 @@ interface SelectedWord {
 }
 
 export function ReaderPage({ articleId }: { articleId: string }) {
-  const { state, saveWord, updateReadingProgress, updateSettings } =
-    useAppState();
+  const {
+    state,
+    aiApiKey,
+    saveWord,
+    updateReadingProgress,
+    updateSettings,
+  } = useAppState();
   const article = state.articles.find((item) => item.id === articleId);
   const [progress, setProgress] = useState(article?.readingProgress ?? 0);
   const [selectedWord, setSelectedWord] = useState<SelectedWord | null>(null);
@@ -172,8 +177,14 @@ export function ReaderPage({ articleId }: { articleId: string }) {
 
       {selectedWord && (
         <WordCard
+          aiConfig={{
+            endpoint: state.settings.aiEndpoint,
+            model: state.settings.aiModel,
+            apiKey: aiApiKey,
+          }}
           contextSentence={selectedWord.sentence}
           existingWord={existingWord}
+          key={selectedWord.term}
           onClose={() => setSelectedWord(null)}
           onSave={() =>
             saveWord(selectedWord.term, selectedWord.sentence, article)

@@ -14,6 +14,8 @@ export type AddArticleResult =
 
 export interface AppStateContextValue {
   state: AppState;
+  aiApiKey: string;
+  setAiApiKey: (value: string) => void;
   addArticle: (input: ArticleInput) => AddArticleResult;
   addSampleArticle: (article: Article) => AddArticleResult;
   saveWord: (

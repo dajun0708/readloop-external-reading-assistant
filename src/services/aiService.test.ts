@@ -1,0 +1,86 @@
+import { describe, expect, it, vi } from "vitest";
+import { requestAiExplanation } from "./aiService";
+
+const config = {
+  endpoint: "https://api.example.com/v1/chat/completions",
+  model: "demo-model",
+  apiKey: "session-key",
+};
+
+describe("aiService", () => {
+  it("sends a minimal contextual word request and parses the answer", async () => {
+    const fetchMock = vi.fn<typeof fetch>(async () =>
+      new Response(
+        JSON.stringify({
+          choices: [
+            {
+              message: {
+                content: "这里的 deliberate 表示“有意识的”。",
+              },
+            },
+          ],
+        }),
+        { status: 200, headers: { "Content-Type": "application/json" } },
+      ),
+    );
+
+    const answer = await requestAiExplanation(
+      {
+        kind: "word",
+        term: "deliberate",
+        sentence: "Deliberate practice requires attention.",
+      },
+      config,
+      fetchMock,
+    );
+
+    expect(answer).toBe("这里的 deliberate 表示“有意识的”。");
+    const request = fetchMock.mock.calls[0];
+    expect(request[0]).toBe(config.endpoint);
+    expect(JSON.parse(String(request[1]?.body))).toMatchObject({
+      model: "demo-model",
+      messages: [
+        { role: "system" },
+        {
+          role: "user",
+          content: expect.stringContaining(
+            "Deliberate practice requires attention.",
+          ),
+        },
+      ],
+    });
+    expect(request[1]?.headers).toMatchObject({
+      Authorization: "Bearer session-key",
+    });
+  });
+
+  it("rejects missing configuration before making a request", async () => {
+    const fetchMock = vi.fn<typeof fetch>();
+
+    await expect(
+      requestAiExplanation(
+        {
+          kind: "sentence",
+          sentence: "A rather complex sentence.",
+        },
+        { endpoint: "", model: "", apiKey: "" },
+        fetchMock,
+      ),
+    ).rejects.toThrow("请先在设置中填写 AI 接口、模型和 API Key");
+    expect(fetchMock).not.toHaveBeenCalled();
+  });
+
+  it("returns a readable error for an unauthorized response", async () => {
+    const fetchMock = vi.fn<typeof fetch>(
+      async () => new Response("", { status: 401 }),
+    );
+
+    await expect(
+      requestAiExplanation(
+        { kind: "sentence", sentence: "A sentence." },
+        config,
+        fetchMock,
+      ),
+    ).rejects.toThrow("AI 服务拒绝了本次请求，请检查接口和密钥");
+  });
+});

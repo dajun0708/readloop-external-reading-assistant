@@ -174,6 +174,7 @@ try {
       location: window.location.hash,
       selectedWord: document.querySelector('.word-drawer h2')?.innerText ?? null,
       saveButton: document.querySelector('.word-save-button')?.textContent ?? null,
+      aiFeedback: document.querySelector('.ai-feedback')?.textContent ?? null,
       reviewWord: document.querySelector('.review-card h2')?.innerText ?? null,
       reviewCounter: document.querySelector('.review-counter')?.innerText ?? null,
       reviewComplete: document.querySelector('.review-complete h2')?.innerText ?? null,

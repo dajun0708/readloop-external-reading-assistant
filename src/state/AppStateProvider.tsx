@@ -40,6 +40,7 @@ import {
 
 export function AppStateProvider({ children }: { children: ReactNode }) {
   const [state, setState] = useState<AppState>(() => loadState());
+  const [aiApiKey, setAiApiKey] = useState("");
 
   useEffect(() => {
     saveState(state);
@@ -170,6 +171,8 @@ export function AppStateProvider({ children }: { children: ReactNode }) {
   const value = useMemo(
     () => ({
       state,
+      aiApiKey,
+      setAiApiKey,
       addArticle,
       addSampleArticle,
       saveWord,
@@ -183,6 +186,7 @@ export function AppStateProvider({ children }: { children: ReactNode }) {
     }),
     [
       state,
+      aiApiKey,
       addArticle,
       addSampleArticle,
       saveWord,

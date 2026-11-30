@@ -5,8 +5,13 @@ import { downloadStateExport } from "../services/exportService";
 import { useAppState } from "../state/useAppState";
 
 export function SettingsPage() {
-  const { state, clearAllData, updateSettings } = useAppState();
-  const [aiKey, setAiKey] = useState("");
+  const {
+    state,
+    aiApiKey,
+    clearAllData,
+    setAiApiKey,
+    updateSettings,
+  } = useAppState();
   const [isConfirmingReset, setIsConfirmingReset] = useState(false);
 
   return (
@@ -107,10 +112,10 @@ export function SettingsPage() {
             <span>API Key（仅当前页面）</span>
             <input
               autoComplete="off"
-              onChange={(event) => setAiKey(event.target.value)}
+              onChange={(event) => setAiApiKey(event.target.value)}
               placeholder="不会保存到 localStorage"
               type="password"
-              value={aiKey}
+              value={aiApiKey}
             />
           </label>
         </div>

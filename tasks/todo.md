@@ -42,13 +42,13 @@
 
 - [x] Task 8: Build the home dashboard and calendar.
 - [x] Task 9: Add settings, privacy, and data controls.
-- [ ] Task 10: Add optional AI context and sentence analysis.
+- [x] Task 10: Add optional AI context and sentence analysis.
 
 ## Checkpoint: Product Experience
 
-- [ ] All primary pages are complete and responsive.
-- [ ] AI-unconfigured mode remains fully usable.
-- [ ] Tests and build pass.
+- [x] All primary pages are complete and responsive.
+- [x] AI-unconfigured mode remains fully usable.
+- [x] Tests and build pass.
 
 ## Phase 4: Submission Readiness
 

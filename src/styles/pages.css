@@ -1133,7 +1133,7 @@
 
 .word-save-button {
   width: 100%;
-  margin-top: var(--space-3);
+  grid-column: 1 / -1;
 }
 
 .word-save-button:disabled {
@@ -1141,6 +1141,46 @@
   background: var(--color-accent-soft);
   border-color: transparent;
   cursor: default;
+}
+
+.word-actions {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--space-2);
+  margin-top: var(--space-3);
+}
+
+.word-actions .button {
+  min-height: 2.4rem;
+  padding: var(--space-2) var(--space-3);
+  font-size: 0.76rem;
+}
+
+.ai-feedback {
+  margin: var(--space-3) 0 0;
+}
+
+.ai-answer {
+  margin-top: var(--space-3);
+  padding: var(--space-3);
+  color: var(--color-ink);
+  background: var(--color-accent-soft);
+  border-radius: var(--radius-sm);
+}
+
+.ai-answer strong {
+  font-size: 0.78rem;
+}
+
+.ai-answer p {
+  margin: var(--space-2) 0;
+  font-size: 0.84rem;
+  line-height: 1.65;
+}
+
+.ai-answer small {
+  color: var(--color-ink-soft);
+  font-size: 0.7rem;
 }
 
 .placeholder-page {
