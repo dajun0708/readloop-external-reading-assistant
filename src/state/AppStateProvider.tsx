@@ -13,6 +13,10 @@ import {
 } from "../services/articleService";
 import { loadState, saveState } from "../services/storage";
 import {
+  buildWordEntry,
+  upsertWordEntry,
+} from "../services/vocabularyService";
+import {
   AppStateContext,
   type AddArticleResult,
 } from "./appStateContext";
@@ -61,6 +65,21 @@ export function AppStateProvider({ children }: { children: ReactNode }) {
     [state.articles],
   );
 
+  const saveWord = useCallback(
+    (term: string, contextSentence: string, article: Article) => {
+      const incoming = buildWordEntry({ term, contextSentence, article });
+      const result = upsertWordEntry(state.words, incoming);
+
+      setState((current) => ({
+        ...current,
+        words: result.words,
+      }));
+
+      return result.word;
+    },
+    [state.words],
+  );
+
   const openArticle = useCallback((articleId: string) => {
     setState((current) => ({
       ...current,
@@ -103,6 +122,7 @@ export function AppStateProvider({ children }: { children: ReactNode }) {
       state,
       addArticle,
       addSampleArticle,
+      saveWord,
       openArticle,
       updateReadingProgress,
       updateSettings,
@@ -112,6 +132,7 @@ export function AppStateProvider({ children }: { children: ReactNode }) {
       state,
       addArticle,
       addSampleArticle,
+      saveWord,
       openArticle,
       updateReadingProgress,
       updateSettings,

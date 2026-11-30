@@ -1,5 +1,6 @@
 import { useEffect, useRef, useState } from "react";
 import { ReaderToolbar } from "../components/ReaderToolbar";
+import { WordCard } from "../components/WordCard";
 import { navigate } from "../hooks/useHashRoute";
 import {
   calculateReadingProgress,
@@ -11,6 +12,7 @@ import {
   splitParagraphsWithOffset,
   tokenizeEnglishText,
 } from "../utils/text";
+import { normalizeWord } from "../services/vocabularyService";
 
 interface SelectedWord {
   term: string;
@@ -18,7 +20,8 @@ interface SelectedWord {
 }
 
 export function ReaderPage({ articleId }: { articleId: string }) {
-  const { state, updateReadingProgress, updateSettings } = useAppState();
+  const { state, saveWord, updateReadingProgress, updateSettings } =
+    useAppState();
   const article = state.articles.find((item) => item.id === articleId);
   const [progress, setProgress] = useState(article?.readingProgress ?? 0);
   const [selectedWord, setSelectedWord] = useState<SelectedWord | null>(null);
@@ -95,6 +98,11 @@ export function ReaderPage({ articleId }: { articleId: string }) {
   }
 
   const paragraphs = splitParagraphsWithOffset(article.body);
+  const existingWord = selectedWord
+    ? state.words.find(
+        (word) => word.normalizedTerm === normalizeWord(selectedWord.term),
+      )
+    : undefined;
 
   return (
     <main
@@ -163,27 +171,15 @@ export function ReaderPage({ articleId }: { articleId: string }) {
       </article>
 
       {selectedWord && (
-        <aside
-          aria-label={`单词 ${selectedWord.term}`}
-          className="word-drawer"
-        >
-          <div>
-            <p className="eyebrow">SELECTED WORD</p>
-            <h2>{selectedWord.term}</h2>
-            <blockquote>{selectedWord.sentence}</blockquote>
-            <p className="word-drawer-note">
-              基础释义和生词保存将在下一个功能切片中接入。
-            </p>
-          </div>
-          <button
-            aria-label="关闭单词卡片"
-            className="icon-button"
-            onClick={() => setSelectedWord(null)}
-            type="button"
-          >
-            ×
-          </button>
-        </aside>
+        <WordCard
+          contextSentence={selectedWord.sentence}
+          existingWord={existingWord}
+          onClose={() => setSelectedWord(null)}
+          onSave={() =>
+            saveWord(selectedWord.term, selectedWord.sentence, article)
+          }
+          term={selectedWord.term}
+        />
       )}
     </main>
   );

@@ -11,7 +11,8 @@ const width = Number(process.env.VIEWPORT_WIDTH ?? 390);
 const height = Number(process.env.VIEWPORT_HEIGHT ?? 844);
 const clickText = process.env.CLICK_TEXT ?? "";
 const clickTextAfter = process.env.CLICK_TEXT_AFTER ?? "";
-const clickTexts = [clickText, clickTextAfter].filter(Boolean);
+const clickTextAfter2 = process.env.CLICK_TEXT_AFTER_2 ?? "";
+const clickTexts = [clickText, clickTextAfter, clickTextAfter2].filter(Boolean);
 const screenshotName =
   process.env.SCREENSHOT_NAME ?? `home-${width}x${height}.png`;
 const debugPort = 9300 + Math.floor(Math.random() * 400);
@@ -161,7 +162,9 @@ try {
       status: document.querySelector('[role="status"]')?.innerText,
       location: window.location.hash,
       selectedWord: document.querySelector('.word-drawer h2')?.innerText ?? null,
-      persistedArticles: JSON.parse(localStorage.getItem("readloop:state:v1") || "{}")?.articles?.length ?? 0
+      saveButton: document.querySelector('.word-save-button')?.textContent ?? null,
+      persistedArticles: JSON.parse(localStorage.getItem("readloop:state:v1") || "{}")?.articles?.length ?? 0,
+      persistedWords: JSON.parse(localStorage.getItem("readloop:state:v1") || "{}")?.words?.length ?? 0
     })`,
     returnByValue: true,
   });
