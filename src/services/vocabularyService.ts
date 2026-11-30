@@ -1,5 +1,5 @@
 import { demoLexicon, type LexiconEntry } from "../data/demoLexicon";
-import type { Article, WordEntry } from "../domain/types";
+import type { Article, Mastery, WordEntry } from "../domain/types";
 
 interface BuildWordInput {
   term: string;
@@ -94,4 +94,39 @@ export function upsertWordEntry(
     word: updated,
     isNew: false,
   };
+}
+
+export function filterVocabulary(
+  words: WordEntry[],
+  query: string,
+  mastery: Mastery | "all",
+): WordEntry[] {
+  const normalizedQuery = query.trim().toLocaleLowerCase();
+
+  return words.filter((word) => {
+    const matchesMastery = mastery === "all" || word.mastery === mastery;
+    const matchesQuery =
+      !normalizedQuery ||
+      word.term.toLocaleLowerCase().includes(normalizedQuery) ||
+      word.meaning.toLocaleLowerCase().includes(normalizedQuery);
+
+    return matchesMastery && matchesQuery;
+  });
+}
+
+export function updateWordMastery(
+  words: WordEntry[],
+  wordId: string,
+  mastery: Mastery,
+): WordEntry[] {
+  return words.map((word) =>
+    word.id === wordId ? { ...word, mastery } : word,
+  );
+}
+
+export function deleteWordEntry(
+  words: WordEntry[],
+  wordId: string,
+): WordEntry[] {
+  return words.filter((word) => word.id !== wordId);
 }

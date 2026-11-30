@@ -3,6 +3,7 @@ import type {
   AppSettings,
   AppState,
   Article,
+  Mastery,
   WordEntry,
 } from "../domain/types";
 import type { ArticleInput } from "../services/articleService";
@@ -20,6 +21,8 @@ export interface AppStateContextValue {
     contextSentence: string,
     article: Article,
   ) => WordEntry;
+  updateWordMastery: (wordId: string, mastery: Mastery) => void;
+  deleteWord: (wordId: string) => void;
   openArticle: (articleId: string) => void;
   updateReadingProgress: (articleId: string, progress: number) => void;
   updateSettings: (settings: Partial<AppSettings>) => void;

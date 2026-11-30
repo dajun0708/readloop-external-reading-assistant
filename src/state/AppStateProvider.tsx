@@ -5,7 +5,12 @@ import {
   useState,
   type ReactNode,
 } from "react";
-import type { AppSettings, AppState, Article } from "../domain/types";
+import type {
+  AppSettings,
+  AppState,
+  Article,
+  Mastery,
+} from "../domain/types";
 import {
   buildArticle,
   type ArticleInput,
@@ -14,6 +19,8 @@ import {
 import { loadState, saveState } from "../services/storage";
 import {
   buildWordEntry,
+  deleteWordEntry,
+  updateWordMastery as updateWordMasteryValue,
   upsertWordEntry,
 } from "../services/vocabularyService";
 import {
@@ -80,6 +87,23 @@ export function AppStateProvider({ children }: { children: ReactNode }) {
     [state.words],
   );
 
+  const updateWordMastery = useCallback(
+    (wordId: string, mastery: Mastery) => {
+      setState((current) => ({
+        ...current,
+        words: updateWordMasteryValue(current.words, wordId, mastery),
+      }));
+    },
+    [],
+  );
+
+  const deleteWord = useCallback((wordId: string) => {
+    setState((current) => ({
+      ...current,
+      words: deleteWordEntry(current.words, wordId),
+    }));
+  }, []);
+
   const openArticle = useCallback((articleId: string) => {
     setState((current) => ({
       ...current,
@@ -123,6 +147,8 @@ export function AppStateProvider({ children }: { children: ReactNode }) {
       addArticle,
       addSampleArticle,
       saveWord,
+      updateWordMastery,
+      deleteWord,
       openArticle,
       updateReadingProgress,
       updateSettings,
@@ -133,6 +159,8 @@ export function AppStateProvider({ children }: { children: ReactNode }) {
       addArticle,
       addSampleArticle,
       saveWord,
+      updateWordMastery,
+      deleteWord,
       openArticle,
       updateReadingProgress,
       updateSettings,

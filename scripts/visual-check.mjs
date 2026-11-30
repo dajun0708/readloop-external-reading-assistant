@@ -12,7 +12,13 @@ const height = Number(process.env.VIEWPORT_HEIGHT ?? 844);
 const clickText = process.env.CLICK_TEXT ?? "";
 const clickTextAfter = process.env.CLICK_TEXT_AFTER ?? "";
 const clickTextAfter2 = process.env.CLICK_TEXT_AFTER_2 ?? "";
-const clickTexts = [clickText, clickTextAfter, clickTextAfter2].filter(Boolean);
+const clickTextAfter3 = process.env.CLICK_TEXT_AFTER_3 ?? "";
+const clickTexts = [
+  clickText,
+  clickTextAfter,
+  clickTextAfter2,
+  clickTextAfter3,
+].filter(Boolean);
 const screenshotName =
   process.env.SCREENSHOT_NAME ?? `home-${width}x${height}.png`;
 const debugPort = 9300 + Math.floor(Math.random() * 400);

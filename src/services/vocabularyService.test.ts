@@ -2,8 +2,11 @@ import { describe, expect, it } from "vitest";
 import type { Article, WordEntry } from "../domain/types";
 import {
   buildWordEntry,
+  deleteWordEntry,
+  filterVocabulary,
   lookupLexicon,
   normalizeWord,
+  updateWordMastery,
   upsertWordEntry,
 } from "./vocabularyService";
 import { demoLexicon } from "../data/demoLexicon";
@@ -85,5 +88,35 @@ describe("vocabularyService", () => {
       contextSentence: "A new deliberate sentence.",
       articleTitle: "A new article",
     });
+  });
+
+  it("filters by search text and mastery together", () => {
+    const secondWord: WordEntry = {
+      ...existingWord,
+      id: "word-2",
+      term: "attention",
+      normalizedTerm: "attention",
+      meaning: "注意力",
+      mastery: "unknown",
+    };
+
+    expect(
+      filterVocabulary([existingWord, secondWord], "atten", "unknown"),
+    ).toEqual([secondWord]);
+    expect(filterVocabulary([existingWord, secondWord], "", "all")).toEqual([
+      existingWord,
+      secondWord,
+    ]);
+  });
+
+  it("updates mastery and removes a word by id", () => {
+    const updated = updateWordMastery(
+      [existingWord],
+      existingWord.id,
+      "fuzzy",
+    );
+    expect(updated[0].mastery).toBe("fuzzy");
+
+    expect(deleteWordEntry(updated, existingWord.id)).toEqual([]);
   });
 });

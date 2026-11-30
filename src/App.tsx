@@ -4,6 +4,7 @@ import { HomePage } from "./pages/HomePage";
 import { LibraryPage } from "./pages/LibraryPage";
 import { PlaceholderPage } from "./pages/PlaceholderPage";
 import { ReaderPage } from "./pages/ReaderPage";
+import { VocabularyPage } from "./pages/VocabularyPage";
 import { AppStateProvider } from "./state/AppStateProvider";
 import "./styles/app.css";
 import "./styles/layout.css";
@@ -27,13 +28,7 @@ function RoutedApp() {
     }
 
     if (page === "vocabulary") {
-      return (
-        <PlaceholderPage
-          eyebrow="VOCABULARY"
-          title="生词本正在准备"
-          description="下一步会把阅读时收藏的词汇、原句和掌握度放进这里。"
-        />
-      );
+      return <VocabularyPage />;
     }
 
     if (page === "review") {
