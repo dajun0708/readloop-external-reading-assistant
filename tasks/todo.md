@@ -15,7 +15,7 @@
 
 ## Phase 1: Foundation
 
-- [ ] Task 1: Initialize the quality-gated application shell.
+- [x] Task 1: Initialize the quality-gated application shell.
 - [ ] Task 2: Implement domain models and local persistence.
 
 ## Checkpoint: Foundation

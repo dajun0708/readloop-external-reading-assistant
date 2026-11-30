@@ -1,0 +1,167 @@
+import { spawn } from "node:child_process";
+import { mkdir, writeFile } from "node:fs/promises";
+import { tmpdir } from "node:os";
+import path from "node:path";
+
+const edgePath =
+  process.env.EDGE_PATH ??
+  "C:\\Program Files (x86)\\Microsoft\\Edge\\Application\\msedge.exe";
+const appUrl = process.env.APP_URL ?? "http://127.0.0.1:5173/";
+const width = Number(process.env.VIEWPORT_WIDTH ?? 390);
+const height = Number(process.env.VIEWPORT_HEIGHT ?? 844);
+const debugPort = 9300 + Math.floor(Math.random() * 400);
+const profileDir = path.join(
+  tmpdir(),
+  `readloop-visual-check-${process.pid}-${Date.now()}`,
+);
+
+const browser = spawn(
+  edgePath,
+  [
+    "--headless=new",
+    "--disable-gpu",
+    "--hide-scrollbars",
+    "--no-first-run",
+    `--remote-debugging-port=${debugPort}`,
+    `--user-data-dir=${profileDir}`,
+    "about:blank",
+  ],
+  { stdio: "ignore", windowsHide: true },
+);
+
+const sleep = (milliseconds) =>
+  new Promise((resolve) => setTimeout(resolve, milliseconds));
+
+async function waitForDebugTarget() {
+  for (let attempt = 0; attempt < 50; attempt += 1) {
+    try {
+      const response = await fetch(
+        `http://127.0.0.1:${debugPort}/json/new`,
+        { method: "PUT" },
+      );
+
+      if (response.ok) {
+        return response.json();
+      }
+    } catch {
+      // Edge is still starting.
+    }
+
+    await sleep(100);
+  }
+
+  throw new Error("Edge DevTools endpoint did not become ready.");
+}
+
+function connect(webSocketUrl) {
+  return new Promise((resolve, reject) => {
+    const socket = new WebSocket(webSocketUrl);
+    const pending = new Map();
+    let requestId = 0;
+
+    socket.addEventListener("open", () => {
+      resolve({
+        send(method, params = {}) {
+          requestId += 1;
+          const id = requestId;
+
+          return new Promise((requestResolve, requestReject) => {
+            pending.set(id, { resolve: requestResolve, reject: requestReject });
+            socket.send(JSON.stringify({ id, method, params }));
+          });
+        },
+        close() {
+          socket.close();
+        },
+      });
+    });
+
+    socket.addEventListener("message", (event) => {
+      const message = JSON.parse(event.data.toString());
+      const callback = pending.get(message.id);
+
+      if (!callback) {
+        return;
+      }
+
+      pending.delete(message.id);
+      if (message.error) {
+        callback.reject(new Error(message.error.message));
+      } else {
+        callback.resolve(message.result);
+      }
+    });
+
+    socket.addEventListener("error", () => {
+      reject(new Error("Could not connect to Edge DevTools."));
+    });
+  });
+}
+
+async function waitForApp(client) {
+  for (let attempt = 0; attempt < 50; attempt += 1) {
+    const result = await client.send("Runtime.evaluate", {
+      expression:
+        "document.readyState === 'complete' && Boolean(document.querySelector('.app-shell'))",
+      returnByValue: true,
+    });
+
+    if (result.result.value === true) {
+      return;
+    }
+
+    await sleep(100);
+  }
+
+  throw new Error("Application did not render in the browser.");
+}
+
+let client;
+
+try {
+  const target = await waitForDebugTarget();
+  client = await connect(target.webSocketDebuggerUrl);
+  await client.send("Page.enable");
+  await client.send("Runtime.enable");
+  await client.send("Emulation.setDeviceMetricsOverride", {
+    width,
+    height,
+    deviceScaleFactor: 1,
+    mobile: true,
+  });
+  await client.send("Page.navigate", { url: appUrl });
+  await waitForApp(client);
+
+  const metrics = await client.send("Runtime.evaluate", {
+    expression: `JSON.stringify({
+      viewportWidth: window.innerWidth,
+      documentWidth: document.documentElement.scrollWidth,
+      bodyWidth: document.body.scrollWidth,
+      hasOverflow: document.documentElement.scrollWidth > window.innerWidth,
+      heading: document.querySelector("h1")?.innerText,
+      status: document.querySelector('[role="status"]')?.innerText
+    })`,
+    returnByValue: true,
+  });
+
+  await mkdir("artifacts", { recursive: true });
+  const screenshot = await client.send("Page.captureScreenshot", {
+    format: "png",
+    fromSurface: true,
+  });
+  const screenshotPath = path.resolve(
+    "artifacts",
+    `home-${width}x${height}.png`,
+  );
+  await writeFile(screenshotPath, Buffer.from(screenshot.data, "base64"));
+
+  const parsedMetrics = JSON.parse(metrics.result.value);
+  console.log(JSON.stringify({ ...parsedMetrics, screenshotPath }, null, 2));
+
+  if (parsedMetrics.hasOverflow) {
+    process.exitCode = 1;
+  }
+} finally {
+  client?.close();
+  browser.kill();
+}

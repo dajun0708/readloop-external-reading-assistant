@@ -1,0 +1,32 @@
+:root {
+  color-scheme: light;
+  font-family:
+    Inter, "Noto Sans SC", "Microsoft YaHei", system-ui, sans-serif;
+  --font-reading: Georgia, "Noto Serif SC", "Songti SC", serif;
+  --color-canvas: #f5f1e8;
+  --color-surface: #fffdf8;
+  --color-surface-strong: #efe9dd;
+  --color-ink: #173e3e;
+  --color-ink-soft: #526461;
+  --color-accent: #1f6b61;
+  --color-accent-strong: #154c46;
+  --color-accent-soft: #dcebe4;
+  --color-warm: #d29a45;
+  --color-warm-soft: #f4e4c8;
+  --color-border: #d8d2c5;
+  --color-danger: #a44236;
+  --radius-sm: 8px;
+  --radius-md: 14px;
+  --radius-lg: 24px;
+  --shadow-soft: 0 18px 50px rgb(29 63 58 / 10%);
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.25rem;
+  --space-6: 1.5rem;
+  --space-8: 2rem;
+  --space-10: 2.5rem;
+  --space-12: 3rem;
+  --space-16: 4rem;
+}
