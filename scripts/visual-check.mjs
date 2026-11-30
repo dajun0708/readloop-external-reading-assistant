@@ -13,12 +13,11 @@ const clickText = process.env.CLICK_TEXT ?? "";
 const clickTextAfter = process.env.CLICK_TEXT_AFTER ?? "";
 const clickTextAfter2 = process.env.CLICK_TEXT_AFTER_2 ?? "";
 const clickTextAfter3 = process.env.CLICK_TEXT_AFTER_3 ?? "";
-const clickTexts = [
-  clickText,
-  clickTextAfter,
-  clickTextAfter2,
-  clickTextAfter3,
-].filter(Boolean);
+const clickTexts = process.env.CLICK_TEXTS
+  ? process.env.CLICK_TEXTS.split("|||").filter(Boolean)
+  : [clickText, clickTextAfter, clickTextAfter2, clickTextAfter3].filter(
+      Boolean,
+    );
 const screenshotName =
   process.env.SCREENSHOT_NAME ?? `home-${width}x${height}.png`;
 const debugPort = 9300 + Math.floor(Math.random() * 400);
@@ -158,6 +157,12 @@ try {
     await sleep(400);
   }
 
+  if (process.env.RELOAD_AFTER_CLICKS === "true") {
+    await client.send("Page.reload");
+    await waitForApp(client);
+    await sleep(250);
+  }
+
   const metrics = await client.send("Runtime.evaluate", {
     expression: `JSON.stringify({
       viewportWidth: window.innerWidth,
@@ -169,8 +174,12 @@ try {
       location: window.location.hash,
       selectedWord: document.querySelector('.word-drawer h2')?.innerText ?? null,
       saveButton: document.querySelector('.word-save-button')?.textContent ?? null,
+      reviewWord: document.querySelector('.review-card h2')?.innerText ?? null,
+      reviewCounter: document.querySelector('.review-counter')?.innerText ?? null,
+      reviewComplete: document.querySelector('.review-complete h2')?.innerText ?? null,
       persistedArticles: JSON.parse(localStorage.getItem("readloop:state:v1") || "{}")?.articles?.length ?? 0,
-      persistedWords: JSON.parse(localStorage.getItem("readloop:state:v1") || "{}")?.words?.length ?? 0
+      persistedWords: JSON.parse(localStorage.getItem("readloop:state:v1") || "{}")?.words?.length ?? 0,
+      todayReviews: JSON.parse(localStorage.getItem("readloop:state:v1") || "{}")?.records?.[0]?.reviewedWordCount ?? 0
     })`,
     returnByValue: true,
   });

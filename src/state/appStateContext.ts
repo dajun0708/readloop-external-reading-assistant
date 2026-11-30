@@ -23,6 +23,7 @@ export interface AppStateContextValue {
   ) => WordEntry;
   updateWordMastery: (wordId: string, mastery: Mastery) => void;
   deleteWord: (wordId: string) => void;
+  reviewWord: (wordId: string, mastery: Mastery) => void;
   openArticle: (articleId: string) => void;
   updateReadingProgress: (articleId: string, progress: number) => void;
   updateSettings: (settings: Partial<AppSettings>) => void;

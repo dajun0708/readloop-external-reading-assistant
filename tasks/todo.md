@@ -30,13 +30,13 @@
 - [x] Task 4: Build the mobile-first reader.
 - [x] Task 5: Add word lookup and vocabulary capture.
 - [x] Task 6: Build vocabulary management.
-- [ ] Task 7: Implement review scheduling and review session.
+- [x] Task 7: Implement review scheduling and review session.
 
 ## Checkpoint: Core Loop
 
-- [ ] Complete import-to-review flow works in a browser.
-- [ ] Reload preserves the complete learning state.
-- [ ] Tests and build pass.
+- [x] Complete import-to-review flow works in a browser.
+- [x] Reload preserves the complete learning state.
+- [x] Tests and build pass.
 
 ## Phase 3: Product Experience
 

@@ -4,6 +4,7 @@ import { HomePage } from "./pages/HomePage";
 import { LibraryPage } from "./pages/LibraryPage";
 import { PlaceholderPage } from "./pages/PlaceholderPage";
 import { ReaderPage } from "./pages/ReaderPage";
+import { ReviewPage } from "./pages/ReviewPage";
 import { VocabularyPage } from "./pages/VocabularyPage";
 import { AppStateProvider } from "./state/AppStateProvider";
 import "./styles/app.css";
@@ -32,13 +33,7 @@ function RoutedApp() {
     }
 
     if (page === "review") {
-      return (
-        <PlaceholderPage
-          eyebrow="REVIEW"
-          title="今日复习正在准备"
-          description="完成生词本之后，这里会按到期时间生成复习队列。"
-        />
-      );
+      return <ReviewPage />;
     }
 
     if (page === "settings") {

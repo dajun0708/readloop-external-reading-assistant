@@ -24,6 +24,10 @@ import {
   upsertWordEntry,
 } from "../services/vocabularyService";
 import {
+  applyReviewResult,
+  recordReviewCompletion,
+} from "../services/reviewService";
+import {
   AppStateContext,
   type AddArticleResult,
 } from "./appStateContext";
@@ -104,6 +108,19 @@ export function AppStateProvider({ children }: { children: ReactNode }) {
     }));
   }, []);
 
+  const reviewWord = useCallback((wordId: string, mastery: Mastery) => {
+    const now = new Date();
+    setState((current) => ({
+      ...current,
+      words: current.words.map((word) =>
+        word.id === wordId
+          ? applyReviewResult(word, mastery, now)
+          : word,
+      ),
+      records: recordReviewCompletion(current.records, now),
+    }));
+  }, []);
+
   const openArticle = useCallback((articleId: string) => {
     setState((current) => ({
       ...current,
@@ -149,6 +166,7 @@ export function AppStateProvider({ children }: { children: ReactNode }) {
       saveWord,
       updateWordMastery,
       deleteWord,
+      reviewWord,
       openArticle,
       updateReadingProgress,
       updateSettings,
@@ -161,6 +179,7 @@ export function AppStateProvider({ children }: { children: ReactNode }) {
       saveWord,
       updateWordMastery,
       deleteWord,
+      reviewWord,
       openArticle,
       updateReadingProgress,
       updateSettings,
