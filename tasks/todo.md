@@ -1,0 +1,67 @@
+# ReadLoop Delivery Checklist
+
+## Scope Decision
+
+- [x] Target the college activity only.
+- [x] Exclude national software-innovation packaging from this delivery cycle.
+
+## Status
+
+- [x] Recover renamed workspace through a compatibility junction.
+- [x] Initialize local Git repository.
+- [x] Commit the initial product specification.
+- [x] Install Node.js, npm, and npx on D drive.
+- [ ] Build and verify the complete P0 learning loop.
+
+## Phase 1: Foundation
+
+- [ ] Task 1: Initialize the quality-gated application shell.
+- [ ] Task 2: Implement domain models and local persistence.
+
+## Checkpoint: Foundation
+
+- [ ] Development server starts.
+- [ ] Tests pass.
+- [ ] Production build succeeds.
+
+## Phase 2: Core Learning Loop
+
+- [ ] Task 3: Add sample articles, article library, and import flows.
+- [ ] Task 4: Build the mobile-first reader.
+- [ ] Task 5: Add word lookup and vocabulary capture.
+- [ ] Task 6: Build vocabulary management.
+- [ ] Task 7: Implement review scheduling and review session.
+
+## Checkpoint: Core Loop
+
+- [ ] Complete import-to-review flow works in a browser.
+- [ ] Reload preserves the complete learning state.
+- [ ] Tests and build pass.
+
+## Phase 3: Product Experience
+
+- [ ] Task 8: Build the home dashboard and calendar.
+- [ ] Task 9: Add settings, privacy, and data controls.
+- [ ] Task 10: Add optional AI context and sentence analysis.
+
+## Checkpoint: Product Experience
+
+- [ ] All primary pages are complete and responsive.
+- [ ] AI-unconfigured mode remains fully usable.
+- [ ] Tests and build pass.
+
+## Phase 4: Submission Readiness
+
+- [ ] Task 11: Accessibility, responsive, and performance pass.
+- [ ] Task 12: Complete documentation and submission package.
+
+## Final Gate
+
+- [ ] `npm test -- --run` passes.
+- [ ] `npm run build` passes.
+- [ ] Browser console has no critical errors.
+- [ ] Mobile widths of 320 and 768 pixels are verified.
+- [ ] No secrets, personal identity, or school identity are present.
+- [ ] README installation steps work from a clean environment.
+- [ ] Demo video script matches the implemented flow.
+
