@@ -1,17 +1,20 @@
 import { render, screen } from "@testing-library/react";
-import { describe, expect, it } from "vitest";
+import { beforeEach, describe, expect, it } from "vitest";
 import { App } from "./App";
 
 describe("App", () => {
-  it("renders the product promise and learning loop", () => {
+  beforeEach(() => {
+    localStorage.clear();
+  });
+
+  it("renders the learning dashboard and primary navigation", () => {
     render(<App />);
 
     expect(
-      screen.getByRole("heading", {
-        name: /让每一次阅读，[\s\S]*都成为下一次复习。/,
-      }),
+      screen.getByRole("heading", { name: "今天，读一点。" }),
     ).toBeInTheDocument();
-    expect(screen.getByRole("list", { name: "学习闭环" })).toBeInTheDocument();
-    expect(screen.getByRole("status")).toHaveTextContent("阅读与文章库已经可用");
+    expect(
+      screen.getByRole("button", { name: "开始第一篇" }),
+    ).toBeInTheDocument();
   });
 });

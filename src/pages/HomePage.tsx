@@ -1,15 +1,22 @@
+import { ActivityCalendar } from "../components/ActivityCalendar";
 import { sampleArticles } from "../data/sampleArticles";
 import { navigate } from "../hooks/useHashRoute";
 import { estimateReadingMinutes } from "../services/articleService";
+import { buildReviewQueue } from "../services/reviewService";
+import { calculateCurrentStreak } from "../services/statsService";
 import { useAppState } from "../state/useAppState";
-
-const loopSteps = ["导入原文", "语境阅读", "沉淀生词", "到期复习"];
 
 export function HomePage() {
   const { state, addSampleArticle } = useAppState();
+  const now = new Date();
   const activeArticle =
     state.articles.find((article) => article.id === state.lastActiveArticleId) ??
     state.articles[0];
+  const dueWords = buildReviewQueue(state.words, now);
+  const streak = calculateCurrentStreak(state.records, now);
+  const readArticleCount = state.articles.filter(
+    (article) => article.lastReadAt,
+  ).length;
 
   const handleQuickStart = () => {
     if (activeArticle) {
@@ -22,84 +29,139 @@ export function HomePage() {
   };
 
   return (
-    <main className="home-page app-main">
-      <section className="intro" aria-labelledby="intro-title">
-        <p className="eyebrow">READ · NOTICE · REMEMBER</p>
-        <h1 id="intro-title">
-          让每一次阅读，
-          <br />
-          都成为下一次复习。
-        </h1>
-        <p className="intro-copy">
-          ReadLoop
-          把真实外刊阅读、语境查词和间隔复习连接起来，帮助你从“读了很多”走向“真正记住”。
-        </p>
-
-        <div className="hero-actions">
-          <button className="button button--primary" onClick={handleQuickStart}>
-            {activeArticle ? "继续阅读" : "开始第一篇"}
-          </button>
-          <button className="button" onClick={() => navigate("library")}>
-            浏览文章库
-          </button>
-        </div>
-
-        <ol className="loop-list" aria-label="学习闭环">
-          {loopSteps.map((step, index) => (
-            <li key={step}>
-              <span className="step-number" aria-hidden="true">
-                {String(index + 1).padStart(2, "0")}
-              </span>
-              <span>{step}</span>
-            </li>
-          ))}
-        </ol>
-
-        <div className="status-card" role="status">
-          <span className="status-dot" aria-hidden="true" />
-          <div>
-            <strong>阅读与文章库已经可用</strong>
-            <p>查词、生词本和复习流程将在接下来的版本中继续接入。</p>
-          </div>
-        </div>
-      </section>
-
-      <aside className="preview" aria-label="产品预览">
-        <div className="preview-top">
-          <span>{activeArticle ? "继续学习" : "今日学习"}</span>
-          <span>{activeArticle ? "本地保存" : "第 1 天"}</span>
-        </div>
-        <div className="preview-article">
-          <p className="preview-label">
-            {activeArticle ? "继续阅读" : "为你准备"}
+    <main className="dashboard-page app-main">
+      <header className="dashboard-heading">
+        <div>
+          <p className="eyebrow">TODAY'S LOOP</p>
+          <h1>今天，读一点。</h1>
+          <p>
+            {new Intl.DateTimeFormat("zh-CN", {
+              month: "long",
+              day: "numeric",
+              weekday: "long",
+            }).format(now)}
           </p>
+        </div>
+        <span className="dashboard-streak">{streak} 天连续</span>
+      </header>
+
+      <section aria-label="学习概览" className="dashboard-grid">
+        <article className="continue-card">
+          <div className="continue-card-top">
+            <span>{activeArticle ? "继续阅读" : "开始今天"}</span>
+            <span>{activeArticle ? "本地进度已保存" : "约 2 分钟"}</span>
+          </div>
           <h2>{activeArticle?.title ?? sampleArticles[0].title}</h2>
+          <p>
+            {activeArticle
+              ? activeArticle.body.slice(0, 145).trim() + "…"
+              : "选择一篇真实英文文章，在语境中查词，并把值得记住的表达带走。"}
+          </p>
           <div
             className="progress-track"
             aria-label={`阅读进度 ${Math.round(
-              (activeArticle?.readingProgress ?? 0.42) * 100,
+              (activeArticle?.readingProgress ?? 0) * 100,
             )}%`}
           >
             <span
               style={{
-                width: `${Math.round(
-                  (activeArticle?.readingProgress ?? 0.42) * 100,
+                width: `${Math.max(
+                  2,
+                  Math.round((activeArticle?.readingProgress ?? 0) * 100),
                 )}%`,
               }}
             />
           </div>
-          <p className="preview-meta">
-            {Math.round((activeArticle?.readingProgress ?? 0.42) * 100)}% · 约{" "}
-            {estimateReadingMinutes(activeArticle?.body ?? sampleArticles[0].body)}{" "}
-            分钟
-          </p>
+          <div className="continue-card-footer">
+            <span>
+              {Math.round((activeArticle?.readingProgress ?? 0) * 100)}% · 约{" "}
+              {estimateReadingMinutes(
+                activeArticle?.body ?? sampleArticles[0].body,
+              )}{" "}
+              分钟
+            </span>
+            <button
+              className="button button--primary"
+              onClick={handleQuickStart}
+            >
+              {activeArticle ? "继续阅读" : "开始第一篇"}
+            </button>
+          </div>
+        </article>
+
+        <div className="metric-stack">
+          <article className="metric-card metric-card--review">
+            <span>今日到期</span>
+            <strong>{dueWords.length}</strong>
+            <small>个单词</small>
+            <button
+              className="text-button"
+              onClick={() => navigate("review")}
+              type="button"
+            >
+              {dueWords.length ? "开始复习" : "查看复习"} →
+            </button>
+          </article>
+          <article className="metric-card">
+            <span>个人词库</span>
+            <strong>{state.words.length}</strong>
+            <small>个生词</small>
+            <button
+              className="text-button"
+              onClick={() => navigate("vocabulary")}
+              type="button"
+            >
+              打开生词本 →
+            </button>
+          </article>
         </div>
-        <div className="preview-review">
-          <span>生词本</span>
-          <strong>{state.words.length}</strong>
-          <span>个单词</span>
-        </div>
-      </aside>
+      </section>
+
+      <section className="dashboard-lower">
+        <article className="activity-panel">
+          <div className="section-heading">
+            <h2>最近学习</h2>
+            <span>连续 {streak} 天</span>
+          </div>
+          <ActivityCalendar records={state.records} />
+          <p>完成阅读或复习后，当天会自动打卡。</p>
+        </article>
+
+        <article className="recent-panel">
+          <div className="section-heading">
+            <h2>最近文章</h2>
+            <span>{readArticleCount} 篇已读</span>
+          </div>
+          {state.articles.length > 0 ? (
+            <ul className="recent-list">
+              {state.articles.slice(0, 3).map((article) => (
+                <li key={article.id}>
+                  <button
+                    onClick={() => navigate(`reader/${article.id}`)}
+                    type="button"
+                  >
+                    <span>{article.title}</span>
+                    <small>
+                      {Math.round(article.readingProgress * 100)}% ·{" "}
+                      {article.source}
+                    </small>
+                  </button>
+                </li>
+              ))}
+            </ul>
+          ) : (
+            <div className="recent-empty">
+              <p>还没有阅读记录。</p>
+              <button
+                className="text-button"
+                onClick={() => navigate("library")}
+              >
+                去文章库 →
+              </button>
+            </div>
+          )}
+        </article>
+      </section>
     </main>
   );
 }

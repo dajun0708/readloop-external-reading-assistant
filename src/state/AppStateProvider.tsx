@@ -27,6 +27,7 @@ import {
   applyReviewResult,
   recordReviewCompletion,
 } from "../services/reviewService";
+import { addArticleToDailyRecord } from "../services/statsService";
 import {
   AppStateContext,
   type AddArticleResult,
@@ -130,6 +131,7 @@ export function AppStateProvider({ children }: { children: ReactNode }) {
 
   const updateReadingProgress = useCallback(
     (articleId: string, progress: number) => {
+      const now = new Date();
       setState((current) => ({
         ...current,
         lastActiveArticleId: articleId,
@@ -142,6 +144,7 @@ export function AppStateProvider({ children }: { children: ReactNode }) {
               }
             : article,
         ),
+        records: addArticleToDailyRecord(current.records, articleId, now),
       }));
     },
     [],
