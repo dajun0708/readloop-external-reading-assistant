@@ -16,13 +16,13 @@
 ## Phase 1: Foundation
 
 - [x] Task 1: Initialize the quality-gated application shell.
-- [ ] Task 2: Implement domain models and local persistence.
+- [x] Task 2: Implement domain models and local persistence.
 
 ## Checkpoint: Foundation
 
-- [ ] Development server starts.
-- [ ] Tests pass.
-- [ ] Production build succeeds.
+- [x] Development server starts.
+- [x] Tests pass.
+- [x] Production build succeeds.
 
 ## Phase 2: Core Learning Loop
 
