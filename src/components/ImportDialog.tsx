@@ -6,6 +6,10 @@ import {
 } from "react";
 import { useDialogFocusTrap } from "../hooks/useDialogFocusTrap";
 import {
+  extractImportText,
+  getImportFileKind,
+} from "../services/fileImportService";
+import {
   validateArticleInput,
   type ArticleInputErrors,
   type ArticleInput,
@@ -37,6 +41,7 @@ export function ImportDialog({ onClose, onSubmit }: ImportDialogProps) {
   const [mode, setMode] = useState<ImportMode>("paste");
   const [input, setInput] = useState<ArticleInput>(emptyInput);
   const [errors, setErrors] = useState<ImportErrors>({});
+  const [isFileLoading, setIsFileLoading] = useState(false);
 
   useDialogFocusTrap(dialogRef, onClose);
 
@@ -51,21 +56,38 @@ export function ImportDialog({ onClose, onSubmit }: ImportDialogProps) {
       return;
     }
 
-    if (!/\.(txt|md)$/i.test(file.name)) {
+    if (!getImportFileKind(file.name)) {
       setErrors((current) => ({
         ...current,
-        file: "请选择 .txt 或 .md 文件。",
+        file: "暂不支持这个格式。请选择 TXT、Markdown 或 Word .docx。",
       }));
       return;
     }
 
-    const body = await file.text();
-    setInput((current) => ({
-      ...current,
-      title: current.title || file.name.replace(/\.(txt|md)$/i, ""),
-      body,
-    }));
-    setErrors((current) => ({ ...current, file: "", body: "" }));
+    setIsFileLoading(true);
+    setErrors((current) => ({ ...current, file: "" }));
+
+    try {
+      const body = await extractImportText(file);
+      setInput((current) => ({
+        ...current,
+        title:
+          current.title ||
+          file.name.replace(/\.(txt|md|markdown|docx)$/i, ""),
+        body,
+      }));
+      setErrors((current) => ({ ...current, file: "", body: "" }));
+    } catch (error) {
+      setErrors((current) => ({
+        ...current,
+        file:
+          error instanceof Error
+            ? error.message
+            : "文件读取失败，请换一种格式后重试。",
+      }));
+    } finally {
+      setIsFileLoading(false);
+    }
   };
 
   const handleSubmit = (event: FormEvent) => {
@@ -130,10 +152,18 @@ export function ImportDialog({ onClose, onSubmit }: ImportDialogProps) {
             <label className="field">
               <span>选择文章文件</span>
               <input
-                accept=".txt,.md,text/plain,text/markdown"
+                accept=".txt,.md,.markdown,.docx,text/plain,text/markdown,application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+                disabled={isFileLoading}
                 onChange={handleFile}
                 type="file"
               />
+              <small className="field-hint">
+                支持 TXT、Markdown 和 Word（.docx）。旧版 .doc 和 PDF
+                暂不支持。
+              </small>
+              {isFileLoading && (
+                <small aria-live="polite">正在读取并提取正文……</small>
+              )}
               {errors.file && <small role="alert">{errors.file}</small>}
             </label>
           )}

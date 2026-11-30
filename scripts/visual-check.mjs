@@ -184,6 +184,23 @@ try {
     await sleep(waitAfterClicks);
   }
 
+  if (process.env.UPLOAD_FILE) {
+    await client.send("DOM.enable");
+    const documentNode = await client.send("DOM.getDocument");
+    const inputNode = await client.send("DOM.querySelector", {
+      nodeId: documentNode.root.nodeId,
+      selector: 'input[type="file"]',
+    });
+    if (!inputNode.nodeId) {
+      throw new Error("File input was not found.");
+    }
+    await client.send("DOM.setFileInputFiles", {
+      nodeId: inputNode.nodeId,
+      files: [path.resolve(process.env.UPLOAD_FILE)],
+    });
+    await sleep(1200);
+  }
+
   if (process.env.RELOAD_AFTER_CLICKS === "true") {
     await client.send("Page.reload");
     await waitForApp(client);
@@ -205,6 +222,8 @@ try {
       saveButton: document.querySelector('.word-save-button')?.textContent ?? null,
       aiFeedback: document.querySelector('.ai-feedback')?.textContent ?? null,
       readerBackground: document.querySelector('.reader-page') ? getComputedStyle(document.querySelector('.reader-page')).backgroundColor : null,
+      importedTitle: document.querySelector('input[data-autofocus]')?.value ?? null,
+      importedBodyLength: document.querySelector('textarea')?.value?.length ?? 0,
       reviewWord: document.querySelector('.review-card h2')?.innerText ?? null,
       reviewCounter: document.querySelector('.review-counter')?.innerText ?? null,
       reviewComplete: document.querySelector('.review-complete h2')?.innerText ?? null,

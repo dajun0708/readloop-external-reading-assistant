@@ -73,4 +73,6 @@
 - [x] Add a high-frequency offline ECDICT dictionary with lazy loading and inflection fallback.
 - [x] Add sentence selection mode with AI translation and structure analysis.
 - [x] Document ECDICT attribution and its MIT license.
+- [x] Add real Word `.docx` import with explicit TXT/Markdown/DOCX file guidance.
+- [x] Clarify unsupported legacy `.doc` and PDF behavior.
 

@@ -13,6 +13,7 @@
 | 名称 | 用途 | 许可证 |
 |---|---|---|
 | React / React DOM | 用户界面与状态渲染 | MIT |
+| Mammoth | 在浏览器中提取 Word `.docx` 正文 | BSD-2-Clause |
 | Vite | 开发服务器与生产构建 | MIT |
 | TypeScript | 类型检查与编译 | Apache-2.0 |
 | Vitest | 单元测试 | MIT |

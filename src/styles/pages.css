@@ -528,6 +528,13 @@
   font-weight: 600;
 }
 
+.field .field-hint {
+  color: var(--color-ink-soft);
+  font-size: 0.72rem;
+  font-weight: 500;
+  line-height: 1.55;
+}
+
 .form-error {
   margin: 0;
   padding: var(--space-3);
