@@ -6,10 +6,17 @@
   margin-inline: auto;
 }
 
+.app-content {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+}
+
 .site-header {
   display: flex;
   align-items: center;
   justify-content: space-between;
+  gap: var(--space-6);
   padding-block: var(--space-5);
   border-bottom: 1px solid rgb(23 62 62 / 14%);
 }
@@ -22,6 +29,9 @@
   font-weight: 750;
   letter-spacing: -0.02em;
   text-decoration: none;
+  border: 0;
+  background: transparent;
+  cursor: pointer;
 }
 
 .brand-mark {
@@ -45,7 +55,7 @@
   font-weight: 700;
 }
 
-main {
+.home-page {
   display: grid;
   grid-template-columns: minmax(0, 1.25fr) minmax(18rem, 0.75fr);
   gap: clamp(2rem, 8vw, 7rem);
@@ -258,7 +268,7 @@ footer {
 }
 
 @media (max-width: 780px) {
-  main {
+  .home-page {
     grid-template-columns: 1fr;
     gap: var(--space-12);
     padding-block: var(--space-12);

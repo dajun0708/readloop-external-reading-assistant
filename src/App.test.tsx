@@ -12,6 +12,6 @@ describe("App", () => {
       }),
     ).toBeInTheDocument();
     expect(screen.getByRole("list", { name: "学习闭环" })).toBeInTheDocument();
-    expect(screen.getByRole("status")).toHaveTextContent("基础工程已经就绪");
+    expect(screen.getByRole("status")).toHaveTextContent("阅读与文章库已经可用");
   });
 });

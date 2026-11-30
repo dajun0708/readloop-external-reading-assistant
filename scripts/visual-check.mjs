@@ -9,6 +9,9 @@ const edgePath =
 const appUrl = process.env.APP_URL ?? "http://127.0.0.1:5173/";
 const width = Number(process.env.VIEWPORT_WIDTH ?? 390);
 const height = Number(process.env.VIEWPORT_HEIGHT ?? 844);
+const clickText = process.env.CLICK_TEXT ?? "";
+const screenshotName =
+  process.env.SCREENSHOT_NAME ?? `home-${width}x${height}.png`;
 const debugPort = 9300 + Math.floor(Math.random() * 400);
 const profileDir = path.join(
   tmpdir(),
@@ -132,6 +135,20 @@ try {
   await client.send("Page.navigate", { url: appUrl });
   await waitForApp(client);
 
+  if (clickText) {
+    await client.send("Runtime.evaluate", {
+      expression: `(() => {
+        const button = Array.from(document.querySelectorAll("button")).find(
+          (item) => item.textContent?.includes(${JSON.stringify(clickText)})
+        );
+        if (!button) throw new Error("Button not found: ${clickText}");
+        button.click();
+      })()`,
+      awaitPromise: true,
+    });
+    await sleep(400);
+  }
+
   const metrics = await client.send("Runtime.evaluate", {
     expression: `JSON.stringify({
       viewportWidth: window.innerWidth,
@@ -139,7 +156,9 @@ try {
       bodyWidth: document.body.scrollWidth,
       hasOverflow: document.documentElement.scrollWidth > window.innerWidth,
       heading: document.querySelector("h1")?.innerText,
-      status: document.querySelector('[role="status"]')?.innerText
+      status: document.querySelector('[role="status"]')?.innerText,
+      location: window.location.hash,
+      persistedArticles: JSON.parse(localStorage.getItem("readloop:state:v1") || "{}")?.articles?.length ?? 0
     })`,
     returnByValue: true,
   });
@@ -149,10 +168,7 @@ try {
     format: "png",
     fromSurface: true,
   });
-  const screenshotPath = path.resolve(
-    "artifacts",
-    `home-${width}x${height}.png`,
-  );
+  const screenshotPath = path.resolve("artifacts", screenshotName);
   await writeFile(screenshotPath, Buffer.from(screenshot.data, "base64"));
 
   const parsedMetrics = JSON.parse(metrics.result.value);

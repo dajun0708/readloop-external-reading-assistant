@@ -1,0 +1,127 @@
+import {
+  useCallback,
+  useEffect,
+  useMemo,
+  useState,
+  type ReactNode,
+} from "react";
+import type { AppSettings, AppState, Article } from "../domain/types";
+import {
+  buildArticle,
+  type ArticleInput,
+  findDuplicateArticle,
+} from "../services/articleService";
+import { loadState, saveState } from "../services/storage";
+import {
+  AppStateContext,
+  type AddArticleResult,
+} from "./appStateContext";
+
+export function AppStateProvider({ children }: { children: ReactNode }) {
+  const [state, setState] = useState<AppState>(() => loadState());
+
+  useEffect(() => {
+    saveState(state);
+  }, [state]);
+
+  const addArticle = useCallback(
+    (input: ArticleInput): AddArticleResult => {
+      const duplicate = findDuplicateArticle(input, state.articles);
+      if (duplicate) {
+        return { status: "duplicate", article: duplicate };
+      }
+
+      const article = buildArticle(input);
+      setState((current) => ({
+        ...current,
+        articles: [...current.articles, article],
+        lastActiveArticleId: article.id,
+      }));
+
+      return { status: "added", article };
+    },
+    [state.articles],
+  );
+
+  const addSampleArticle = useCallback(
+    (article: Article): AddArticleResult => {
+      const existing = state.articles.find((item) => item.id === article.id);
+      if (existing) {
+        return { status: "duplicate", article: existing };
+      }
+
+      setState((current) => ({
+        ...current,
+        articles: [...current.articles, article],
+        lastActiveArticleId: article.id,
+      }));
+
+      return { status: "added", article };
+    },
+    [state.articles],
+  );
+
+  const openArticle = useCallback((articleId: string) => {
+    setState((current) => ({
+      ...current,
+      lastActiveArticleId: articleId,
+    }));
+  }, []);
+
+  const updateReadingProgress = useCallback(
+    (articleId: string, progress: number) => {
+      setState((current) => ({
+        ...current,
+        lastActiveArticleId: articleId,
+        articles: current.articles.map((article) =>
+          article.id === articleId
+            ? {
+                ...article,
+                readingProgress: Math.min(1, Math.max(0, progress)),
+                lastReadAt: new Date().toISOString(),
+              }
+            : article,
+        ),
+      }));
+    },
+    [],
+  );
+
+  const updateSettings = useCallback((settings: Partial<AppSettings>) => {
+    setState((current) => ({
+      ...current,
+      settings: { ...current.settings, ...settings },
+    }));
+  }, []);
+
+  const resetState = useCallback(() => {
+    setState(loadState());
+  }, []);
+
+  const value = useMemo(
+    () => ({
+      state,
+      addArticle,
+      addSampleArticle,
+      openArticle,
+      updateReadingProgress,
+      updateSettings,
+      resetState,
+    }),
+    [
+      state,
+      addArticle,
+      addSampleArticle,
+      openArticle,
+      updateReadingProgress,
+      updateSettings,
+      resetState,
+    ],
+  );
+
+  return (
+    <AppStateContext.Provider value={value}>
+      {children}
+    </AppStateContext.Provider>
+  );
+}

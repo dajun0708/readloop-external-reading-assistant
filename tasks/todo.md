@@ -26,7 +26,7 @@
 
 ## Phase 2: Core Learning Loop
 
-- [ ] Task 3: Add sample articles, article library, and import flows.
+- [x] Task 3: Add sample articles, article library, and import flows.
 - [ ] Task 4: Build the mobile-first reader.
 - [ ] Task 5: Add word lookup and vocabulary capture.
 - [ ] Task 6: Build vocabulary management.
