@@ -290,6 +290,22 @@
   padding-bottom: var(--space-16);
 }
 
+.reader-page--warm {
+  --reader-surface: #f8f0df;
+  --reader-ink: #233f3b;
+  --reader-muted: #6b7168;
+}
+
+.reader-page--light {
+  --reader-surface: #fffdf8;
+  --reader-ink: #183d3b;
+  --reader-muted: #60706c;
+}
+
+.reader-page {
+  color: var(--reader-ink, var(--color-ink));
+}
+
 .reader-heading {
   display: block;
   max-width: 48rem;
@@ -302,16 +318,146 @@
   margin-bottom: var(--space-10);
 }
 
+.reader-heading h1 {
+  font-size: clamp(2.25rem, 5vw, 4rem);
+}
+
+.reader-toolbar {
+  position: sticky;
+  z-index: 15;
+  top: 0;
+  display: flex;
+  gap: var(--space-3);
+  align-items: center;
+  max-width: 52rem;
+  margin: var(--space-2) auto 0;
+  padding: var(--space-2);
+  background: rgb(255 253 248 / 92%);
+  border: 1px solid var(--color-border);
+  border-radius: 999px;
+  box-shadow: 0 8px 24px rgb(23 62 62 / 8%);
+  backdrop-filter: blur(16px);
+}
+
+.toolbar-group {
+  display: flex;
+  gap: var(--space-1);
+  align-items: center;
+  padding-right: var(--space-3);
+  border-right: 1px solid var(--color-border);
+}
+
+.toolbar-group > span,
+.toolbar-progress {
+  color: var(--color-ink-soft);
+  font-size: 0.72rem;
+  font-weight: 700;
+}
+
+.reader-toolbar button {
+  min-height: 2rem;
+  padding: var(--space-1) var(--space-2);
+  color: var(--color-ink);
+  background: transparent;
+  border: 0;
+  border-radius: 999px;
+  cursor: pointer;
+  font-size: 0.76rem;
+  font-weight: 700;
+}
+
+.reader-toolbar button:hover:not(:disabled) {
+  background: var(--color-accent-soft);
+}
+
+.reader-toolbar button:disabled {
+  cursor: not-allowed;
+  opacity: 0.38;
+}
+
+.toolbar-group strong {
+  min-width: 1.5rem;
+  text-align: center;
+  font-size: 0.76rem;
+}
+
+.toolbar-theme {
+  margin-left: auto;
+}
+
+.toolbar-progress {
+  min-width: 2.5rem;
+  text-align: right;
+}
+
 .reader-body {
   max-width: 44rem;
-  margin: var(--space-10) auto 0;
+  margin: var(--space-12) auto 0;
   font-family: var(--font-reading);
-  font-size: clamp(1.15rem, 1.8vw, 1.35rem);
-  line-height: 1.95;
+  font-size: var(--reader-font-size, 1.2rem);
+  line-height: var(--reader-line-height, 1.9);
 }
 
 .reader-body p {
   margin: 0 0 1.5em;
+}
+
+.word-token {
+  display: inline;
+  padding: 0 0.04em;
+  color: inherit;
+  background: transparent;
+  border: 0;
+  border-bottom: 1px solid transparent;
+  border-radius: 2px;
+  cursor: pointer;
+  font: inherit;
+  line-height: inherit;
+  text-align: inherit;
+}
+
+.word-token:hover {
+  color: var(--color-accent-strong);
+  background: rgb(210 154 69 / 16%);
+  border-bottom-color: var(--color-warm);
+}
+
+.word-drawer {
+  position: fixed;
+  z-index: 30;
+  right: max(var(--space-5), calc((100vw - 74rem) / 2));
+  bottom: var(--space-5);
+  display: flex;
+  width: min(26rem, calc(100vw - 2rem));
+  gap: var(--space-4);
+  align-items: flex-start;
+  justify-content: space-between;
+  padding: var(--space-6);
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  box-shadow: 0 20px 60px rgb(16 42 38 / 20%);
+}
+
+.word-drawer h2 {
+  margin: 0;
+  font-family: var(--font-reading);
+  font-size: 2.4rem;
+  font-weight: 500;
+}
+
+.word-drawer blockquote {
+  margin: var(--space-4) 0;
+  padding-left: var(--space-4);
+  color: var(--color-ink-soft);
+  border-left: 2px solid var(--color-warm);
+  line-height: 1.7;
+}
+
+.word-drawer-note {
+  margin: 0;
+  color: var(--color-ink-soft);
+  font-size: 0.8rem;
 }
 
 .placeholder-page {
@@ -351,5 +497,39 @@
 
   .reader-heading {
     padding-top: var(--space-6);
+  }
+
+  .reader-toolbar {
+    top: var(--space-2);
+    gap: var(--space-1);
+    margin-inline: var(--space-1);
+    overflow-x: auto;
+    border-radius: var(--radius-md);
+  }
+
+  .toolbar-group {
+    flex: none;
+    padding-right: var(--space-2);
+  }
+
+  .toolbar-group > span {
+    display: none;
+  }
+
+  .toolbar-theme {
+    flex: none;
+    margin-left: 0;
+  }
+
+  .reader-body {
+    margin-top: var(--space-10);
+  }
+
+  .word-drawer {
+    right: var(--space-3);
+    bottom: 6.25rem;
+    left: var(--space-3);
+    width: auto;
+    padding: var(--space-5);
   }
 }

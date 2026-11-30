@@ -23,7 +23,7 @@ function RoutedApp() {
     }
 
     if (page === "reader" && parameter) {
-      return <ReaderPage articleId={parameter} />;
+      return <ReaderPage articleId={parameter} key={parameter} />;
     }
 
     if (page === "vocabulary") {

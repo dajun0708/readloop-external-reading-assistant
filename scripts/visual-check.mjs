@@ -10,6 +10,8 @@ const appUrl = process.env.APP_URL ?? "http://127.0.0.1:5173/";
 const width = Number(process.env.VIEWPORT_WIDTH ?? 390);
 const height = Number(process.env.VIEWPORT_HEIGHT ?? 844);
 const clickText = process.env.CLICK_TEXT ?? "";
+const clickTextAfter = process.env.CLICK_TEXT_AFTER ?? "";
+const clickTexts = [clickText, clickTextAfter].filter(Boolean);
 const screenshotName =
   process.env.SCREENSHOT_NAME ?? `home-${width}x${height}.png`;
 const debugPort = 9300 + Math.floor(Math.random() * 400);
@@ -135,13 +137,13 @@ try {
   await client.send("Page.navigate", { url: appUrl });
   await waitForApp(client);
 
-  if (clickText) {
+  for (const label of clickTexts) {
     await client.send("Runtime.evaluate", {
       expression: `(() => {
         const button = Array.from(document.querySelectorAll("button")).find(
-          (item) => item.textContent?.includes(${JSON.stringify(clickText)})
+          (item) => item.textContent?.includes(${JSON.stringify(label)})
         );
-        if (!button) throw new Error("Button not found: ${clickText}");
+        if (!button) throw new Error("Button not found: ${label}");
         button.click();
       })()`,
       awaitPromise: true,
@@ -158,6 +160,7 @@ try {
       heading: document.querySelector("h1")?.innerText,
       status: document.querySelector('[role="status"]')?.innerText,
       location: window.location.hash,
+      selectedWord: document.querySelector('.word-drawer h2')?.innerText ?? null,
       persistedArticles: JSON.parse(localStorage.getItem("readloop:state:v1") || "{}")?.articles?.length ?? 0
     })`,
     returnByValue: true,
