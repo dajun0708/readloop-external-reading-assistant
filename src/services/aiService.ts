@@ -71,27 +71,33 @@ export async function requestAiExplanation(
   const timeout = window.setTimeout(() => controller.abort(), 20_000);
 
   try {
+    const requestBody: Record<string, unknown> = {
+      model: config.model.trim(),
+      temperature: 0.2,
+      messages: [
+        {
+          role: "system",
+          content:
+            "你是英语阅读助教。只根据用户提供的句子解释，不编造上下文；回答简洁、明确，并提醒 AI 结果可能存在误差。",
+        },
+        {
+          role: "user",
+          content: buildUserPrompt(task),
+        },
+      ],
+    };
+
+    if (config.endpoint.includes("api.deepseek.com")) {
+      requestBody.thinking = { type: "disabled" };
+    }
+
     const response = await fetchImpl(config.endpoint.trim(), {
       method: "POST",
       headers: {
         "Content-Type": "application/json",
         Authorization: `Bearer ${config.apiKey.trim()}`,
       },
-      body: JSON.stringify({
-        model: config.model.trim(),
-        temperature: 0.2,
-        messages: [
-          {
-            role: "system",
-            content:
-              "你是英语阅读助教。只根据用户提供的句子解释，不编造上下文；回答简洁、明确，并提醒 AI 结果可能存在误差。",
-          },
-          {
-            role: "user",
-            content: buildUserPrompt(task),
-          },
-        ],
-      }),
+      body: JSON.stringify(requestBody),
       signal: controller.signal,
     });
 

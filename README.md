@@ -129,6 +129,8 @@ npm run check:submission
 
 在“设置”中填写兼容 OpenAI Chat Completions 的接口地址、模型名称和 API Key。
 
+- DeepSeek 当前接口：`https://api.deepseek.com/chat/completions`
+- DeepSeek 快速模型：`deepseek-flash`
 - API Key 只保存在当前 React 内存状态中。
 - 刷新页面后 Key 会自动丢失，需要重新输入。
 - Key 不写入 localStorage、源码、README 或导出文件。

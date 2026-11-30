@@ -83,4 +83,28 @@ describe("aiService", () => {
       ),
     ).rejects.toThrow("AI 服务拒绝了本次请求，请检查接口和密钥");
   });
+
+  it("disables thinking mode for DeepSeek to keep reading help responsive", async () => {
+    const fetchMock = vi.fn<typeof fetch>(async () =>
+      new Response(
+        JSON.stringify({
+          choices: [{ message: { content: "这是一个简短解释。" } }],
+        }),
+        { status: 200 },
+      ),
+    );
+
+    await requestAiExplanation(
+      { kind: "sentence", sentence: "A sentence." },
+      {
+        endpoint: "https://api.deepseek.com/chat/completions",
+        model: "deepseek-flash",
+        apiKey: "key",
+      },
+      fetchMock,
+    );
+
+    const requestBody = JSON.parse(String(fetchMock.mock.calls[0][1]?.body));
+    expect(requestBody.thinking).toEqual({ type: "disabled" });
+  });
 });

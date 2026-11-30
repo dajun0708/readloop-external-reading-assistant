@@ -93,7 +93,7 @@ export function SettingsPage() {
               onChange={(event) =>
                 updateSettings({ aiEndpoint: event.target.value })
               }
-              placeholder="https://api.example.com/v1/chat/completions"
+              placeholder="https://api.deepseek.com/chat/completions"
               type="url"
               value={state.settings.aiEndpoint}
             />
@@ -104,7 +104,7 @@ export function SettingsPage() {
               onChange={(event) =>
                 updateSettings({ aiModel: event.target.value })
               }
-              placeholder="model-name"
+              placeholder="deepseek-flash"
               value={state.settings.aiModel}
             />
           </label>
