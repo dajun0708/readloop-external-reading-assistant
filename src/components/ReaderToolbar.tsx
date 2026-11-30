@@ -3,20 +3,42 @@ import type { AppSettings } from "../domain/types";
 interface ReaderToolbarProps {
   progress: number;
   settings: AppSettings;
+  mode: "word" | "sentence";
   onChangeFontSize: (value: number) => void;
   onChangeLineHeight: (value: number) => void;
+  onChangeMode: (mode: "word" | "sentence") => void;
   onToggleTheme: () => void;
 }
 
 export function ReaderToolbar({
   progress,
   settings,
+  mode,
   onChangeFontSize,
   onChangeLineHeight,
+  onChangeMode,
   onToggleTheme,
 }: ReaderToolbarProps) {
   return (
     <div className="reader-toolbar" role="toolbar" aria-label="阅读设置">
+      <div className="toolbar-group">
+        <button
+          aria-pressed={mode === "word"}
+          className={mode === "word" ? "is-active" : ""}
+          onClick={() => onChangeMode("word")}
+          type="button"
+        >
+          单词
+        </button>
+        <button
+          aria-pressed={mode === "sentence"}
+          className={mode === "sentence" ? "is-active" : ""}
+          onClick={() => onChangeMode("sentence")}
+          type="button"
+        >
+          句子
+        </button>
+      </div>
       <div className="toolbar-group">
         <span>字号</span>
         <button
@@ -56,11 +78,23 @@ export function ReaderToolbar({
           宽松
         </button>
       </div>
-      <button className="toolbar-theme" onClick={onToggleTheme} type="button">
-        {settings.theme === "warm" ? "暖色纸张" : "清透浅色"}
+      <button
+        aria-label={`切换阅读主题，当前为${
+          settings.theme === "warm" ? "暖色纸张" : "清透浅色"
+        }`}
+        className="toolbar-theme"
+        onClick={onToggleTheme}
+        type="button"
+      >
+        主题：{settings.theme === "warm" ? "暖色纸张" : "清透浅色"}
       </button>
-      <span className="toolbar-progress" aria-live="polite">
-        {Math.round(progress * 100)}%
+      <span
+        aria-live="polite"
+        className="toolbar-progress"
+        title="当前文章阅读进度"
+      >
+        <small>阅读进度</small>
+        <strong>{Math.round(progress * 100)}%</strong>
       </span>
     </div>
   );

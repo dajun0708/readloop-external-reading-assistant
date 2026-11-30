@@ -4,6 +4,7 @@ import {
   buildWordEntry,
   deleteWordEntry,
   filterVocabulary,
+  findDictionaryEntry,
   lookupLexicon,
   normalizeWord,
   updateWordMastery,
@@ -118,5 +119,24 @@ describe("vocabularyService", () => {
     expect(updated[0].mastery).toBe("fuzzy");
 
     expect(deleteWordEntry(updated, existingWord.id)).toEqual([]);
+  });
+
+  it("finds common inflected word forms in the offline dictionary", () => {
+    const dictionary = {
+      study: {
+        term: "study",
+        phonetic: "/ˈstʌdi/",
+        meanings: ["学习"],
+      },
+      improve: {
+        term: "improve",
+        phonetic: "/ɪmˈpruːv/",
+        meanings: ["提高"],
+      },
+    };
+
+    expect(findDictionaryEntry(dictionary, "studies")?.term).toBe("study");
+    expect(findDictionaryEntry(dictionary, "improving")?.term).toBe("improve");
+    expect(findDictionaryEntry(dictionary, "unknown")?.term).toBeUndefined();
   });
 });

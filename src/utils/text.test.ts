@@ -2,6 +2,7 @@ import { describe, expect, it } from "vitest";
 import {
   findSentenceAtOffset,
   splitParagraphsWithOffset,
+  splitSentencesWithOffset,
   tokenizeEnglishText,
 } from "./text";
 
@@ -39,6 +40,19 @@ describe("text utilities", () => {
     expect(splitParagraphsWithOffset("One.\n\nTwo.")).toEqual([
       { text: "One.", offset: 0 },
       { text: "Two.", offset: 6 },
+    ]);
+  });
+
+  it("splits sentences and preserves global offsets", () => {
+    expect(
+      splitSentencesWithOffset(
+        "First sentence. Second sentence? Third!",
+        10,
+      ),
+    ).toEqual([
+      { text: "First sentence.", offset: 10 },
+      { text: "Second sentence?", offset: 26 },
+      { text: "Third!", offset: 43 },
     ]);
   });
 });

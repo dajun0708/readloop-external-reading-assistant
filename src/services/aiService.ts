@@ -30,7 +30,7 @@ function buildUserPrompt(task: AiTask): string {
 
   return [
     `句子：${task.sentence}`,
-    "请用中文拆解句子主干、从句和关键修饰关系，不超过 180 个汉字。",
+    "请先用自然中文翻译整句，再拆解句子主干、从句和关键修饰关系，总长度不超过 220 个汉字。",
   ].join("\n");
 }
 

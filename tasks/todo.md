@@ -65,3 +65,12 @@
 - [x] README installation steps match the implemented application.
 - [x] Demo video script matches the implemented flow.
 
+## Follow-up Fixes After User Review
+
+- [x] Add a visible reading-theme background change.
+- [x] Label the percentage as reading progress instead of leaving an unexplained number.
+- [x] Add article difficulty labels based on sentence length and long-word ratio.
+- [x] Add a high-frequency offline ECDICT dictionary with lazy loading and inflection fallback.
+- [x] Add sentence selection mode with AI translation and structure analysis.
+- [x] Document ECDICT attribution and its MIT license.
+

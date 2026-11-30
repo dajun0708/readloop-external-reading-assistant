@@ -6,6 +6,7 @@ import type {
   Mastery,
   WordEntry,
 } from "../domain/types";
+import type { LexiconEntry } from "../data/demoLexicon";
 import type { ArticleInput } from "../services/articleService";
 
 export type AddArticleResult =
@@ -22,6 +23,7 @@ export interface AppStateContextValue {
     term: string,
     contextSentence: string,
     article: Article,
+    lexicon?: LexiconEntry,
   ) => WordEntry;
   updateWordMastery: (wordId: string, mastery: Mastery) => void;
   deleteWord: (wordId: string) => void;

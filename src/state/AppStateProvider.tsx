@@ -11,6 +11,7 @@ import type {
   Article,
   Mastery,
 } from "../domain/types";
+import type { LexiconEntry } from "../data/demoLexicon";
 import {
   buildArticle,
   type ArticleInput,
@@ -84,8 +85,18 @@ export function AppStateProvider({ children }: { children: ReactNode }) {
   );
 
   const saveWord = useCallback(
-    (term: string, contextSentence: string, article: Article) => {
-      const incoming = buildWordEntry({ term, contextSentence, article });
+    (
+      term: string,
+      contextSentence: string,
+      article: Article,
+      lexicon?: LexiconEntry,
+    ) => {
+      const incoming = buildWordEntry({
+        term,
+        contextSentence,
+        article,
+        lexicon,
+      });
       const result = upsertWordEntry(state.words, incoming);
 
       setState((current) => ({

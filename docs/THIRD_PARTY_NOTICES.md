@@ -18,6 +18,7 @@
 | Vitest | 单元测试 | MIT |
 | Testing Library | React 组件与交互测试 | MIT |
 | jsdom | 测试 DOM 环境 | MIT |
+| csv-parse | 将 ECDICT CSV 转换为精简 JSON | MIT |
 | ESLint | 静态代码检查 | MIT |
 | typescript-eslint | TypeScript ESLint 集成 | MIT |
 | eslint-plugin-react-hooks | React Hook 规则检查 | MIT |
@@ -29,8 +30,19 @@
 ## 内容资源
 
 - 两篇内置英文文章为 ReadLoop 项目原创教育示例。
-- 本地词库为项目演示用途编写，不复制商业词典内容。
+- 少量演示词条为项目编写；通用离线英汉释义来自 ECDICT，并按 MIT License 使用。
 - 项目未内置第三方图片、字体文件、付费文章或数据集。
+
+### ECDICT 离线词典
+
+- 项目：ECDICT — Free English to Chinese Dictionary Database
+- 作者：Linwei（skywind3000）
+- 来源：https://github.com/skywind3000/ECDICT
+- 许可证：MIT
+- 使用方式：按词频、考试标签和核心词标记筛选后生成精简 JSON，仅保留单字词条的中文释义与音标。
+- 精简脚本：`scripts/build-dictionary.mjs`
+- 生成文件：`public/data/ecdict-core.json`
+- 许可证原文：`public/data/ECDICT_LICENSE.txt`
 
 ## AI 服务
 

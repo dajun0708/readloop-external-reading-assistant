@@ -14,6 +14,8 @@ const requiredFiles = [
   "docs/images/dashboard-mobile.png",
   "docs/images/reader-word-card.png",
   "docs/images/review-complete.png",
+  "public/data/ecdict-core.json",
+  "public/data/ECDICT_LICENSE.txt",
 ];
 const requiredReadmeSections = [
   "## 解决的问题",

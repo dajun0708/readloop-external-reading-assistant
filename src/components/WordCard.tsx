@@ -1,8 +1,12 @@
-import { useState } from "react";
+import { useEffect, useState } from "react";
+import type { LexiconEntry } from "../data/demoLexicon";
 import type { WordEntry } from "../domain/types";
 import type { AiConfig } from "../services/aiService";
 import { requestAiExplanation } from "../services/aiService";
-import { lookupLexicon } from "../services/vocabularyService";
+import {
+  lookupLexicon,
+  lookupOfflineDictionary,
+} from "../services/vocabularyService";
 
 interface WordCardProps {
   term: string;
@@ -10,7 +14,7 @@ interface WordCardProps {
   existingWord?: WordEntry;
   aiConfig: AiConfig;
   onClose: () => void;
-  onSave: () => void;
+  onSave: (lexicon?: LexiconEntry) => void;
 }
 
 export function WordCard({
@@ -21,10 +25,37 @@ export function WordCard({
   onClose,
   onSave,
 }: WordCardProps) {
-  const lexicon = lookupLexicon(term);
+  const demoEntry = lookupLexicon(term);
+  const [dictionaryEntry, setDictionaryEntry] =
+    useState<LexiconEntry | null>(demoEntry ?? null);
+  const [isDictionaryLoading, setIsDictionaryLoading] = useState(!demoEntry);
   const [aiAnswer, setAiAnswer] = useState("");
   const [aiError, setAiError] = useState("");
   const [isAiLoading, setIsAiLoading] = useState(false);
+  const lexicon = dictionaryEntry ?? demoEntry;
+
+  useEffect(() => {
+    if (demoEntry) {
+      return;
+    }
+
+    let isActive = true;
+    lookupOfflineDictionary(term)
+      .then((entry) => {
+        if (isActive) {
+          setDictionaryEntry(entry ?? null);
+        }
+      })
+      .finally(() => {
+        if (isActive) {
+          setIsDictionaryLoading(false);
+        }
+      });
+
+    return () => {
+      isActive = false;
+    };
+  }, [demoEntry, term]);
 
   const runAi = async (kind: "word" | "sentence") => {
     setAiAnswer("");
@@ -69,9 +100,14 @@ export function WordCard({
               <li key={meaning}>{meaning}</li>
             ))}
           </ul>
+        ) : isDictionaryLoading ? (
+          <p className="word-card-note" aria-live="polite">
+            正在查询离线词典……
+          </p>
         ) : (
           <p className="word-card-note">
-            当前词不在本地示例词库中。你仍然可以先保存它，之后结合语境复习。
+            当前词未收录在离线词典中。你仍然可以保存它，或配置 AI
+            结合语境解释。
           </p>
         )}
         <blockquote>{contextSentence}</blockquote>
@@ -79,7 +115,7 @@ export function WordCard({
           <button
             className="button button--primary word-save-button"
             disabled={Boolean(existingWord)}
-            onClick={onSave}
+            onClick={() => onSave(lexicon)}
             type="button"
           >
             {existingWord ? "已在生词本" : "加入生词本"}

@@ -1,15 +1,19 @@
 import { useEffect, useRef, useState } from "react";
 import { ReaderToolbar } from "../components/ReaderToolbar";
+import { SentenceCard } from "../components/SentenceCard";
 import { WordCard } from "../components/WordCard";
 import { navigate } from "../hooks/useHashRoute";
 import {
   calculateReadingProgress,
   progressToScrollTop,
 } from "../services/progressService";
+import { estimateReadingMinutes } from "../services/articleService";
+import { assessArticleDifficulty } from "../services/difficultyService";
 import { useAppState } from "../state/useAppState";
 import {
   findSentenceAtOffset,
   splitParagraphsWithOffset,
+  splitSentencesWithOffset,
   tokenizeEnglishText,
 } from "../utils/text";
 import { normalizeWord } from "../services/vocabularyService";
@@ -30,6 +34,8 @@ export function ReaderPage({ articleId }: { articleId: string }) {
   const article = state.articles.find((item) => item.id === articleId);
   const [progress, setProgress] = useState(article?.readingProgress ?? 0);
   const [selectedWord, setSelectedWord] = useState<SelectedWord | null>(null);
+  const [selectedSentence, setSelectedSentence] = useState<string | null>(null);
+  const [readingMode, setReadingMode] = useState<"word" | "sentence">("word");
   const initialProgress = useRef(article?.readingProgress ?? 0);
   const currentArticleId = article?.id;
 
@@ -103,6 +109,7 @@ export function ReaderPage({ articleId }: { articleId: string }) {
   }
 
   const paragraphs = splitParagraphsWithOffset(article.body);
+  const difficulty = assessArticleDifficulty(article.body);
   const existingWord = selectedWord
     ? state.words.find(
         (word) => word.normalizedTerm === normalizeWord(selectedWord.term),
@@ -127,16 +134,25 @@ export function ReaderPage({ articleId }: { articleId: string }) {
         >
           ← 返回文章库
         </button>
-        <p className="eyebrow">{article.source}</p>
+        <p className="eyebrow">
+          {article.source} · {difficulty.label} · 约{" "}
+          {estimateReadingMinutes(article.body)} 分钟
+        </p>
         <h1>{article.title}</h1>
         <p>{article.licenseNote}</p>
       </header>
 
       <ReaderToolbar
+        mode={readingMode}
         onChangeFontSize={(fontSize) => updateSettings({ fontSize })}
         onChangeLineHeight={(lineHeight) =>
           updateSettings({ lineHeight: Number(lineHeight.toFixed(1)) })
         }
+        onChangeMode={(mode) => {
+          setReadingMode(mode);
+          setSelectedWord(null);
+          setSelectedSentence(null);
+        }}
         onToggleTheme={() =>
           updateSettings({
             theme: state.settings.theme === "warm" ? "light" : "warm",
@@ -146,33 +162,57 @@ export function ReaderPage({ articleId }: { articleId: string }) {
         settings={state.settings}
       />
 
+      {readingMode === "sentence" && (
+        <p className="sentence-mode-hint" role="status">
+          句子模式：点击任意英文句子，打开 AI 翻译与结构解析。
+        </p>
+      )}
+
       <article className="reader-body" lang="en">
-        {paragraphs.map((paragraph) => (
-          <p key={paragraph.offset}>
-            {tokenizeEnglishText(paragraph.text).map((token) =>
-              token.type === "word" ? (
+        {paragraphs.map((paragraph) =>
+          readingMode === "word" ? (
+            <p key={paragraph.offset}>
+              {tokenizeEnglishText(paragraph.text).map((token) =>
+                token.type === "word" ? (
+                  <button
+                    className="word-token"
+                    key={`${paragraph.offset}-${token.offset}`}
+                    onClick={() =>
+                      handleWordSelect(
+                        token.value,
+                        token.offset,
+                        paragraph.offset,
+                      )
+                    }
+                    type="button"
+                  >
+                    {token.value}
+                  </button>
+                ) : (
+                  <span key={`${paragraph.offset}-${token.offset}`}>
+                    {token.value}
+                  </span>
+                ),
+              )}
+            </p>
+          ) : (
+            <div className="sentence-paragraph" key={paragraph.offset}>
+              {splitSentencesWithOffset(
+                paragraph.text,
+                paragraph.offset,
+              ).map((sentence) => (
                 <button
-                  className="word-token"
-                  key={`${paragraph.offset}-${token.offset}`}
-                  onClick={() =>
-                    handleWordSelect(
-                      token.value,
-                      token.offset,
-                      paragraph.offset,
-                    )
-                  }
+                  className="sentence-token"
+                  key={sentence.offset}
+                  onClick={() => setSelectedSentence(sentence.text)}
                   type="button"
                 >
-                  {token.value}
+                  {sentence.text}
                 </button>
-              ) : (
-                <span key={`${paragraph.offset}-${token.offset}`}>
-                  {token.value}
-                </span>
-              ),
-            )}
-          </p>
-        ))}
+              ))}
+            </div>
+          ),
+        )}
       </article>
 
       {selectedWord && (
@@ -186,10 +226,27 @@ export function ReaderPage({ articleId }: { articleId: string }) {
           existingWord={existingWord}
           key={selectedWord.term}
           onClose={() => setSelectedWord(null)}
-          onSave={() =>
-            saveWord(selectedWord.term, selectedWord.sentence, article)
+          onSave={(lexicon) =>
+            saveWord(
+              selectedWord.term,
+              selectedWord.sentence,
+              article,
+              lexicon,
+            )
           }
           term={selectedWord.term}
+        />
+      )}
+      {selectedSentence && (
+        <SentenceCard
+          aiConfig={{
+            endpoint: state.settings.aiEndpoint,
+            model: state.settings.aiModel,
+            apiKey: aiApiKey,
+          }}
+          key={selectedSentence}
+          onClose={() => setSelectedSentence(null)}
+          sentence={selectedSentence}
         />
       )}
     </main>

@@ -7,6 +7,7 @@ import {
   estimateReadingMinutes,
   type ArticleInput,
 } from "../services/articleService";
+import { assessArticleDifficulty } from "../services/difficultyService";
 import { useAppState } from "../state/useAppState";
 
 function ArticleCard({
@@ -19,12 +20,16 @@ function ArticleCard({
   onOpen: () => void;
 }) {
   const progress = Math.round(article.readingProgress * 100);
+  const difficulty = assessArticleDifficulty(article.body);
 
   return (
     <article className="article-card">
       <div className="article-card-top">
         <span className="article-source">{article.source}</span>
-        {isSample && <span className="sample-label">示例</span>}
+        <div className="article-badges">
+          <span className="difficulty-label">{difficulty.label}</span>
+          {isSample && <span className="sample-label">示例</span>}
+        </div>
       </div>
       <h2>{article.title}</h2>
       <p className="article-excerpt">

@@ -9,6 +9,11 @@ export interface ParagraphWithOffset {
   offset: number;
 }
 
+export interface SentenceWithOffset {
+  text: string;
+  offset: number;
+}
+
 const wordPattern = /[A-Za-z]+(?:[’'][A-Za-z]+)*/g;
 
 export function tokenizeEnglishText(text: string): TextToken[] {
@@ -108,4 +113,28 @@ export function findSentenceAtOffset(text: string, targetOffset: number): string
   }
 
   return paragraph.text.slice(start, nextBoundary).trim();
+}
+
+export function splitSentencesWithOffset(
+  text: string,
+  baseOffset = 0,
+): SentenceWithOffset[] {
+  const sentences: SentenceWithOffset[] = [];
+  const pattern = /[^.!?]+[.!?]+(?:["'”’)\]]*)?|[^.!?]+$/g;
+
+  for (const match of text.matchAll(pattern)) {
+    const raw = match[0];
+    const sentence = raw.trim();
+    if (!sentence) {
+      continue;
+    }
+
+    const leadingSpace = raw.search(/\S/);
+    sentences.push({
+      text: sentence,
+      offset: baseOffset + (match.index ?? 0) + Math.max(0, leadingSpace),
+    });
+  }
+
+  return sentences;
 }

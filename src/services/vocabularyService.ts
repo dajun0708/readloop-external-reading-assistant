@@ -5,6 +5,7 @@ interface BuildWordInput {
   term: string;
   contextSentence: string;
   article: Article;
+  lexicon?: LexiconEntry;
 }
 
 interface BuildWordOptions {
@@ -34,12 +35,83 @@ export function lookupLexicon(term: string): LexiconEntry | undefined {
   return undefined;
 }
 
+let coreDictionaryPromise: Promise<Record<string, LexiconEntry>> | null = null;
+
+async function loadCoreDictionary(): Promise<Record<string, LexiconEntry>> {
+  if (!coreDictionaryPromise) {
+    coreDictionaryPromise = fetch("/data/ecdict-core.json")
+      .then(async (response) => {
+        if (!response.ok) {
+          throw new Error(`Dictionary request failed: ${response.status}`);
+        }
+        return (await response.json()) as Record<string, LexiconEntry>;
+      })
+      .catch(() => ({}));
+  }
+
+  return coreDictionaryPromise;
+}
+
+function candidateForms(term: string): string[] {
+  const normalized = normalizeWord(term);
+  const candidates = new Set([normalized]);
+
+  if (normalized.endsWith("ies") && normalized.length > 4) {
+    candidates.add(`${normalized.slice(0, -3)}y`);
+  }
+  if (normalized.endsWith("ing") && normalized.length > 5) {
+    candidates.add(normalized.slice(0, -3));
+    candidates.add(`${normalized.slice(0, -3)}e`);
+  }
+  if (normalized.endsWith("ed") && normalized.length > 4) {
+    candidates.add(normalized.slice(0, -2));
+    candidates.add(`${normalized.slice(0, -2)}e`);
+  }
+  if (normalized.endsWith("es") && normalized.length > 4) {
+    candidates.add(normalized.slice(0, -2));
+  }
+  if (normalized.endsWith("s") && normalized.length > 3) {
+    candidates.add(normalized.slice(0, -1));
+  }
+  if (normalized.endsWith("ly") && normalized.length > 4) {
+    candidates.add(normalized.slice(0, -2));
+  }
+
+  return [...candidates];
+}
+
+export function findDictionaryEntry(
+  dictionary: Record<string, LexiconEntry>,
+  term: string,
+): LexiconEntry | undefined {
+  for (const candidate of candidateForms(term)) {
+    const entry = dictionary[candidate];
+    if (entry) {
+      return entry;
+    }
+  }
+
+  return undefined;
+}
+
+export async function lookupOfflineDictionary(
+  term: string,
+): Promise<LexiconEntry | undefined> {
+  const local = lookupLexicon(term);
+  if (local) {
+    return local;
+  }
+
+  const dictionary = await loadCoreDictionary();
+  return findDictionaryEntry(dictionary, term);
+}
+
 export function buildWordEntry(
   input: BuildWordInput,
   options: BuildWordOptions = {},
 ): WordEntry {
   const normalizedTerm = normalizeWord(input.term);
-  const lexicon = lookupLexicon(normalizedTerm);
+  const lexicon = input.lexicon ?? lookupLexicon(normalizedTerm);
   const idFactory = options.idFactory ?? (() => crypto.randomUUID());
   const now = options.now ?? (() => new Date());
   const createdAt = now();

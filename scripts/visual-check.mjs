@@ -18,6 +18,7 @@ const clickTexts = process.env.CLICK_TEXTS
   : [clickText, clickTextAfter, clickTextAfter2, clickTextAfter3].filter(
       Boolean,
     );
+const waitAfterClicks = Number(process.env.WAIT_AFTER_CLICKS_MS ?? 400);
 const screenshotName =
   process.env.SCREENSHOT_NAME ?? `home-${width}x${height}.png`;
 const debugPort = 9300 + Math.floor(Math.random() * 400);
@@ -180,7 +181,7 @@ try {
       })()`,
       awaitPromise: true,
     });
-    await sleep(400);
+    await sleep(waitAfterClicks);
   }
 
   if (process.env.RELOAD_AFTER_CLICKS === "true") {
@@ -199,8 +200,11 @@ try {
       status: document.querySelector('[role="status"]')?.innerText,
       location: window.location.hash,
       selectedWord: document.querySelector('.word-drawer h2')?.innerText ?? null,
+      wordMeanings: Array.from(document.querySelectorAll('.word-meanings li')).map((item) => item.textContent),
+      selectedSentence: document.querySelector('.selected-sentence')?.textContent ?? null,
       saveButton: document.querySelector('.word-save-button')?.textContent ?? null,
       aiFeedback: document.querySelector('.ai-feedback')?.textContent ?? null,
+      readerBackground: document.querySelector('.reader-page') ? getComputedStyle(document.querySelector('.reader-page')).backgroundColor : null,
       reviewWord: document.querySelector('.review-card h2')?.innerText ?? null,
       reviewCounter: document.querySelector('.review-counter')?.innerText ?? null,
       reviewComplete: document.querySelector('.review-complete h2')?.innerText ?? null,
