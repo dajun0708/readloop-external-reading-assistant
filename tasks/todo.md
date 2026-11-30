@@ -41,7 +41,7 @@
 ## Phase 3: Product Experience
 
 - [x] Task 8: Build the home dashboard and calendar.
-- [ ] Task 9: Add settings, privacy, and data controls.
+- [x] Task 9: Add settings, privacy, and data controls.
 - [ ] Task 10: Add optional AI context and sentence analysis.
 
 ## Checkpoint: Product Experience

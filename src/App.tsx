@@ -2,9 +2,9 @@ import { AppNavigation } from "./components/AppNavigation";
 import { useHashRoute } from "./hooks/useHashRoute";
 import { HomePage } from "./pages/HomePage";
 import { LibraryPage } from "./pages/LibraryPage";
-import { PlaceholderPage } from "./pages/PlaceholderPage";
 import { ReaderPage } from "./pages/ReaderPage";
 import { ReviewPage } from "./pages/ReviewPage";
+import { SettingsPage } from "./pages/SettingsPage";
 import { VocabularyPage } from "./pages/VocabularyPage";
 import { AppStateProvider } from "./state/AppStateProvider";
 import "./styles/app.css";
@@ -37,13 +37,7 @@ function RoutedApp() {
     }
 
     if (page === "settings") {
-      return (
-        <PlaceholderPage
-          eyebrow="SETTINGS"
-          title="设置正在准备"
-          description="阅读偏好、隐私说明和数据管理会集中在这个页面。"
-        />
-      );
+      return <SettingsPage />;
     }
 
     return <HomePage />;

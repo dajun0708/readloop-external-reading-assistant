@@ -16,7 +16,12 @@ import {
   type ArticleInput,
   findDuplicateArticle,
 } from "../services/articleService";
-import { loadState, saveState } from "../services/storage";
+import {
+  clearState,
+  createInitialState,
+  loadState,
+  saveState,
+} from "../services/storage";
 import {
   buildWordEntry,
   deleteWordEntry,
@@ -157,8 +162,9 @@ export function AppStateProvider({ children }: { children: ReactNode }) {
     }));
   }, []);
 
-  const resetState = useCallback(() => {
-    setState(loadState());
+  const clearAllData = useCallback(() => {
+    clearState();
+    setState(createInitialState());
   }, []);
 
   const value = useMemo(
@@ -173,7 +179,7 @@ export function AppStateProvider({ children }: { children: ReactNode }) {
       openArticle,
       updateReadingProgress,
       updateSettings,
-      resetState,
+      clearAllData,
     }),
     [
       state,
@@ -186,7 +192,7 @@ export function AppStateProvider({ children }: { children: ReactNode }) {
       openArticle,
       updateReadingProgress,
       updateSettings,
-      resetState,
+      clearAllData,
     ],
   );
 

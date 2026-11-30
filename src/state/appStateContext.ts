@@ -27,7 +27,7 @@ export interface AppStateContextValue {
   openArticle: (articleId: string) => void;
   updateReadingProgress: (articleId: string, progress: number) => void;
   updateSettings: (settings: Partial<AppSettings>) => void;
-  resetState: () => void;
+  clearAllData: () => void;
 }
 
 export const AppStateContext = createContext<AppStateContextValue | null>(null);
