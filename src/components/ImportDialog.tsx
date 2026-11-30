@@ -1,10 +1,10 @@
 import {
-  useEffect,
   useRef,
   useState,
   type ChangeEvent,
   type FormEvent,
 } from "react";
+import { useDialogFocusTrap } from "../hooks/useDialogFocusTrap";
 import {
   validateArticleInput,
   type ArticleInputErrors,
@@ -32,22 +32,13 @@ const emptyInput: ArticleInput = {
 };
 
 export function ImportDialog({ onClose, onSubmit }: ImportDialogProps) {
+  const dialogRef = useRef<HTMLElement>(null);
   const titleRef = useRef<HTMLInputElement>(null);
   const [mode, setMode] = useState<ImportMode>("paste");
   const [input, setInput] = useState<ArticleInput>(emptyInput);
   const [errors, setErrors] = useState<ImportErrors>({});
 
-  useEffect(() => {
-    titleRef.current?.focus();
-    const handleKeyDown = (event: KeyboardEvent) => {
-      if (event.key === "Escape") {
-        onClose();
-      }
-    };
-
-    window.addEventListener("keydown", handleKeyDown);
-    return () => window.removeEventListener("keydown", handleKeyDown);
-  }, [onClose]);
+  useDialogFocusTrap(dialogRef, onClose);
 
   const setField = (field: keyof ArticleInput, value: string) => {
     setInput((current) => ({ ...current, [field]: value }));
@@ -97,6 +88,7 @@ export function ImportDialog({ onClose, onSubmit }: ImportDialogProps) {
         aria-labelledby="import-title"
         aria-modal="true"
         className="dialog"
+        ref={dialogRef}
         role="dialog"
       >
         <div className="dialog-heading">
@@ -151,6 +143,7 @@ export function ImportDialog({ onClose, onSubmit }: ImportDialogProps) {
               <span>标题</span>
               <input
                 aria-invalid={Boolean(errors.title)}
+                data-autofocus
                 onChange={(event) => setField("title", event.target.value)}
                 ref={titleRef}
                 value={input.title}

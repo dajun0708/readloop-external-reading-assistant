@@ -146,7 +146,7 @@ export function ReaderPage({ articleId }: { articleId: string }) {
         settings={state.settings}
       />
 
-      <article className="reader-body">
+      <article className="reader-body" lang="en">
         {paragraphs.map((paragraph) => (
           <p key={paragraph.offset}>
             {tokenizeEnglishText(paragraph.text).map((token) =>

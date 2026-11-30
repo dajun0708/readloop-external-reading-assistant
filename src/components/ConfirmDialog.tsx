@@ -1,4 +1,5 @@
-import { useEffect, useRef } from "react";
+import { useRef } from "react";
+import { useDialogFocusTrap } from "../hooks/useDialogFocusTrap";
 
 interface ConfirmDialogProps {
   title: string;
@@ -15,19 +16,9 @@ export function ConfirmDialog({
   onCancel,
   onConfirm,
 }: ConfirmDialogProps) {
+  const dialogRef = useRef<HTMLElement>(null);
   const cancelRef = useRef<HTMLButtonElement>(null);
-
-  useEffect(() => {
-    cancelRef.current?.focus();
-    const handleKeyDown = (event: KeyboardEvent) => {
-      if (event.key === "Escape") {
-        onCancel();
-      }
-    };
-
-    window.addEventListener("keydown", handleKeyDown);
-    return () => window.removeEventListener("keydown", handleKeyDown);
-  }, [onCancel]);
+  useDialogFocusTrap(dialogRef, onCancel);
 
   return (
     <div className="dialog-backdrop">
@@ -35,6 +26,7 @@ export function ConfirmDialog({
         aria-labelledby="confirm-title"
         aria-modal="true"
         className="dialog confirm-dialog"
+        ref={dialogRef}
         role="alertdialog"
       >
         <p className="eyebrow">PLEASE CONFIRM</p>
@@ -43,6 +35,7 @@ export function ConfirmDialog({
         <div className="dialog-actions">
           <button
             className="button"
+            data-autofocus
             onClick={onCancel}
             ref={cancelRef}
             type="button"

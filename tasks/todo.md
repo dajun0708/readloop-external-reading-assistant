@@ -52,7 +52,7 @@
 
 ## Phase 4: Submission Readiness
 
-- [ ] Task 11: Accessibility, responsive, and performance pass.
+- [x] Task 11: Accessibility, responsive, and performance pass.
 - [ ] Task 12: Complete documentation and submission package.
 
 ## Final Gate

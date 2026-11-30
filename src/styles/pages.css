@@ -1298,3 +1298,9 @@
     gap: var(--space-4);
   }
 }
+
+@media (min-width: 721px) and (max-width: 900px) {
+  .word-drawer {
+    bottom: 6.25rem;
+  }
+}
