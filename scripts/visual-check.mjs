@@ -68,6 +68,7 @@ function connect(webSocketUrl) {
   return new Promise((resolve, reject) => {
     const socket = new WebSocket(webSocketUrl);
     const pending = new Map();
+    const runtimeErrors = [];
     let requestId = 0;
 
     socket.addEventListener("open", () => {
@@ -84,11 +85,35 @@ function connect(webSocketUrl) {
         close() {
           socket.close();
         },
+        getRuntimeErrors() {
+          return runtimeErrors;
+        },
       });
     });
 
     socket.addEventListener("message", (event) => {
       const message = JSON.parse(event.data.toString());
+
+      if (message.method === "Runtime.exceptionThrown") {
+        runtimeErrors.push(
+          message.params?.exceptionDetails?.text ?? "Unhandled exception",
+        );
+      }
+
+      if (
+        message.method === "Runtime.consoleAPICalled" &&
+        message.params?.type === "error"
+      ) {
+        runtimeErrors.push("console.error");
+      }
+
+      if (
+        message.method === "Log.entryAdded" &&
+        message.params?.entry?.level === "error"
+      ) {
+        runtimeErrors.push(message.params.entry.text ?? "Browser log error");
+      }
+
       const callback = pending.get(message.id);
 
       if (!callback) {
@@ -134,6 +159,7 @@ try {
   client = await connect(target.webSocketDebuggerUrl);
   await client.send("Page.enable");
   await client.send("Runtime.enable");
+  await client.send("Log.enable");
   await client.send("Emulation.setDeviceMetricsOverride", {
     width,
     height,
@@ -194,9 +220,16 @@ try {
   await writeFile(screenshotPath, Buffer.from(screenshot.data, "base64"));
 
   const parsedMetrics = JSON.parse(metrics.result.value);
-  console.log(JSON.stringify({ ...parsedMetrics, screenshotPath }, null, 2));
+  const runtimeErrors = client.getRuntimeErrors();
+  console.log(
+    JSON.stringify(
+      { ...parsedMetrics, runtimeErrors, screenshotPath },
+      null,
+      2,
+    ),
+  );
 
-  if (parsedMetrics.hasOverflow) {
+  if (parsedMetrics.hasOverflow || runtimeErrors.length > 0) {
     process.exitCode = 1;
   }
 } finally {

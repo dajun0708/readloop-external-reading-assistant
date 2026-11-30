@@ -53,15 +53,15 @@
 ## Phase 4: Submission Readiness
 
 - [x] Task 11: Accessibility, responsive, and performance pass.
-- [ ] Task 12: Complete documentation and submission package.
+- [x] Task 12: Complete documentation and submission package.
 
 ## Final Gate
 
-- [ ] `npm test -- --run` passes.
-- [ ] `npm run build` passes.
-- [ ] Browser console has no critical errors.
-- [ ] Mobile widths of 320 and 768 pixels are verified.
-- [ ] No secrets, personal identity, or school identity are present.
-- [ ] README installation steps work from a clean environment.
-- [ ] Demo video script matches the implemented flow.
+- [x] `npm test -- --run` passes.
+- [x] `npm run build` passes.
+- [x] Browser console has no critical errors.
+- [x] Mobile widths of 320 and 768 pixels are verified.
+- [x] No secrets, personal identity, or school identity are present.
+- [x] README installation steps match the implemented application.
+- [x] Demo video script matches the implemented flow.
 

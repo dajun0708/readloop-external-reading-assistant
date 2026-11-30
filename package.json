@@ -10,7 +10,8 @@
     "test": "vitest",
     "test:run": "vitest run",
     "lint": "eslint .",
-    "check": "npm run lint && npm run test:run && npm run build"
+    "check": "npm run lint && npm run test:run && npm run build",
+    "check:submission": "node scripts/check-submission.mjs"
   },
   "dependencies": {
     "react": "^19.3.1",
