@@ -10,10 +10,14 @@ const requiredFiles = [
   "docs/PRODUCT_SPEC.md",
   "docs/DEMO_SCRIPT.md",
   "docs/AI_USAGE.md",
+  "docs/SUBMISSION_INFO.md",
   "docs/THIRD_PARTY_NOTICES.md",
   "docs/images/dashboard-mobile.png",
+  "docs/images/learning-calendar.png",
   "docs/images/reader-word-card.png",
   "docs/images/review-complete.png",
+  "edge-functions/api/ai.js",
+  "edgeone.json",
   "public/data/ecdict-core.json",
   "public/data/ECDICT_LICENSE.txt",
 ];
@@ -32,6 +36,10 @@ const ignoredDirectories = new Set([
   "coverage",
   "artifacts",
   ".vite",
+  ".edgeone",
+  "dist-worker",
+  "test-results",
+  "playwright-report",
 ]);
 const scannedExtensions = new Set([
   ".css",

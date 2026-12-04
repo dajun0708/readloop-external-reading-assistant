@@ -27,6 +27,10 @@ ReadLoop 是一个本地优先的外刊学习工具，把真实英文文章、�
 
 ![ReadLoop 复习完成](docs/images/review-complete.png)
 
+### 年度学习日历
+
+![ReadLoop 年度学习日历](docs/images/learning-calendar.png)
+
 ## 已实现功能
 
 - 两篇原创内置英文示例文章。
