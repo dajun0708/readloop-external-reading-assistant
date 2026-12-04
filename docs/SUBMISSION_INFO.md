@@ -9,6 +9,7 @@
 - 参赛形式：个人
 - 团队人数：1 人
 - 目标提交日期：2026-12-06
+- 开源仓库：https://cnb.cool/readloop-2026/readloop
 
 ## 成员分工
 
@@ -29,7 +30,7 @@ AI 编程工具在本项目中承担辅助编码、测试生成和文档整理�
 
 | 材料 | 位置 | 状态 |
 |---|---|---|
-| 项目源代码 | Git 仓库根目录 | 待上传开源平台 |
+| 项目源代码 | [CNB 开源仓库](https://cnb.cool/readloop-2026/readloop) | 已公开 |
 | 项目说明 | [README.md](../README.md) | 已完成 |
 | 产品规格 | [PRODUCT_SPEC.md](PRODUCT_SPEC.md) | 已完成 |
 | 演示脚本 | [DEMO_SCRIPT.md](DEMO_SCRIPT.md) | 已完成 |
