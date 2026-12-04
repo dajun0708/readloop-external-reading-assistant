@@ -43,10 +43,12 @@ ReadLoop 是一个本地优先的外刊学习工具，把真实英文文章、�
 - 生词搜索、掌握度筛选、掌握度修改和二次确认删除。
 - 本地日期边界下计算的间隔复习：1、3、7、14、30 天。
 - 今日到期复习；没有到期词时可进入自由练习。
-- 阅读和复习打卡、连续学习天数和 14 天活动日历。
+- 阅读和复习打卡、连续学习天数和 14 天活动概览。
+- 点击首页“最近学习”可查看年度 12 个月记录，并按月份查看每日阅读文章、复习词数和学习分钟。
 - 学习数据导出为 JSON。
 - 设置页二次确认清空本地数据。
-- 可选 OpenAI 兼容接口的 AI 语境释义和长难句解析。
+- 默认通过 EdgeOne 服务端代理使用共享 DeepSeek 额度，访问者无需填写 API Key。
+- AI 语境释义和长难句解析保留自带 Key 的高级备用模式。
 - AI 未配置、超时或失败时，核心阅读与复习流程仍然可用。
 
 ## 技术栈
@@ -57,9 +59,11 @@ ReadLoop 是一个本地优先的外刊学习工具，把真实英文文章、�
 - Vitest + Testing Library
 - 原生 CSS 设计令牌和响应式布局
 - 浏览器 `localStorage`
+- EdgeOne Edge Functions + Blob 共享 AI 代理与配额账本
 - 可选 OpenAI-compatible Chat Completions 接口
 
-首版没有账号、后端数据库和云同步，降低部署成本和隐私暴露面。
+首版没有账号和学习数据云同步，降低部署成本和隐私暴露面。共享 AI
+代理只保存配额计数、预算估算和不可逆的访客哈希，不保存原始 IP。
 
 ## 运行环境
 
@@ -122,35 +126,40 @@ npm run check:submission
 3. 点击英文单词查看当前语境，加入生词本。
 4. 到“生词本”搜索、筛选或修改掌握度。
 5. 到“复习”完成到期单词；没有到期词时可自由练习。
-6. 回到首页查看阅读进度、连续天数和活动日历。
+6. 回到首页查看阅读进度和连续天数；点击“最近学习”可按月份查看全年学习档案。
 7. 刷新或重新打开页面后，学习数据仍保存在当前浏览器。
 
 文件导入支持 TXT、Markdown 和 Word `.docx`。旧版 `.doc`、PDF
 暂不支持，可另存为 `.docx`/TXT 或直接粘贴正文。
 
-## AI 配置
+## AI 体验
 
-在“设置”中填写兼容 OpenAI Chat Completions 的接口地址、模型名称和 API Key。
+比赛版默认请求 `/api/ai` 共享代理，访问者不需要接触 API Key。
 
-- DeepSeek 当前接口：`https://api.deepseek.com/chat/completions`
-- DeepSeek 快速模型：`deepseek-flash`
-- API Key 只保存在当前 React 内存状态中。
-- 刷新页面后 Key 会自动丢失，需要重新输入。
-- Key 不写入 localStorage、源码、README 或导出文件。
-- 只有用户主动点击 AI 功能时，才会发送当前单词或句子。
-- 第三方接口必须允许浏览器跨域请求；CORS 配置由服务提供方决定。
+- 每位访问者每天最多 20 次 AI 请求。
+- 每位访问者每分钟最多 6 次。
+- 全站每天最多 100 次。
+- ReadLoop 的应用侧预算估算达到 5 元后停止调用。
+- DeepSeek 使用 `deepseek-flash` 非思考模式。
+- Key 只配置在 EdgeOne 服务端环境变量，不进入前端构建、localStorage 或导出文件。
+- 后端只接受结构化的单词或句子任务，并限制正文大小和输出长度。
 - AI 结果仅作为阅读提示，不能替代基础释义和用户判断。
+
+“设置 → AI 体验 → 高级”保留自带 OpenAI-compatible 接口的备用模式。
 
 ## 本地数据与隐私
 
 - 文章、阅读设置、生词、复习记录和打卡数据默认保存在浏览器 `localStorage`。
 - 清除浏览器站点数据或使用设置页“清空全部数据”会删除这些记录。
 - 数据导出功能生成 JSON 文件，不包含 API Key。
+- 共享 AI 代理以不可逆 HMAC 哈希识别访问者，Blob 不保存原始 IP。
+- 只有主动请求 AI 时，当前单词或句子才会经过共享代理发送给 DeepSeek。
 - 示例文章均为项目原创学习材料，不包含第三方付费文章正文。
 
 详细声明见：
 
 - [AI 工具使用声明](docs/AI_USAGE.md)
+- [参赛提交信息与成员分工](docs/SUBMISSION_INFO.md)
 - [第三方资源与许可证](docs/THIRD_PARTY_NOTICES.md)
 
 ## 项目结构
@@ -161,10 +170,12 @@ npm run check:submission
 │   ├── PRODUCT_SPEC.md
 │   ├── DEMO_SCRIPT.md
 │   ├── AI_USAGE.md
+│   ├── SUBMISSION_INFO.md
 │   ├── THIRD_PARTY_NOTICES.md
 │   └── images/
 ├── scripts/
 │   ├── check-submission.mjs
+│   ├── set-deepseek-secret.ps1
 │   └── visual-check.mjs
 ├── src/
 │   ├── components/
@@ -177,7 +188,11 @@ npm run check:submission
 │   ├── styles/
 │   ├── test/
 │   └── utils/
+├── edge-functions/
+│   └── api/
+│       └── ai.js
 ├── eslint.config.js
+├── edgeone.json
 ├── index.html
 ├── package.json
 ├── tsconfig.json
@@ -191,8 +206,28 @@ npm run check:submission
 - 单词按小写规范化后去重；重复保存会更新语境但保留掌握度和历史。
 - 存储层会过滤损坏记录，异常 localStorage 不会导致应用白屏。
 - AI 请求设置了超时和可读错误，不阻塞基础流程。
+- 共享 AI 配额通过 EdgeOne Blob 强一致读取，支持全站、访客和分钟级限制。
+- 每次 AI 调用先预留最坏成本，再按实际 tokens 结算；服务端异常时保留保守预算记录。
 - 对话框支持 Escape 关闭、初始焦点、Tab 焦点循环和关闭后焦点恢复。
 - 页面在 320、390、768、1440 像素宽度下完成浏览器验证。
+
+## EdgeOne 部署
+
+生产环境由 EdgeOne Makers 同时提供静态前端和 `/api/ai` 边缘函数。
+
+```powershell
+npm run dev:edgeone
+npm run deploy:edgeone
+```
+
+DeepSeek Key 通过安全脚本配置到 EdgeOne 环境变量，不写入仓库：
+
+```powershell
+powershell -ExecutionPolicy Bypass -File .\scripts\set-deepseek-secret.ps1
+```
+
+成功标志：EdgeOne 输出部署域名。中国大陆网络下，默认项目域名和部署域名
+需要使用控制台生成的 3 小时预览链接；源代码提交不依赖该临时链接。
 
 ## 许可证
 

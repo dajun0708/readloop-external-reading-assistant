@@ -1,8 +1,11 @@
 node_modules/
 dist/
+dist-worker/
 coverage/
 .env
 .env.*
+.dev.vars
+.dev.vars.*
 !.env.example
 .vscode/
 .vite/
@@ -12,3 +15,7 @@ playwright-report/
 artifacts/
 *.log
 .DS_Store
+
+# Tencent Cloud EdgeOne
+.edgeone/*
+.tef_dist/*

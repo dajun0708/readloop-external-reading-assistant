@@ -169,6 +169,30 @@
   border-radius: var(--radius-md);
 }
 
+.activity-panel--interactive {
+  position: relative;
+  transition:
+    border-color 160ms ease,
+    background-color 160ms ease;
+}
+
+.activity-panel--interactive:hover {
+  background: var(--color-surface);
+  border-color: var(--color-accent);
+}
+
+.activity-panel-hit-area {
+  position: absolute;
+  z-index: 1;
+  inset: 0;
+  width: 100%;
+  padding: 0;
+  background: transparent;
+  border: 0;
+  border-radius: inherit;
+  cursor: pointer;
+}
+
 .activity-panel > p {
   margin: var(--space-4) 0 0;
   color: var(--color-ink-soft);
@@ -206,6 +230,253 @@
 
 .activity-calendar i {
   display: none;
+}
+
+.learning-history-dialog {
+  width: min(100%, 62rem);
+}
+
+.learning-history-intro {
+  margin: var(--space-2) 0 0;
+  color: var(--color-ink-soft);
+  line-height: 1.65;
+}
+
+.learning-history-yearbar {
+  display: grid;
+  grid-template-columns: 2.5rem minmax(0, 1fr) 2.5rem;
+  gap: var(--space-3);
+  align-items: center;
+  margin-top: var(--space-6);
+  padding: var(--space-3);
+  background: var(--color-surface-strong);
+  border-radius: var(--radius-md);
+  text-align: center;
+}
+
+.learning-history-yearbar > div {
+  display: grid;
+  gap: 0.1rem;
+}
+
+.learning-history-yearbar strong {
+  font-family: var(--font-reading);
+  font-size: 1.65rem;
+  font-weight: 500;
+}
+
+.learning-history-yearbar span {
+  color: var(--color-ink-soft);
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+}
+
+.icon-button:disabled {
+  cursor: not-allowed;
+  opacity: 0.3;
+}
+
+.icon-button:disabled:hover {
+  color: var(--color-ink-soft);
+  background: transparent;
+}
+
+.learning-history-summary {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: var(--space-2);
+  margin: var(--space-4) 0 0;
+}
+
+.learning-history-summary > div {
+  padding: var(--space-3) var(--space-4);
+  background: rgb(255 253 248 / 82%);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-sm);
+}
+
+.learning-history-summary dt {
+  color: var(--color-ink-soft);
+  font-size: 0.7rem;
+  font-weight: 700;
+}
+
+.learning-history-summary dd {
+  margin: var(--space-1) 0 0;
+  font-family: var(--font-reading);
+  font-size: 1.8rem;
+  font-weight: 500;
+  line-height: 1;
+}
+
+.learning-history-summary small {
+  color: var(--color-ink-soft);
+  font-family: system-ui, sans-serif;
+  font-size: 0.68rem;
+  font-weight: 700;
+}
+
+.learning-history-months {
+  display: grid;
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  gap: var(--space-2);
+  margin: var(--space-6) 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.learning-history-months button {
+  display: grid;
+  width: 100%;
+  min-height: 4.4rem;
+  gap: var(--space-1);
+  padding: var(--space-2);
+  color: var(--color-ink-soft);
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-sm);
+  cursor: pointer;
+}
+
+.learning-history-months button:hover {
+  border-color: var(--color-accent);
+}
+
+.learning-history-months button.has-activity {
+  color: var(--color-accent-strong);
+  background: var(--color-accent-soft);
+}
+
+.learning-history-months button.is-selected {
+  color: var(--color-surface);
+  background: var(--color-accent);
+  border-color: var(--color-accent);
+}
+
+.learning-history-months span {
+  font-size: 0.75rem;
+  font-weight: 700;
+}
+
+.learning-history-months strong {
+  font-family: var(--font-reading);
+  font-size: 1.1rem;
+  font-weight: 500;
+}
+
+.learning-history-month {
+  margin-top: var(--space-6);
+  padding-top: var(--space-5);
+  border-top: 1px solid var(--color-border);
+}
+
+.learning-history-month-heading {
+  display: flex;
+  gap: var(--space-4);
+  align-items: flex-end;
+  justify-content: space-between;
+}
+
+.learning-history-month-heading .eyebrow {
+  margin-bottom: var(--space-1);
+}
+
+.learning-history-month-heading h3 {
+  margin: 0;
+  font-family: var(--font-reading);
+  font-size: 1.8rem;
+  font-weight: 500;
+}
+
+.learning-history-month-heading > span {
+  color: var(--color-ink-soft);
+  font-size: 0.76rem;
+}
+
+.learning-history-days {
+  margin: var(--space-4) 0 0;
+  padding: 0;
+  border-top: 1px solid var(--color-border);
+  list-style: none;
+}
+
+.learning-history-day {
+  display: grid;
+  grid-template-columns: 8rem minmax(0, 1fr);
+  gap: var(--space-5);
+  padding-block: var(--space-4);
+  border-bottom: 1px solid var(--color-border);
+}
+
+.learning-history-day-date {
+  display: grid;
+  align-content: start;
+  gap: var(--space-1);
+}
+
+.learning-history-day-date time {
+  font-family: var(--font-reading);
+  font-size: 1.15rem;
+}
+
+.learning-history-day-date span {
+  color: var(--color-ink-soft);
+  font-size: 0.7rem;
+}
+
+.learning-history-day-detail {
+  min-width: 0;
+}
+
+.learning-history-day-metrics {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+}
+
+.learning-history-day-metrics span {
+  padding: var(--space-1) var(--space-2);
+  color: var(--color-accent-strong);
+  background: var(--color-accent-soft);
+  border-radius: 999px;
+  font-size: 0.7rem;
+}
+
+.learning-history-article-list {
+  display: grid;
+  gap: var(--space-1);
+  margin: var(--space-3) 0 0;
+  padding: 0;
+  color: var(--color-ink);
+  list-style: none;
+}
+
+.learning-history-article-list li {
+  overflow: hidden;
+  font-family: var(--font-reading);
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.learning-history-empty {
+  margin-top: var(--space-4);
+  padding: var(--space-8) var(--space-4);
+  text-align: center;
+  background: var(--color-surface-strong);
+  border-radius: var(--radius-md);
+}
+
+.learning-history-empty strong {
+  font-family: var(--font-reading);
+  font-size: 1.25rem;
+  font-weight: 500;
+}
+
+.learning-history-empty p {
+  margin: var(--space-2) 0 0;
+  color: var(--color-ink-soft);
+  font-size: 0.8rem;
 }
 
 .recent-list {
@@ -877,6 +1148,49 @@
   gap: var(--space-5);
 }
 
+.ai-demo-panel {
+  display: grid;
+  gap: var(--space-2);
+  padding: var(--space-4);
+  color: var(--color-accent-strong);
+  background: var(--color-accent-soft);
+  border: 1px solid rgb(31 107 97 / 14%);
+  border-radius: var(--radius-md);
+}
+
+.ai-demo-panel p,
+.ai-demo-panel small {
+  margin: 0;
+  color: var(--color-ink-soft);
+  line-height: 1.65;
+}
+
+.ai-demo-panel small {
+  font-size: 0.72rem;
+}
+
+.ai-advanced-settings {
+  border-top: 1px solid var(--color-border);
+}
+
+.ai-advanced-settings summary {
+  padding-block: var(--space-4);
+  color: var(--color-ink-soft);
+  cursor: pointer;
+  font-size: 0.82rem;
+  font-weight: 700;
+}
+
+.ai-advanced-fields {
+  display: grid;
+  gap: var(--space-4);
+  padding-top: var(--space-2);
+}
+
+.ai-advanced-fields .button {
+  justify-self: start;
+}
+
 .settings-field {
   display: grid;
   gap: var(--space-2);
@@ -1395,6 +1709,24 @@
 
   .review-actions {
     grid-template-columns: 1fr;
+  }
+
+  .learning-history-summary {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .learning-history-months {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .learning-history-month-heading {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .learning-history-day {
+    grid-template-columns: 1fr;
+    gap: var(--space-2);
   }
 
   .settings-section {

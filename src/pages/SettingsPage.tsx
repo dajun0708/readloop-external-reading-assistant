@@ -2,6 +2,10 @@ import { useState } from "react";
 import { ConfirmDialog } from "../components/ConfirmDialog";
 import type { ReadingTheme } from "../domain/types";
 import { downloadStateExport } from "../services/exportService";
+import {
+  DEFAULT_AI_ENDPOINT,
+  DEFAULT_AI_MODEL,
+} from "../services/aiService";
 import { useAppState } from "../state/useAppState";
 
 export function SettingsPage() {
@@ -20,7 +24,7 @@ export function SettingsPage() {
         <div>
           <p className="eyebrow">PREFERENCES & PRIVACY</p>
           <h1>设置</h1>
-          <p>阅读偏好保存在本地；AI 密钥只保留在当前页面内存中。</p>
+          <p>阅读偏好保存在本地；比赛版默认使用共享 AI 体验额度。</p>
         </div>
       </header>
 
@@ -83,41 +87,67 @@ export function SettingsPage() {
 
       <section aria-labelledby="ai-settings-title" className="settings-section">
         <div className="settings-section-heading">
-          <h2 id="ai-settings-title">AI 配置（可选）</h2>
-          <p>未配置时，阅读、查词、生词本和复习仍然完整可用。</p>
+          <h2 id="ai-settings-title">AI 体验</h2>
+          <p>共享 AI 默认开启，不需要访问者填写接口或 API Key。</p>
         </div>
         <div className="settings-form">
-          <label className="settings-field">
-            <span>接口地址</span>
-            <input
-              onChange={(event) =>
-                updateSettings({ aiEndpoint: event.target.value })
-              }
-              placeholder="https://api.deepseek.com/chat/completions"
-              type="url"
-              value={state.settings.aiEndpoint}
-            />
-          </label>
-          <label className="settings-field">
-            <span>模型名称</span>
-            <input
-              onChange={(event) =>
-                updateSettings({ aiModel: event.target.value })
-              }
-              placeholder="deepseek-flash"
-              value={state.settings.aiModel}
-            />
-          </label>
-          <label className="settings-field">
-            <span>API Key（仅当前页面）</span>
-            <input
-              autoComplete="off"
-              onChange={(event) => setAiApiKey(event.target.value)}
-              placeholder="不会保存到 localStorage"
-              type="password"
-              value={aiApiKey}
-            />
-          </label>
+          <div className="ai-demo-panel">
+            <strong>共享体验额度已启用</strong>
+            <p>
+              每位访问者每天最多 20 次，每分钟最多 6 次；全站每天最多 100
+              次。
+            </p>
+            <small>API Key 只保存在 Cloudflare 服务端，不会发送到浏览器。</small>
+          </div>
+          <details className="ai-advanced-settings">
+            <summary>高级：使用自己的 AI 接口</summary>
+            <div className="ai-advanced-fields">
+              <label className="settings-field">
+                <span>接口地址</span>
+                <input
+                  onChange={(event) =>
+                    updateSettings({ aiEndpoint: event.target.value })
+                  }
+                  placeholder="https://api.deepseek.com/chat/completions"
+                  type="url"
+                  value={state.settings.aiEndpoint}
+                />
+              </label>
+              <label className="settings-field">
+                <span>模型名称</span>
+                <input
+                  onChange={(event) =>
+                    updateSettings({ aiModel: event.target.value })
+                  }
+                  placeholder="deepseek-flash"
+                  value={state.settings.aiModel}
+                />
+              </label>
+              <label className="settings-field">
+                <span>API Key（仅当前页面）</span>
+                <input
+                  autoComplete="off"
+                  onChange={(event) => setAiApiKey(event.target.value)}
+                  placeholder="不会保存到 localStorage"
+                  type="password"
+                  value={aiApiKey}
+                />
+              </label>
+              <button
+                className="button"
+                onClick={() => {
+                  updateSettings({
+                    aiEndpoint: DEFAULT_AI_ENDPOINT,
+                    aiModel: DEFAULT_AI_MODEL,
+                  });
+                  setAiApiKey("");
+                }}
+                type="button"
+              >
+                恢复共享体验
+              </button>
+            </div>
+          </details>
         </div>
       </section>
 
@@ -129,8 +159,8 @@ export function SettingsPage() {
         <ul>
           <li>文章、生词、阅读进度和复习记录保存在浏览器 localStorage。</li>
           <li>清除浏览器站点数据会同时删除学习记录。</li>
-          <li>只有你主动请求 AI 时，当前单词或句子才会发送给配置的服务。</li>
-          <li>API Key 不写入源码、README、导出文件或浏览器持久化存储。</li>
+          <li>只有你主动请求 AI 时，当前单词或句子才会经过共享代理发送给 DeepSeek。</li>
+          <li>共享 API Key 不会发送到浏览器；自带 Key 也不会写入持久化存储。</li>
         </ul>
       </section>
 

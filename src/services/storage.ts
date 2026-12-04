@@ -7,6 +7,10 @@ import {
   type Mastery,
   type WordEntry,
 } from "../domain/types";
+import {
+  DEFAULT_AI_ENDPOINT,
+  DEFAULT_AI_MODEL,
+} from "../services/aiService";
 
 export const STORAGE_KEY = "readloop:state:v1";
 
@@ -14,8 +18,8 @@ const defaultSettings: AppSettings = {
   fontSize: 18,
   lineHeight: 1.8,
   theme: "warm",
-  aiEndpoint: "",
-  aiModel: "",
+  aiEndpoint: DEFAULT_AI_ENDPOINT,
+  aiModel: DEFAULT_AI_MODEL,
 };
 
 const masteries = new Set<Mastery>(["unknown", "fuzzy", "known"]);
@@ -147,8 +151,9 @@ function sanitizeSettings(value: unknown): AppSettings {
       2.4,
     ),
     theme: value.theme === "light" ? "light" : "warm",
-    aiEndpoint: readString(value.aiEndpoint),
-    aiModel: readString(value.aiModel),
+    aiEndpoint:
+      readString(value.aiEndpoint).trim() || defaultSettings.aiEndpoint,
+    aiModel: readString(value.aiModel).trim() || defaultSettings.aiModel,
   };
 }
 

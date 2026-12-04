@@ -4,6 +4,9 @@ export interface AiConfig {
   apiKey: string;
 }
 
+export const DEFAULT_AI_ENDPOINT = "/api/ai";
+export const DEFAULT_AI_MODEL = "deepseek-flash";
+
 export type AiTask =
   | {
       kind: "word";
@@ -58,12 +61,54 @@ function parseContent(payload: unknown): string {
   throw new Error("AI 返回了无法识别的内容，请稍后重试");
 }
 
+function parseProxyContent(payload: unknown): string {
+  if (
+    typeof payload === "object" &&
+    payload !== null &&
+    "answer" in payload &&
+    typeof payload.answer === "string" &&
+    payload.answer.trim()
+  ) {
+    return payload.answer.trim();
+  }
+
+  throw new Error("AI 返回了无法识别的内容，请稍后重试");
+}
+
+async function readErrorMessage(response: Response): Promise<string> {
+  try {
+    const payload = (await response.json()) as unknown;
+    if (
+      typeof payload === "object" &&
+      payload !== null &&
+      "error" in payload &&
+      typeof payload.error === "object" &&
+      payload.error !== null &&
+      "message" in payload.error &&
+      typeof payload.error.message === "string" &&
+      payload.error.message.trim()
+    ) {
+      return payload.error.message.trim();
+    }
+  } catch {
+    return `AI 请求失败（HTTP ${response.status}）`;
+  }
+
+  return `AI 请求失败（HTTP ${response.status}）`;
+}
+
 export async function requestAiExplanation(
   task: AiTask,
   config: AiConfig,
   fetchImpl: typeof fetch = fetch,
 ): Promise<string> {
-  if (!config.endpoint.trim() || !config.model.trim() || !config.apiKey.trim()) {
+  const endpoint = config.endpoint.trim();
+  const isSharedProxy = endpoint === DEFAULT_AI_ENDPOINT;
+
+  if (
+    !endpoint ||
+    (!isSharedProxy && (!config.model.trim() || !config.apiKey.trim()))
+  ) {
     throw new Error("请先在设置中填写 AI 接口、模型和 API Key");
   }
 
@@ -71,31 +116,34 @@ export async function requestAiExplanation(
   const timeout = window.setTimeout(() => controller.abort(), 20_000);
 
   try {
-    const requestBody: Record<string, unknown> = {
-      model: config.model.trim(),
-      temperature: 0.2,
-      messages: [
-        {
-          role: "system",
-          content:
-            "你是英语阅读助教。只根据用户提供的句子解释，不编造上下文；回答简洁、明确，并提醒 AI 结果可能存在误差。",
-        },
-        {
-          role: "user",
-          content: buildUserPrompt(task),
-        },
-      ],
-    };
+    const requestBody: Record<string, unknown> = isSharedProxy
+      ? { task }
+      : {
+          model: config.model.trim(),
+          temperature: 0.2,
+          messages: [
+            {
+              role: "system",
+              content:
+                "你是英语阅读助教。只根据用户提供的句子解释，不编造上下文；回答简洁、明确，并提醒 AI 结果可能存在误差。",
+            },
+            {
+              role: "user",
+              content: buildUserPrompt(task),
+            },
+          ],
+          ...(endpoint.includes("api.deepseek.com")
+            ? { thinking: { type: "disabled" } }
+            : {}),
+        };
 
-    if (config.endpoint.includes("api.deepseek.com")) {
-      requestBody.thinking = { type: "disabled" };
-    }
-
-    const response = await fetchImpl(config.endpoint.trim(), {
+    const response = await fetchImpl(endpoint, {
       method: "POST",
       headers: {
         "Content-Type": "application/json",
-        Authorization: `Bearer ${config.apiKey.trim()}`,
+        ...(!isSharedProxy
+          ? { Authorization: `Bearer ${config.apiKey.trim()}` }
+          : {}),
       },
       body: JSON.stringify(requestBody),
       signal: controller.signal,
@@ -106,10 +154,13 @@ export async function requestAiExplanation(
     }
 
     if (!response.ok) {
-      throw new Error(`AI 请求失败（HTTP ${response.status}）`);
+      throw new Error(await readErrorMessage(response));
     }
 
-    const content = parseContent(await response.json());
+    const payload = (await response.json()) as unknown;
+    const content = isSharedProxy
+      ? parseProxyContent(payload)
+      : parseContent(payload);
     if (!content) {
       throw new Error("AI 没有返回有效内容，请稍后重试");
     }

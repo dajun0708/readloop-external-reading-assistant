@@ -107,4 +107,56 @@ describe("aiService", () => {
     const requestBody = JSON.parse(String(fetchMock.mock.calls[0][1]?.body));
     expect(requestBody.thinking).toEqual({ type: "disabled" });
   });
+
+  it("uses the shared proxy without sending an API key", async () => {
+    const fetchMock = vi.fn<typeof fetch>(async () =>
+      new Response(JSON.stringify({ answer: "共享解析。" }), { status: 200 }),
+    );
+
+    const answer = await requestAiExplanation(
+      { kind: "sentence", sentence: "A shared request." },
+      {
+        endpoint: "/api/ai",
+        model: "deepseek-flash",
+        apiKey: "",
+      },
+      fetchMock,
+    );
+
+    expect(answer).toBe("共享解析。");
+    expect(fetchMock.mock.calls[0][0]).toBe("/api/ai");
+    expect(fetchMock.mock.calls[0][1]?.headers).toEqual({
+      "Content-Type": "application/json",
+    });
+    expect(JSON.parse(String(fetchMock.mock.calls[0][1]?.body))).toEqual({
+      task: { kind: "sentence", sentence: "A shared request." },
+    });
+  });
+
+  it("shows the proxy quota message to the reader", async () => {
+    const fetchMock = vi.fn<typeof fetch>(
+      async () =>
+        new Response(
+          JSON.stringify({
+            error: {
+              code: "DAILY_VISITOR_LIMIT",
+              message: "你今天的 20 次 AI 体验额度已用完，请明天再试。",
+            },
+          }),
+          { status: 429 },
+        ),
+    );
+
+    await expect(
+      requestAiExplanation(
+        { kind: "sentence", sentence: "A limited request." },
+        {
+          endpoint: "/api/ai",
+          model: "deepseek-flash",
+          apiKey: "",
+        },
+        fetchMock,
+      ),
+    ).rejects.toThrow("你今天的 20 次 AI 体验额度已用完");
+  });
 });
