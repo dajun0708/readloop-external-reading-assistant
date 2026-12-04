@@ -4,6 +4,7 @@ const MAX_REQUEST_BYTES = 12_000;
 const MAX_TERM_LENGTH = 96;
 const MAX_SENTENCE_LENGTH = 3_000;
 const MAX_MEANING_LENGTH = 500;
+const MAX_REVIEW_WORDS = 30;
 const REQUEST_BUDGET_UNITS = 35_000_000;
 const TOTAL_BUDGET_UNITS = 5_000_000_000;
 const DEEPSEEK_ENDPOINT = "https://api.deepseek.com/chat/completions";
@@ -77,8 +78,43 @@ function parseTask(payload) {
   }
 
   const task = payload.task;
-  if (task.kind !== "word" && task.kind !== "sentence") {
+  if (
+    task.kind !== "word" &&
+    task.kind !== "sentence" &&
+    task.kind !== "review-context"
+  ) {
     throw new ApiError(400, "INVALID_REQUEST", "不支持的 AI 任务");
+  }
+
+  if (task.kind === "review-context") {
+    if (
+      !Array.isArray(task.words) ||
+      task.words.length === 0 ||
+      task.words.length > MAX_REVIEW_WORDS
+    ) {
+      throw new ApiError(
+        400,
+        "INVALID_REQUEST",
+        `复习目标词数量必须在 1 到 ${MAX_REVIEW_WORDS} 之间`,
+      );
+    }
+
+    return {
+      kind: "review-context",
+      words: task.words.map((word) => {
+        if (typeof word !== "object" || word === null) {
+          throw new ApiError(400, "INVALID_REQUEST", "复习目标词格式不正确");
+        }
+
+        return {
+          term: requiredString(word.term, "目标词", MAX_TERM_LENGTH),
+          meaning:
+            typeof word.meaning === "string" && word.meaning.trim()
+              ? requiredString(word.meaning, "目标词释义", MAX_MEANING_LENGTH)
+              : "暂无基础释义",
+        };
+      }),
+    };
   }
 
   const sentence = requiredString(
@@ -102,6 +138,19 @@ function parseTask(payload) {
 }
 
 function buildPrompt(task) {
+  if (task.kind === "review-context") {
+    return [
+      "请用下面的目标词生成 1 到 4 段自然的英文情境复习短文。",
+      "必须覆盖全部目标词，可以使用自然的词形变化。",
+      "每段 2 到 5 句，不要把目标词堆在无关句子里。",
+      "只输出 JSON，不要 Markdown 代码块或额外说明。",
+      'JSON 格式：{"paragraphs":[{"text":"英文段落","targetTerms":["目标词"]}]}',
+      "targetTerms 使用输入中的原词。",
+      "目标词：",
+      ...task.words.map((word) => `- ${word.term}：${word.meaning}`),
+    ].join("\n");
+  }
+
   if (task.kind === "word") {
     return [
       `单词：${task.term}`,
@@ -117,6 +166,14 @@ function buildPrompt(task) {
     `句子：${task.sentence}`,
     "请先用自然中文翻译整句，再拆解句子主干、从句和关键修饰关系，总长度不超过 220 个汉字。",
   ].join("\n");
+}
+
+function buildSystemPrompt(task) {
+  if (task.kind === "review-context") {
+    return "你是英语词汇复习助手。生成短小、自然、可直接阅读的英文情境，严格按用户要求返回 JSON。";
+  }
+
+  return "你是英语阅读助教。只根据用户提供的句子解释，不编造上下文；回答简洁、明确，并提醒 AI 结果可能存在误差。";
 }
 
 function parseAnswer(payload) {
@@ -367,14 +424,16 @@ async function handleAiRequest(context) {
         body: JSON.stringify({
           model: env.DEEPSEEK_MODEL || "deepseek-flash",
           temperature: 0.2,
-          max_tokens: 800,
+          max_tokens: task.kind === "review-context" ? 1200 : 800,
           thinking: { type: "disabled" },
+          ...(task.kind === "review-context"
+            ? { response_format: { type: "json_object" } }
+            : {}),
           user_id: `readloop-${visitorHash.slice(0, 24)}`,
           messages: [
             {
               role: "system",
-              content:
-                "你是英语阅读助教。只根据用户提供的句子解释，不编造上下文；回答简洁、明确，并提醒 AI 结果可能存在误差。",
+            content: buildSystemPrompt(task),
             },
             { role: "user", content: buildPrompt(task) },
           ],

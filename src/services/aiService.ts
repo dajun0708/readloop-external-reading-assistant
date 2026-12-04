@@ -7,6 +7,11 @@ export interface AiConfig {
 export const DEFAULT_AI_ENDPOINT = "/api/ai";
 export const DEFAULT_AI_MODEL = "deepseek-flash";
 
+export interface ReviewContextWord {
+  term: string;
+  meaning: string;
+}
+
 export type AiTask =
   | {
       kind: "word";
@@ -17,9 +22,28 @@ export type AiTask =
   | {
       kind: "sentence";
       sentence: string;
+    }
+  | {
+      kind: "review-context";
+      words: ReviewContextWord[];
     };
 
 function buildUserPrompt(task: AiTask): string {
+  if (task.kind === "review-context") {
+    return [
+      "请用下面的目标词生成 1 到 4 段自然的英文情境复习短文。",
+      "必须覆盖全部目标词，可以使用自然的词形变化。",
+      "每段 2 到 5 句，不要把目标词堆在无关句子里。",
+      "只输出 JSON，不要 Markdown 代码块或额外说明。",
+      'JSON 格式：{"paragraphs":[{"text":"英文段落","targetTerms":["目标词"]}]}',
+      "targetTerms 使用输入中的原词。",
+      "目标词：",
+      ...task.words.map(
+        (word) => `- ${word.term}：${word.meaning}`,
+      ),
+    ].join("\n");
+  }
+
   if (task.kind === "word") {
     return [
       `单词：${task.term}`,
@@ -35,6 +59,14 @@ function buildUserPrompt(task: AiTask): string {
     `句子：${task.sentence}`,
     "请先用自然中文翻译整句，再拆解句子主干、从句和关键修饰关系，总长度不超过 220 个汉字。",
   ].join("\n");
+}
+
+function buildSystemPrompt(task: AiTask): string {
+  if (task.kind === "review-context") {
+    return "你是英语词汇复习助手。生成短小、自然、可直接阅读的英文情境，严格按用户要求返回 JSON。";
+  }
+
+  return "你是英语阅读助教。只根据用户提供的句子解释，不编造上下文；回答简洁、明确，并提醒 AI 结果可能存在误差。";
 }
 
 function parseContent(payload: unknown): string {
@@ -121,11 +153,11 @@ export async function requestAiExplanation(
       : {
           model: config.model.trim(),
           temperature: 0.2,
+          max_tokens: task.kind === "review-context" ? 1200 : 800,
           messages: [
             {
               role: "system",
-              content:
-                "你是英语阅读助教。只根据用户提供的句子解释，不编造上下文；回答简洁、明确，并提醒 AI 结果可能存在误差。",
+              content: buildSystemPrompt(task),
             },
             {
               role: "user",
@@ -133,7 +165,12 @@ export async function requestAiExplanation(
             },
           ],
           ...(endpoint.includes("api.deepseek.com")
-            ? { thinking: { type: "disabled" } }
+            ? {
+                thinking: { type: "disabled" },
+                ...(task.kind === "review-context"
+                  ? { response_format: { type: "json_object" } }
+                  : {}),
+              }
             : {}),
         };
 
@@ -181,4 +218,29 @@ export async function requestAiExplanation(
   } finally {
     window.clearTimeout(timeout);
   }
+}
+import {
+  parseReviewPassage,
+  type ReviewPassage,
+} from "./reviewPassageService";
+
+
+export async function requestReviewPassage(
+  words: ReviewContextWord[],
+  config: AiConfig,
+  fetchImpl: typeof fetch = fetch,
+): Promise<ReviewPassage> {
+  const content = await requestAiExplanation(
+    {
+      kind: "review-context",
+      words,
+    },
+    config,
+    fetchImpl,
+  );
+
+  return parseReviewPassage(
+    content,
+    words.map((word) => word.term),
+  );
 }

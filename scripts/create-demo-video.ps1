@@ -199,13 +199,13 @@ try {
   ) 25 4 | Out-Null
 
   Add-ScreenshotSlide $presentation $reviewImage (
-    "复习时间由掌握度决定"
+    "两阶段复习同时检查理解和迁移"
   ) (
-    "复习结果会更新下一次出现时间。单词越陌生，下一次出现越早。" +
-    "用户也可以在没有到期词时进入自由练习。"
+    "第一阶段逐个展示完整原句，目标词加粗但不挖空。" +
+    "全部完成后，AI 把本轮词编成新短文，点击不认识的词进行迁移复查。"
   ) (
-    "演示复习完成页，说明 1、3、7、14、30 天的间隔规则。" +
-    "重点解释复习不是每天重看全部单词。"
+    "演示完整原句判断、AI 情境短文和点击生词复查。" +
+    "已有词回到原句，新词加入生词本并进入后续复习。"
   ) 25 5 | Out-Null
 
   Add-ScreenshotSlide $presentation $calendarImage (
@@ -257,7 +257,7 @@ try {
   Add-Text $slide (
     "React 19 · TypeScript · Vite`r`n" +
     "EdgeOne Functions · Blob`r`n" +
-    "14 个测试文件 · 60 个测试"
+    "18 个测试文件 · 72 个测试"
   ) 68 298 460 118 16 $script:surface 0 | Out-Null
   Add-Text $slide "完整源码、产品规格、AI 声明和演示脚本均在开源仓库中。" 68 454 760 28 12 $script:surface 0 | Out-Null
   Add-SpeakerNotes $slide (

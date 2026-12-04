@@ -1,6 +1,7 @@
 import { describe, expect, it } from "vitest";
 import type { DailyRecord, Mastery, WordEntry } from "../domain/types";
 import {
+  applyContextReviewResult,
   applyReviewResult,
   buildReviewQueue,
   isWordDue,
@@ -104,5 +105,22 @@ describe("reviewService", () => {
       reviewedWordCount: 1,
     });
     expect(updated).toHaveLength(2);
+  });
+
+  it("reassesses a word in new context without advancing its review count", () => {
+    const updated = applyContextReviewResult(
+      baseWord,
+      "fuzzy",
+      new Date(2026, 10, 30, 9, 30, 0),
+      2,
+    );
+
+    expect(updated).toMatchObject({
+      mastery: "fuzzy",
+      reviewCount: 2,
+    });
+    expect(updated.dueAt).toBe(
+      new Date(2026, 11, 3, 9, 30, 0).toISOString(),
+    );
   });
 });

@@ -1,107 +1,34 @@
-import { useMemo, useState } from "react";
-import type { Mastery, WordEntry } from "../domain/types";
+import { ReviewContextCard } from "../components/ReviewContextCard";
+import { ReviewPassage } from "../components/ReviewPassage";
 import { navigate } from "../hooks/useHashRoute";
-import { buildReviewQueue } from "../services/reviewService";
-import { useAppState } from "../state/useAppState";
-
-function maskWord(sentence: string, term: string): string {
-  return sentence.replace(new RegExp(`\\b${term}\\b`, "gi"), "＿＿＿＿");
-}
-
-function ReviewCard({
-  word,
-  showAnswer,
-  onShowAnswer,
-  onReview,
-}: {
-  word: WordEntry;
-  showAnswer: boolean;
-  onShowAnswer: () => void;
-  onReview: (mastery: Mastery) => void;
-}) {
-  return (
-    <section aria-label="复习单词" className="review-card">
-      <p className="eyebrow">ACTIVE RECALL</p>
-      <h2>{word.term}</h2>
-      {word.phonetic && <p className="review-phonetic">{word.phonetic}</p>}
-      <blockquote>
-        {showAnswer
-          ? word.contextSentence
-          : maskWord(word.contextSentence, word.term)}
-      </blockquote>
-      {showAnswer ? (
-        <>
-          <p className="review-meaning">{word.meaning}</p>
-          <div className="review-actions">
-            <button
-              className="button review-unknown"
-              onClick={() => onReview("unknown")}
-              type="button"
-            >
-              仍然陌生
-            </button>
-            <button
-              className="button review-fuzzy"
-              onClick={() => onReview("fuzzy")}
-              type="button"
-            >
-              有点模糊
-            </button>
-            <button
-              className="button button--primary"
-              onClick={() => onReview("known")}
-              type="button"
-            >
-              已经掌握
-            </button>
-          </div>
-        </>
-      ) : (
-        <button
-          className="button button--primary review-show-answer"
-          onClick={onShowAnswer}
-          type="button"
-        >
-          显示答案
-        </button>
-      )}
-    </section>
-  );
-}
+import { useReviewSession } from "../hooks/useReviewSession";
 
 export function ReviewPage() {
-  const { state, reviewWord } = useAppState();
-  const dueWords = useMemo(
-    () => buildReviewQueue(state.words, new Date()),
-    [state.words],
-  );
-  const [queueIds, setQueueIds] = useState(() =>
-    dueWords.map((word) => word.id),
-  );
-  const [currentIndex, setCurrentIndex] = useState(0);
-  const [showAnswer, setShowAnswer] = useState(false);
-  const [isPractice, setIsPractice] = useState(false);
-
-  const currentWord = state.words.find(
-    (word) => word.id === queueIds[currentIndex],
-  );
-  const isComplete = queueIds.length > 0 && currentIndex >= queueIds.length;
-
-  const startPractice = () => {
-    setQueueIds(state.words.map((word) => word.id));
-    setCurrentIndex(0);
-    setIsPractice(true);
-  };
-
-  const handleReview = (mastery: Mastery) => {
-    if (!currentWord) {
-      return;
-    }
-
-    reviewWord(currentWord.id, mastery);
-    setCurrentIndex((index) => index + 1);
-    setShowAnswer(false);
-  };
+  const {
+    activePassageWord,
+    closePassageWord,
+    completeReview,
+    currentIndex,
+    currentWord,
+    generatePassage,
+    isPractice,
+    isSelectingWord,
+    newTerms,
+    nextOriginalWord,
+    passage,
+    passageError,
+    queueIds,
+    rateOriginalWord,
+    ratePassageWord,
+    ratedMastery,
+    reviewedTerms,
+    selectPassageWord,
+    stage,
+    startPractice,
+    state,
+    translateOriginalWord,
+    translatePassageWord,
+  } = useReviewSession();
 
   return (
     <main className="review-page app-main">
@@ -110,11 +37,12 @@ export function ReviewPage() {
           <p className="eyebrow">DAILY REVIEW</p>
           <h1>今日复习</h1>
         </div>
-        {queueIds.length > 0 && !isComplete && (
+        {stage === "words" && queueIds.length > 0 && (
           <span className="review-counter">
             {currentIndex + 1} / {queueIds.length}
           </span>
         )}
+        {stage === "passage" && <span className="review-counter">情境迁移</span>}
       </header>
 
       {queueIds.length === 0 ? (
@@ -133,20 +61,126 @@ export function ReviewPage() {
             )}
             <button
               className="button"
-              onClick={() => navigate(state.words.length ? "vocabulary" : "library")}
+              onClick={() =>
+                navigate(state.words.length ? "vocabulary" : "library")
+              }
             >
               {state.words.length ? "返回生词本" : "去阅读"}
             </button>
           </div>
         </section>
-      ) : isComplete ? (
+      ) : stage === "words" && currentWord ? (
+        <>
+          {isPractice && (
+            <p className="practice-note" role="status">
+              自由练习模式：本轮单词尚未到期
+            </p>
+          )}
+          <ReviewContextCard
+            isLast={currentIndex + 1 >= queueIds.length}
+            item={{
+              term: currentWord.term,
+              phonetic: currentWord.phonetic,
+              meaning: currentWord.meaning,
+              sentence: currentWord.contextSentence,
+              sourceLabel: "原始语境",
+            }}
+            key={currentWord.id}
+            onNext={nextOriginalWord}
+            onRate={rateOriginalWord}
+            onTranslate={translateOriginalWord}
+            ratedMastery={ratedMastery}
+          />
+        </>
+      ) : stage === "word-summary" ? (
+        <section className="review-complete review-stage-summary">
+          <span aria-hidden="true">1</span>
+          <p className="eyebrow">CONTEXT CHECK COMPLETE</p>
+          <h2>原始语境复习完成</h2>
+          <p>
+            已完成 {queueIds.length} 个单词的原始语境判断。下一步把这些词放进
+            AI 生成的新语境，检查是否能够迁移识别。
+          </p>
+          {passageError && (
+            <p className="form-error" role="alert">
+              {passageError}
+            </p>
+          )}
+          <div className="empty-actions">
+            <button
+              className="button button--primary"
+              onClick={generatePassage}
+              type="button"
+            >
+              开始 AI 情境复习
+            </button>
+            <button
+              className="button"
+              onClick={completeReview}
+              type="button"
+            >
+              跳过情境复习
+            </button>
+          </div>
+        </section>
+      ) : stage === "generating" ? (
+        <section
+          aria-live="polite"
+          aria-busy="true"
+          className="review-complete review-stage-summary"
+        >
+          <p className="eyebrow">GENERATING CONTEXT</p>
+          <h2>正在生成新的阅读情境</h2>
+          <p>AI 会把本轮单词编成短文，完成后即可点击不认识的词。</p>
+        </section>
+      ) : stage === "passage" && passage ? (
+        <>
+          <ReviewPassage
+            onComplete={completeReview}
+            onSelect={selectPassageWord}
+            passage={passage}
+            reviewedTerms={reviewedTerms}
+          />
+          {isSelectingWord && (
+            <p className="review-passage-loading" role="status">
+              正在查询词义并加入生词本……
+            </p>
+          )}
+          {activePassageWord && (
+            <aside
+              aria-label="情境单词复查"
+              className="review-context-drawer"
+            >
+              <button
+                aria-label="返回情境短文"
+                className="icon-button review-context-close"
+                onClick={closePassageWord}
+                type="button"
+              >
+                ×
+              </button>
+              <ReviewContextCard
+                isLast={false}
+                item={activePassageWord.item}
+                key={activePassageWord.normalizedTerm}
+                onNext={closePassageWord}
+                onRate={ratePassageWord}
+                onTranslate={translatePassageWord}
+                ratedMastery={null}
+              />
+            </aside>
+          )}
+        </>
+      ) : stage === "complete" ? (
         <section className="review-complete">
           <span aria-hidden="true">✓</span>
           <p className="eyebrow">SESSION COMPLETE</p>
-          <h2>这一轮完成了</h2>
+          <h2>本轮复习完成</h2>
           <p>
-            你复习了 {queueIds.length} 个单词。
-            {isPractice ? "这是一轮额外练习，不会打乱原有到期顺序。" : "每个词的下次出现时间已经更新。"}
+            完成 {queueIds.length} 个原始语境判断
+            {passage ? `，并在情境短文中复查 ${reviewedTerms.size} 个单词。` : "。"}
+            {newTerms.length > 0 &&
+              ` 新加入 ${newTerms.length} 个生词，已进入后续复习计划。`}
           </p>
           <div className="empty-actions">
             <button
@@ -163,23 +197,7 @@ export function ReviewPage() {
             </button>
           </div>
         </section>
-      ) : (
-        currentWord && (
-          <>
-            {isPractice && (
-              <p className="practice-note" role="status">
-                自由练习模式：本轮单词尚未到期
-              </p>
-            )}
-            <ReviewCard
-              onReview={handleReview}
-              onShowAnswer={() => setShowAnswer(true)}
-              showAnswer={showAnswer}
-              word={currentWord}
-            />
-          </>
-        )
-      )}
+      ) : null}
     </main>
   );
 }

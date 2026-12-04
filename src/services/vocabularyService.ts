@@ -52,7 +52,7 @@ async function loadCoreDictionary(): Promise<Record<string, LexiconEntry>> {
   return coreDictionaryPromise;
 }
 
-function candidateForms(term: string): string[] {
+export function wordFormCandidates(term: string): string[] {
   const normalized = normalizeWord(term);
   const candidates = new Set([normalized]);
 
@@ -84,7 +84,7 @@ export function findDictionaryEntry(
   dictionary: Record<string, LexiconEntry>,
   term: string,
 ): LexiconEntry | undefined {
-  for (const candidate of candidateForms(term)) {
+  for (const candidate of wordFormCandidates(term)) {
     const entry = dictionary[candidate];
     if (entry) {
       return entry;

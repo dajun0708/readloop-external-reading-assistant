@@ -1,5 +1,5 @@
 import { spawn } from "node:child_process";
-import { mkdir, writeFile } from "node:fs/promises";
+import { mkdir, readFile, writeFile } from "node:fs/promises";
 import { tmpdir } from "node:os";
 import path from "node:path";
 
@@ -21,6 +21,8 @@ const clickTexts = process.env.CLICK_TEXTS
 const waitAfterClicks = Number(process.env.WAIT_AFTER_CLICKS_MS ?? 400);
 const screenshotName =
   process.env.SCREENSHOT_NAME ?? `home-${width}x${height}.png`;
+const seedStateFile = process.env.SEED_STATE_FILE ?? "";
+const seedRoute = process.env.SEED_ROUTE ?? "";
 const debugPort = 9300 + Math.floor(Math.random() * 400);
 const profileDir = path.join(
   tmpdir(),
@@ -169,6 +171,20 @@ try {
   });
   await client.send("Page.navigate", { url: appUrl });
   await waitForApp(client);
+
+  if (seedStateFile) {
+    const seededState = await readFile(path.resolve(seedStateFile), "utf8");
+    await client.send("Runtime.evaluate", {
+      expression: `(() => {
+        localStorage.setItem("readloop:state:v1", ${JSON.stringify(seededState)});
+        ${seedRoute ? `window.location.hash = ${JSON.stringify(seedRoute)};` : ""}
+        window.location.reload();
+      })()`,
+      awaitPromise: true,
+    });
+    await sleep(500);
+    await waitForApp(client);
+  }
 
   for (const label of clickTexts) {
     await client.send("Runtime.evaluate", {

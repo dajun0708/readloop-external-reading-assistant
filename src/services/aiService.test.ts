@@ -1,5 +1,8 @@
 import { describe, expect, it, vi } from "vitest";
-import { requestAiExplanation } from "./aiService";
+import {
+  requestAiExplanation,
+  requestReviewPassage,
+} from "./aiService";
 
 const config = {
   endpoint: "https://api.example.com/v1/chat/completions",
@@ -158,5 +161,52 @@ describe("aiService", () => {
         fetchMock,
       ),
     ).rejects.toThrow("你今天的 20 次 AI 体验额度已用完");
+  });
+
+  it("requests and validates a shared review passage", async () => {
+    const fetchMock = vi.fn<typeof fetch>(async () =>
+      new Response(
+        JSON.stringify({
+          answer: JSON.stringify({
+            paragraphs: [
+              {
+                text:
+                  "Careful attention makes deliberate practice more useful.",
+                targetTerms: ["attention", "practice"],
+              },
+            ],
+          }),
+        }),
+        { status: 200 },
+      ),
+    );
+
+    const passage = await requestReviewPassage(
+      [
+        { term: "attention", meaning: "注意力" },
+        { term: "practice", meaning: "练习" },
+      ],
+      {
+        endpoint: "/api/ai",
+        model: "deepseek-flash",
+        apiKey: "",
+      },
+      fetchMock,
+    );
+
+    expect(passage.paragraphs[0]?.targetTerms).toEqual([
+      "attention",
+      "practice",
+    ]);
+    const body = JSON.parse(String(fetchMock.mock.calls[0][1]?.body));
+    expect(body).toMatchObject({
+      task: {
+        kind: "review-context",
+        words: [
+          { term: "attention", meaning: "注意力" },
+          { term: "practice", meaning: "练习" },
+        ],
+      },
+    });
   });
 });

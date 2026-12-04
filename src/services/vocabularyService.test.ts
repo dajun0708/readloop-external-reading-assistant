@@ -9,6 +9,7 @@ import {
   normalizeWord,
   updateWordMastery,
   upsertWordEntry,
+  wordFormCandidates,
 } from "./vocabularyService";
 import { demoLexicon } from "../data/demoLexicon";
 
@@ -138,5 +139,10 @@ describe("vocabularyService", () => {
     expect(findDictionaryEntry(dictionary, "studies")?.term).toBe("study");
     expect(findDictionaryEntry(dictionary, "improving")?.term).toBe("improve");
     expect(findDictionaryEntry(dictionary, "unknown")?.term).toBeUndefined();
+  });
+
+  it("exposes candidate forms for matching saved vocabulary", () => {
+    expect(wordFormCandidates("practices")).toContain("practice");
+    expect(wordFormCandidates("deliberately")).toContain("deliberate");
   });
 });

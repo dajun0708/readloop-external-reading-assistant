@@ -59,6 +59,20 @@ export function applyReviewResult(
   };
 }
 
+export function applyContextReviewResult(
+  word: WordEntry,
+  mastery: Mastery,
+  now: Date,
+  reviewCount = word.reviewCount,
+): WordEntry {
+  const updated = applyReviewResult(word, mastery, now, reviewCount);
+
+  return {
+    ...updated,
+    reviewCount,
+  };
+}
+
 export function recordReviewCompletion(
   records: DailyRecord[],
   now: Date,
