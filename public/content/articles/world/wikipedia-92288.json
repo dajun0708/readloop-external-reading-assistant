@@ -1,0 +1,16 @@
+{
+  "id": "wikipedia-92288",
+  "title": "Geographic coordinate system",
+  "source": "Simple English Wikipedia",
+  "sourceUrl": "https://simple.wikipedia.org/wiki/Geographic_coordinate_system",
+  "licenseNote": "Introductory excerpt from Simple English Wikipedia, licensed under CC BY-SA 4.0.",
+  "body": "A geographical coordinate system is a coordinate system. This means that every place can be specified by three sets of three numbers, called coordinates.\n\nA full circle can be divided into 360 degrees (or 360°); this was first done by the Babylonians; Ancient Greeks, like Ptolemy later extended the theory.\n\nToday, degrees are divided further. There are minutes, and seconds; 1 minute (or 1') in this context is 1/60 of a degree; 1 second (or 1\") is 1/60 of a minute.\n\nThe first concept needed is called latitude (Lat, or the Greek symbol \"phi\", ϕ). For it, the Earth is cut up into 180 circles, from the Equator at 0°. The poles are at 90°, the North Pole is at 90° N(orth), the South Pole is at 90° S(outh). Places with the same latitude are on a circle, around the Earth.\n\nThe other concept is called longitude (Long, or the Greek symbol \"lambda\", λ), sometimes referred to as \"meridian\". The 0° longitude line (or zero meridian) goes through the Royal Observatory in Greenwich. Greenwich is a part of London. Then lines are drawn in a similar way; the opposite (or \"antipodal\") meridian of Greenwich is considered both 180°W(est), and 180°E(ast).\n\nThe third number is the height, altitude, or depth. This is given with respect to some fixed (usually easily calculable point). One of these is called mean sea level.",
+  "category": "世界与人物",
+  "categoryId": "world",
+  "keywords": [
+    "世界与人物",
+    "历史"
+  ],
+  "wordCount": 217,
+  "readingMinutes": 2
+}

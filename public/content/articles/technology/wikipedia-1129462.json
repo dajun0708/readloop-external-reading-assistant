@@ -1,0 +1,17 @@
+{
+  "id": "wikipedia-1129462",
+  "title": "Generative artificial intelligence",
+  "source": "Simple English Wikipedia",
+  "sourceUrl": "https://simple.wikipedia.org/wiki/Generative_artificial_intelligence",
+  "licenseNote": "Introductory excerpt from Simple English Wikipedia, licensed under CC BY-SA 4.0.",
+  "body": "Generative artificial intelligence or generative AI is a type of artificial intelligence that is designed to create new things. This can include writing words, creating pictures, videos, and music. A generative AI model learns how to do this by studying large amounts of example information (called data) that is given to it in a process called \"training\". This process lets it create new things that are similar to the information it studied. ChatGPT is one famous type of generative AI.\n\nGenerative AI's are not alive and can not think for themselves like a person, but the text and videos they create can sometimes trick people into thinking that the AI is alive.",
+  "category": "科技与 AI",
+  "categoryId": "technology",
+  "keywords": [
+    "科技与 AI",
+    "人工智能",
+    "数字生活"
+  ],
+  "wordCount": 112,
+  "readingMinutes": 1
+}

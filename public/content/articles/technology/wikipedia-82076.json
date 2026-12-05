@@ -1,0 +1,17 @@
+{
+  "id": "wikipedia-82076",
+  "title": "Computer memory",
+  "source": "Simple English Wikipedia",
+  "sourceUrl": "https://simple.wikipedia.org/wiki/Computer_memory",
+  "licenseNote": "Introductory excerpt from Simple English Wikipedia, licensed under CC BY-SA 4.0.",
+  "body": "A computer memory is a temporary storage area. It holds the data and instructions that the Central Processing Unit (CPU) needs. Before a program can run, the program is load from storage into the memory. This allows the CPU direct access to the computer program. Memory is needed in every computers.\n\nA computer is usually a binary device insistors are used to switch the electricity on and off. The computer's memory is made from lots of transistors.\n\nEach on/off setting in the computer's memory is called a binary digit or bit. A group of eight bits is called a byte. A byte is made from two nibbles of four bits each. Computer scientists made up the words bit and byte. The word bit is short for binary digit. It takes bi from binary and adds the t from digit. A collection of bits was called a bite. The computer scientists changed the spelling to byte to avoid confusion. When the computer scientists needed a word for half a byte, they thought nibble, as in half a bite, would be a fun word to choose.",
+  "category": "科技与 AI",
+  "categoryId": "technology",
+  "keywords": [
+    "科技与 AI",
+    "计算机",
+    "数字生活"
+  ],
+  "wordCount": 185,
+  "readingMinutes": 1
+}

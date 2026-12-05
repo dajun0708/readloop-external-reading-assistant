@@ -10,6 +10,8 @@ export interface Article {
   sourceUrl?: string;
   licenseNote: string;
   body: string;
+  category?: string;
+  keywords?: string[];
   createdAt: string;
   lastReadAt: string | null;
   readingProgress: number;
@@ -44,6 +46,7 @@ export interface AppSettings {
   theme: ReadingTheme;
   aiEndpoint: string;
   aiModel: string;
+  preferredKeywords: string[];
 }
 
 export interface AppState {

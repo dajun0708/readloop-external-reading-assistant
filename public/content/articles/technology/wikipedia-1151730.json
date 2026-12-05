@@ -1,0 +1,17 @@
+{
+  "id": "wikipedia-1151730",
+  "title": "Artificial general intelligence",
+  "source": "Simple English Wikipedia",
+  "sourceUrl": "https://simple.wikipedia.org/wiki/Artificial_general_intelligence",
+  "licenseNote": "Introductory excerpt from Simple English Wikipedia, licensed under CC BY-SA 4.0.",
+  "body": "Artificial general intelligence (AGI) is when a computer can do many different kinds of tasks as well as a human, or even better. Currently some tasks can only be done by humans, who can use learning, thinking, and planning to take actions. AGI is when computers can handle many types of tasks, such as solving problems, understanding new information, or learning new skills, at a level similar to humans.\n\nAGI is different from \"narrow\" Artificial Intelligence (narrow AI). Narrow AI is built to do a specific task well, like recognising a face, or playing a game of chess. AGI would be able to do many tasks that it wasn’t specifically programmed to do.\n\nBuilding on AGI is the idea of Artificial superintelligence (ASI), where computers could be much smarter than humans.\n\nPeople working at companies such as OpenAI and Meta are trying to develop computers that can solve general problems. They say that making AGI is an important goal.",
+  "category": "科技与 AI",
+  "categoryId": "technology",
+  "keywords": [
+    "科技与 AI",
+    "人工智能",
+    "计算机"
+  ],
+  "wordCount": 159,
+  "readingMinutes": 1
+}

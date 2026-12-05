@@ -1,0 +1,3758 @@
+{
+  "version": 1,
+  "generatedAt": "2026-12-05T15:51:06.946Z",
+  "source": {
+    "name": "Simple English Wikipedia",
+    "url": "https://simple.wikipedia.org",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  "categories": [
+    {
+      "id": "science",
+      "label": "科普与自然",
+      "description": "科学、生命、物理与地球知识"
+    },
+    {
+      "id": "technology",
+      "label": "科技与 AI",
+      "description": "数字技术、计算机与人工智能"
+    },
+    {
+      "id": "culture",
+      "label": "文化与语言",
+      "description": "语言、文学、艺术与媒体"
+    },
+    {
+      "id": "society",
+      "label": "教育与成长",
+      "description": "教育、学习、心理与社会生活"
+    },
+    {
+      "id": "business",
+      "label": "商业与经济",
+      "description": "商业、经济、金融与职业"
+    },
+    {
+      "id": "health",
+      "label": "健康与生活",
+      "description": "医学、营养、运动与心理健康"
+    },
+    {
+      "id": "environment",
+      "label": "环境与自然",
+      "description": "气候、能源、动物与生态"
+    },
+    {
+      "id": "world",
+      "label": "世界与人物",
+      "description": "历史、地理、城市与人物"
+    }
+  ],
+  "articles": [
+    {
+      "id": "wikipedia-478135",
+      "title": "Austrian School",
+      "source": "Simple English Wikipedia",
+      "sourceUrl": "https://simple.wikipedia.org/wiki/Austrian_School",
+      "licenseNote": "Introductory excerpt from Simple English Wikipedia, licensed under CC BY-SA 4.0.",
+      "excerpt": "The Austrian School is a way of thinking about economics. It is based on the actions of the individual person. It started in late 19th and early 20th century Vienna, Austria. It is referred to as Austrian economics,…",
+      "category": "商业与经济",
+      "categoryId": "business",
+      "keywords": [
+        "商业与经济",
+        "经济",
+        "金融"
+      ],
+      "difficulty": "高级",
+      "wordCount": 120,
+      "readingMinutes": 1,
+      "contentPath": "/content/articles/business/wikipedia-478135.json"
+    },
+    {
+      "id": "wikipedia-446643",
+      "title": "Behavioral economics",
+      "source": "Simple English Wikipedia",
+      "sourceUrl": "https://simple.wikipedia.org/wiki/Behavioral_economics",
+      "licenseNote": "Introductory excerpt from Simple English Wikipedia, licensed under CC BY-SA 4.0.",
+      "excerpt": "Behavioral economics is a part of economics that combines what we know about psychology with what we know about economics. Normally, economics does not consider the way humans actually think, but instead, simplifies…",
+      "category": "商业与经济",
+      "categoryId": "business",
+      "keywords": [
+        "商业与经济",
+        "经济",
+        "工作"
+      ],
+      "difficulty": "高级",
+      "wordCount": 122,
+      "readingMinutes": 1,
+      "contentPath": "/content/articles/business/wikipedia-446643.json"
+    },
+    {
+      "id": "wikipedia-856889",
+      "title": "Big business",
+      "source": "Simple English Wikipedia",
+      "sourceUrl": "https://simple.wikipedia.org/wiki/Big_business",
+      "licenseNote": "Introductory excerpt from Simple English Wikipedia, licensed under CC BY-SA 4.0.",
+      "excerpt": "Big business means large-scale and corporate-controlled business activities. The term big business refers to activities that run from \"huge transactions\" to the more general \"doing big things\". United States companies…",
+      "category": "商业与经济",
+      "categoryId": "business",
+      "keywords": [
+        "商业与经济",
+        "商业",
+        "工作"
+      ],
+      "difficulty": "中级",
+      "wordCount": 98,
+      "readingMinutes": 1,
+      "contentPath": "/content/articles/business/wikipedia-856889.json"
+    },
+    {
+      "id": "wikipedia-6642",
+      "title": "Business",
+      "source": "Simple English Wikipedia",
+      "sourceUrl": "https://simple.wikipedia.org/wiki/Business",
+      "licenseNote": "Introductory excerpt from Simple English Wikipedia, licensed under CC BY-SA 4.0.",
+      "excerpt": "A business is a place where people work together. In a business, people work to make and sell products or services. Other people buy the products and services. The business owner is the person who hires people for work.…",
+      "category": "商业与经济",
+      "categoryId": "business",
+      "keywords": [
+        "商业与经济",
+        "商业",
+        "金融",
+        "工作"
+      ],
+      "difficulty": "中级",
+      "wordCount": 303,
+      "readingMinutes": 2,
+      "contentPath": "/content/articles/business/wikipedia-6642.json"
+    },
+    {
+      "id": "wikipedia-406446",
+      "title": "Business jet",
+      "source": "Simple English Wikipedia",
+      "sourceUrl": "https://simple.wikipedia.org/wiki/Business_jet",
+      "licenseNote": "Introductory excerpt from Simple English Wikipedia, licensed under CC BY-SA 4.0.",
+      "excerpt": "A business jet is an aircraft designed and built for transporting a small group of passengers, between four and twenty people. Generally it is a twin-turbojet aircraft, but some are tri-jet (such as Falcon 50), or…",
+      "category": "商业与经济",
+      "categoryId": "business",
+      "keywords": [
+        "商业与经济",
+        "商业"
+      ],
+      "difficulty": "高级",
+      "wordCount": 100,
+      "readingMinutes": 1,
+      "contentPath": "/content/articles/business/wikipedia-406446.json"
+    },
+    {
+      "id": "wikipedia-528731",
+      "title": "Business school",
+      "source": "Simple English Wikipedia",
+      "sourceUrl": "https://simple.wikipedia.org/wiki/Business_school",
+      "licenseNote": "Introductory excerpt from Simple English Wikipedia, licensed under CC BY-SA 4.0.",
+      "excerpt": "A business school is a university-level school that offers degrees in a variety of business-related subjects. It may often be a department or institution within a university or it can be a separate school. Instead of a…",
+      "category": "商业与经济",
+      "categoryId": "business",
+      "keywords": [
+        "商业与经济",
+        "商业"
+      ],
+      "difficulty": "高级",
+      "wordCount": 80,
+      "readingMinutes": 1,
+      "contentPath": "/content/articles/business/wikipedia-528731.json"
+    },
+    {
+      "id": "wikipedia-655589",
+      "title": "Business writing",
+      "source": "Simple English Wikipedia",
+      "sourceUrl": "https://simple.wikipedia.org/wiki/Business_writing",
+      "licenseNote": "Introductory excerpt from Simple English Wikipedia, licensed under CC BY-SA 4.0.",
+      "excerpt": "Business writing is a form of professional communication that typically consists of memorandums, emails, letters, and other documents. Usually found within a work environment, business writing helps employees…",
+      "category": "商业与经济",
+      "categoryId": "business",
+      "keywords": [
+        "商业与经济",
+        "商业",
+        "工作"
+      ],
+      "difficulty": "高级",
+      "wordCount": 119,
+      "readingMinutes": 1,
+      "contentPath": "/content/articles/business/wikipedia-655589.json"
+    },
+    {
+      "id": "wikipedia-101265",
+      "title": "Businessperson",
+      "source": "Simple English Wikipedia",
+      "sourceUrl": "https://simple.wikipedia.org/wiki/Businessperson",
+      "licenseNote": "Introductory excerpt from Simple English Wikipedia, licensed under CC BY-SA 4.0.",
+      "excerpt": "A businessperson (also businessman or businesswoman) is someone who works at a job that focuses on making money. Very broadly it can mean anyone who works in industry or commerce. More narrowly, it is someone who works…",
+      "category": "商业与经济",
+      "categoryId": "business",
+      "keywords": [
+        "商业与经济",
+        "商业",
+        "金融",
+        "工作",
+        "创业"
+      ],
+      "difficulty": "中级",
+      "wordCount": 110,
+      "readingMinutes": 1,
+      "contentPath": "/content/articles/business/wikipedia-101265.json"
+    },
+    {
+      "id": "wikipedia-46686",
+      "title": "Capital (economics)",
+      "source": "Simple English Wikipedia",
+      "sourceUrl": "https://simple.wikipedia.org/wiki/Capital_(economics)",
+      "licenseNote": "Introductory excerpt from Simple English Wikipedia, licensed under CC BY-SA 4.0.",
+      "excerpt": "Capital has a number of related meanings in economics, finance and accounting.",
+      "category": "商业与经济",
+      "categoryId": "business",
+      "keywords": [
+        "商业与经济",
+        "经济",
+        "商业",
+        "金融"
+      ],
+      "difficulty": "高级",
+      "wordCount": 138,
+      "readingMinutes": 1,
+      "contentPath": "/content/articles/business/wikipedia-46686.json"
+    },
+    {
+      "id": "wikipedia-261795",
+      "title": "Constitutional economics",
+      "source": "Simple English Wikipedia",
+      "sourceUrl": "https://simple.wikipedia.org/wiki/Constitutional_economics",
+      "licenseNote": "Introductory excerpt from Simple English Wikipedia, licensed under CC BY-SA 4.0.",
+      "excerpt": "Constitutional economics is a program of joint study of economics and constitutionalism. It is often described as \"the economic analysis of constitutional law.\" Constitutional economics tries to explain the selection of…",
+      "category": "商业与经济",
+      "categoryId": "business",
+      "keywords": [
+        "商业与经济",
+        "经济"
+      ],
+      "difficulty": "高级",
+      "wordCount": 109,
+      "readingMinutes": 1,
+      "contentPath": "/content/articles/business/wikipedia-261795.json"
+    },
+    {
+      "id": "wikipedia-651708",
+      "title": "Development economics",
+      "source": "Simple English Wikipedia",
+      "sourceUrl": "https://simple.wikipedia.org/wiki/Development_economics",
+      "licenseNote": "Introductory excerpt from Simple English Wikipedia, licensed under CC BY-SA 4.0.",
+      "excerpt": "Different countries have economies that are in different states of development. Development economics is a branch of economics that looks at ways on how to improve economic development. Very often, it is used in…",
+      "category": "商业与经济",
+      "categoryId": "business",
+      "keywords": [
+        "商业与经济",
+        "经济",
+        "金融"
+      ],
+      "difficulty": "高级",
+      "wordCount": 124,
+      "readingMinutes": 1,
+      "contentPath": "/content/articles/business/wikipedia-651708.json"
+    },
+    {
+      "id": "wikipedia-246",
+      "title": "Economics",
+      "source": "Simple English Wikipedia",
+      "sourceUrl": "https://simple.wikipedia.org/wiki/Economics",
+      "licenseNote": "Introductory excerpt from Simple English Wikipedia, licensed under CC BY-SA 4.0.",
+      "excerpt": "Economics is the social science which studies economic activity: how people make choices to get what they want. It has been called \"the study of scarcity and choice\" (scarcity is when there is not a lot of something).…",
+      "category": "商业与经济",
+      "categoryId": "business",
+      "keywords": [
+        "商业与经济",
+        "经济"
+      ],
+      "difficulty": "中级",
+      "wordCount": 159,
+      "readingMinutes": 1,
+      "contentPath": "/content/articles/business/wikipedia-246.json"
+    },
+    {
+      "id": "wikipedia-284211",
+      "title": "Electronic money",
+      "source": "Simple English Wikipedia",
+      "sourceUrl": "https://simple.wikipedia.org/wiki/Electronic_money",
+      "licenseNote": "Introductory excerpt from Simple English Wikipedia, licensed under CC BY-SA 4.0.",
+      "excerpt": "Electronic money is money stored electronically, and spent by using a technical device, such as a smart card. If it is stored on a card, its use may be secured by a PIN code. In Japan, electronic money is commonly used…",
+      "category": "商业与经济",
+      "categoryId": "business",
+      "keywords": [
+        "商业与经济",
+        "商业",
+        "金融"
+      ],
+      "difficulty": "高级",
+      "wordCount": 254,
+      "readingMinutes": 2,
+      "contentPath": "/content/articles/business/wikipedia-284211.json"
+    },
+    {
+      "id": "wikipedia-403784",
+      "title": "Environmental economics",
+      "source": "Simple English Wikipedia",
+      "sourceUrl": "https://simple.wikipedia.org/wiki/Environmental_economics",
+      "licenseNote": "Introductory excerpt from Simple English Wikipedia, licensed under CC BY-SA 4.0.",
+      "excerpt": "Environmental economics is a domain of economics that looks at problems of the environment from an economical perspective. Natural resources, such as clean water are limited, because of pollution. They are also seen as…",
+      "category": "商业与经济",
+      "categoryId": "business",
+      "keywords": [
+        "商业与经济",
+        "经济"
+      ],
+      "difficulty": "高级",
+      "wordCount": 148,
+      "readingMinutes": 1,
+      "contentPath": "/content/articles/business/wikipedia-403784.json"
+    },
+    {
+      "id": "wikipedia-764718",
+      "title": "Harvard Business School",
+      "source": "Simple English Wikipedia",
+      "sourceUrl": "https://simple.wikipedia.org/wiki/Harvard_Business_School",
+      "licenseNote": "Introductory excerpt from Simple English Wikipedia, licensed under CC BY-SA 4.0.",
+      "excerpt": "Harvard Business School (abbv: HBS) is the graduate business school of Harvard University. It is located in Boston, Massachusetts. It is one of the top business schools in the world. It offers a range of wide full-time…",
+      "category": "商业与经济",
+      "categoryId": "business",
+      "keywords": [
+        "商业与经济",
+        "商业"
+      ],
+      "difficulty": "中级",
+      "wordCount": 80,
+      "readingMinutes": 1,
+      "contentPath": "/content/articles/business/wikipedia-764718.json"
+    },
+    {
+      "id": "wikipedia-255872",
+      "title": "Keynesian economics",
+      "source": "Simple English Wikipedia",
+      "sourceUrl": "https://simple.wikipedia.org/wiki/Keynesian_economics",
+      "licenseNote": "Introductory excerpt from Simple English Wikipedia, licensed under CC BY-SA 4.0.",
+      "excerpt": "Keynesian economics (also called Keynesianism) describes the economics theories of John Maynard Keynes. Keynes wrote about his theories in his book The General Theory of Employment, Interest and Money. The book was…",
+      "category": "商业与经济",
+      "categoryId": "business",
+      "keywords": [
+        "商业与经济",
+        "经济",
+        "商业",
+        "金融",
+        "工作"
+      ],
+      "difficulty": "中级",
+      "wordCount": 312,
+      "readingMinutes": 2,
+      "contentPath": "/content/articles/business/wikipedia-255872.json"
+    },
+    {
+      "id": "wikipedia-138500",
+      "title": "Killing Is My Business... and Business Is Good!",
+      "source": "Simple English Wikipedia",
+      "sourceUrl": "https://simple.wikipedia.org/wiki/Killing_Is_My_Business..._and_Business_Is_Good!",
+      "licenseNote": "Introductory excerpt from Simple English Wikipedia, licensed under CC BY-SA 4.0.",
+      "excerpt": "Killing Is My Business... and Business Is Good! is the first studio album by American thrash metal band Megadeth. The album was released on June 12, 1985. It was released by Combat Records.",
+      "category": "商业与经济",
+      "categoryId": "business",
+      "keywords": [
+        "商业与经济",
+        "商业",
+        "金融"
+      ],
+      "difficulty": "初级",
+      "wordCount": 103,
+      "readingMinutes": 1,
+      "contentPath": "/content/articles/business/wikipedia-138500.json"
+    },
+    {
+      "id": "wikipedia-133956",
+      "title": "London School of Economics",
+      "source": "Simple English Wikipedia",
+      "sourceUrl": "https://simple.wikipedia.org/wiki/London_School_of_Economics",
+      "licenseNote": "Introductory excerpt from Simple English Wikipedia, licensed under CC BY-SA 4.0.",
+      "excerpt": "The London School of Economics and Political Science (more commonly London School of Economics or LSE) is a college of the University of London in Westminster. The college opened in 1895. It joined the University of…",
+      "category": "商业与经济",
+      "categoryId": "business",
+      "keywords": [
+        "商业与经济",
+        "经济"
+      ],
+      "difficulty": "中级",
+      "wordCount": 124,
+      "readingMinutes": 1,
+      "contentPath": "/content/articles/business/wikipedia-133956.json"
+    },
+    {
+      "id": "wikipedia-345318",
+      "title": "Master of Business Administration",
+      "source": "Simple English Wikipedia",
+      "sourceUrl": "https://simple.wikipedia.org/wiki/Master_of_Business_Administration",
+      "licenseNote": "Introductory excerpt from Simple English Wikipedia, licensed under CC BY-SA 4.0.",
+      "excerpt": "Master of Business Administration (often shortened to MBA) is a postgraduate academic degree. People who study for an MBA already have a degree in another field of study and study management. Very often, a master's…",
+      "category": "商业与经济",
+      "categoryId": "business",
+      "keywords": [
+        "商业与经济",
+        "商业",
+        "工作"
+      ],
+      "difficulty": "高级",
+      "wordCount": 117,
+      "readingMinutes": 1,
+      "contentPath": "/content/articles/business/wikipedia-345318.json"
+    },
+    {
+      "id": "wikipedia-10593",
+      "title": "Money laundering",
+      "source": "Simple English Wikipedia",
+      "sourceUrl": "https://simple.wikipedia.org/wiki/Money_laundering",
+      "licenseNote": "Introductory excerpt from Simple English Wikipedia, licensed under CC BY-SA 4.0.",
+      "excerpt": "Money laundering is a process some criminals do to hide the money they make from crimes or political corruption, which is called \"dirty money\". Such dirty money needs to be \"cleaned\" so it looks like it came from legal…",
+      "category": "商业与经济",
+      "categoryId": "business",
+      "keywords": [
+        "商业与经济",
+        "商业",
+        "金融"
+      ],
+      "difficulty": "高级",
+      "wordCount": 168,
+      "readingMinutes": 1,
+      "contentPath": "/content/articles/business/wikipedia-10593.json"
+    },
+    {
+      "id": "wikipedia-18577",
+      "title": "Neoclassical economics",
+      "source": "Simple English Wikipedia",
+      "sourceUrl": "https://simple.wikipedia.org/wiki/Neoclassical_economics",
+      "licenseNote": "Introductory excerpt from Simple English Wikipedia, licensed under CC BY-SA 4.0.",
+      "excerpt": "Neoclassical economics is an economic theory that argues for markets to be free. This means governments should generally not make rules about types of businesses, businesses' behaviour, who may make things, who may sell…",
+      "category": "商业与经济",
+      "categoryId": "business",
+      "keywords": [
+        "商业与经济",
+        "经济",
+        "商业"
+      ],
+      "difficulty": "高级",
+      "wordCount": 82,
+      "readingMinutes": 1,
+      "contentPath": "/content/articles/business/wikipedia-18577.json"
+    },
+    {
+      "id": "wikipedia-407361",
+      "title": "Reaganomics",
+      "source": "Simple English Wikipedia",
+      "sourceUrl": "https://simple.wikipedia.org/wiki/Reaganomics",
+      "licenseNote": "Introductory excerpt from Simple English Wikipedia, licensed under CC BY-SA 4.0.",
+      "excerpt": "Reaganomics is a portmanteau word of Reagan and economics created by Paul Harvey. It refers to the economic policies created by U.S. President Ronald Reagan during the 1980s and still widely practiced.",
+      "category": "商业与经济",
+      "categoryId": "business",
+      "keywords": [
+        "商业与经济",
+        "经济",
+        "金融"
+      ],
+      "difficulty": "高级",
+      "wordCount": 94,
+      "readingMinutes": 1,
+      "contentPath": "/content/articles/business/wikipedia-407361.json"
+    },
+    {
+      "id": "wikipedia-271256",
+      "title": "Small business",
+      "source": "Simple English Wikipedia",
+      "sourceUrl": "https://simple.wikipedia.org/wiki/Small_business",
+      "licenseNote": "Introductory excerpt from Simple English Wikipedia, licensed under CC BY-SA 4.0.",
+      "excerpt": "A small business, sometimes called a mom and pop store by some in the United States, is a business that is privately owned and operated. They have a small number of employees and do not sell many things. Whether or not…",
+      "category": "商业与经济",
+      "categoryId": "business",
+      "keywords": [
+        "商业与经济",
+        "商业",
+        "工作"
+      ],
+      "difficulty": "高级",
+      "wordCount": 144,
+      "readingMinutes": 1,
+      "contentPath": "/content/articles/business/wikipedia-271256.json"
+    },
+    {
+      "id": "wikipedia-234637",
+      "title": "Supply-side economics",
+      "source": "Simple English Wikipedia",
+      "sourceUrl": "https://simple.wikipedia.org/wiki/Supply-side_economics",
+      "licenseNote": "Introductory excerpt from Simple English Wikipedia, licensed under CC BY-SA 4.0.",
+      "excerpt": "Supply-side economics or trickle-down economics is a theory that if taxes were cut on the richest people in society, rich people would use their extra money to invest in the economy, but if taxes were increased, the…",
+      "category": "商业与经济",
+      "categoryId": "business",
+      "keywords": [
+        "商业与经济",
+        "经济",
+        "金融"
+      ],
+      "difficulty": "高级",
+      "wordCount": 362,
+      "readingMinutes": 2,
+      "contentPath": "/content/articles/business/wikipedia-234637.json"
+    },
+    {
+      "id": "wikipedia-435137",
+      "title": "Welfare economics",
+      "source": "Simple English Wikipedia",
+      "sourceUrl": "https://simple.wikipedia.org/wiki/Welfare_economics",
+      "licenseNote": "Introductory excerpt from Simple English Wikipedia, licensed under CC BY-SA 4.0.",
+      "excerpt": "Welfare economics is a field of economics that looks at the problem of allocating resources. It uses techniques from microeconomics to assess general well-being. From this assessment, it tries to find an allocation of…",
+      "category": "商业与经济",
+      "categoryId": "business",
+      "keywords": [
+        "商业与经济",
+        "经济",
+        "金融"
+      ],
+      "difficulty": "高级",
+      "wordCount": 362,
+      "readingMinutes": 2,
+      "contentPath": "/content/articles/business/wikipedia-435137.json"
+    },
+    {
+      "id": "wikipedia-942699",
+      "title": "African-American culture",
+      "source": "Simple English Wikipedia",
+      "sourceUrl": "https://simple.wikipedia.org/wiki/African-American_culture",
+      "licenseNote": "Introductory excerpt from Simple English Wikipedia, licensed under CC BY-SA 4.0.",
+      "excerpt": "African American culture is the culture of African Americans or Black Americans. African Americans are black citizens of the United States brought to America during the slave trade who have origins in Africa. African…",
+      "category": "文化与语言",
+      "categoryId": "culture",
+      "keywords": [
+        "文化与语言",
+        "文化",
+        "艺术",
+        "音乐"
+      ],
+      "difficulty": "高级",
+      "wordCount": 220,
+      "readingMinutes": 2,
+      "contentPath": "/content/articles/culture/wikipedia-942699.json"
+    },
+    {
+      "id": "wikipedia-44006",
+      "title": "Armenian language",
+      "source": "Simple English Wikipedia",
+      "sourceUrl": "https://simple.wikipedia.org/wiki/Armenian_language",
+      "licenseNote": "Introductory excerpt from Simple English Wikipedia, licensed under CC BY-SA 4.0.",
+      "excerpt": "Armenian (endonym: հայերեն (reformed), հայերէն (classical), hayeren, pronounced [hɑjɛˈɾɛn]) is an Indo-European language and the only member of an independent branch of that language family. It is the native language of…",
+      "category": "文化与语言",
+      "categoryId": "culture",
+      "keywords": [
+        "文化与语言",
+        "语言",
+        "艺术"
+      ],
+      "difficulty": "高级",
+      "wordCount": 128,
+      "readingMinutes": 1,
+      "contentPath": "/content/articles/culture/wikipedia-44006.json"
+    },
+    {
+      "id": "wikipedia-179177",
+      "title": "Beaker culture",
+      "source": "Simple English Wikipedia",
+      "sourceUrl": "https://simple.wikipedia.org/wiki/Beaker_culture",
+      "licenseNote": "Introductory excerpt from Simple English Wikipedia, licensed under CC BY-SA 4.0.",
+      "excerpt": "The Bell-Beaker culture (or Beaker culture, Beaker people or Beaker folk) is the name of a cultural phenomenon which occurred in large parts of Western Europe, roughly between 2800 BC and 2200 BC (in Great Britain until…",
+      "category": "文化与语言",
+      "categoryId": "culture",
+      "keywords": [
+        "文化与语言",
+        "文化",
+        "语言",
+        "艺术"
+      ],
+      "difficulty": "高级",
+      "wordCount": 200,
+      "readingMinutes": 1,
+      "contentPath": "/content/articles/culture/wikipedia-179177.json"
+    },
+    {
+      "id": "wikipedia-23903",
+      "title": "Belarusian language",
+      "source": "Simple English Wikipedia",
+      "sourceUrl": "https://simple.wikipedia.org/wiki/Belarusian_language",
+      "licenseNote": "Introductory excerpt from Simple English Wikipedia, licensed under CC BY-SA 4.0.",
+      "excerpt": "The Belarusian language (беларуская мова, biełaruskaja mova) is an Eastern Slavic language and an Indo-European language.",
+      "category": "文化与语言",
+      "categoryId": "culture",
+      "keywords": [
+        "文化与语言",
+        "语言"
+      ],
+      "difficulty": "高级",
+      "wordCount": 82,
+      "readingMinutes": 1,
+      "contentPath": "/content/articles/culture/wikipedia-23903.json"
+    },
+    {
+      "id": "wikipedia-38765",
+      "title": "Bengali language",
+      "source": "Simple English Wikipedia",
+      "sourceUrl": "https://simple.wikipedia.org/wiki/Bengali_language",
+      "licenseNote": "Introductory excerpt from Simple English Wikipedia, licensed under CC BY-SA 4.0.",
+      "excerpt": "Bengali is an eastern Indo-Aryan language. It developed from a language called Pali. Bengali is spoken in Bangladesh and in the Indian states of West Bengal, Tripura, parts of Assam and Jharkhand and in the Indian union…",
+      "category": "文化与语言",
+      "categoryId": "culture",
+      "keywords": [
+        "文化与语言",
+        "语言",
+        "文学",
+        "艺术"
+      ],
+      "difficulty": "中级",
+      "wordCount": 119,
+      "readingMinutes": 1,
+      "contentPath": "/content/articles/culture/wikipedia-38765.json"
+    },
+    {
+      "id": "wikipedia-3476",
+      "title": "Culture",
+      "source": "Simple English Wikipedia",
+      "sourceUrl": "https://simple.wikipedia.org/wiki/Culture",
+      "licenseNote": "Introductory excerpt from Simple English Wikipedia, licensed under CC BY-SA 4.0.",
+      "excerpt": "Culture is a word for the 'way of life' of groups of people, meaning the way they do things. Different groups may have different cultures. A culture is passed on to the next generation by learning, whereas genetics are…",
+      "category": "文化与语言",
+      "categoryId": "culture",
+      "keywords": [
+        "文化与语言",
+        "文化",
+        "语言",
+        "艺术",
+        "音乐"
+      ],
+      "difficulty": "中级",
+      "wordCount": 137,
+      "readingMinutes": 1,
+      "contentPath": "/content/articles/culture/wikipedia-3476.json"
+    },
+    {
+      "id": "wikipedia-196486",
+      "title": "Culture Club",
+      "source": "Simple English Wikipedia",
+      "sourceUrl": "https://simple.wikipedia.org/wiki/Culture_Club",
+      "licenseNote": "Introductory excerpt from Simple English Wikipedia, licensed under CC BY-SA 4.0.",
+      "excerpt": "Culture Club is a new romantic/post-disco-Pop band from the United Kingdom. They were formed in 1981 and split up in 1986. Members of Culture Club include Boy George (singing), Mikey Craig (bass guitar), Roy Hay…",
+      "category": "文化与语言",
+      "categoryId": "culture",
+      "keywords": [
+        "文化与语言",
+        "文化",
+        "艺术",
+        "音乐"
+      ],
+      "difficulty": "中级",
+      "wordCount": 110,
+      "readingMinutes": 1,
+      "contentPath": "/content/articles/culture/wikipedia-196486.json"
+    },
+    {
+      "id": "wikipedia-233000",
+      "title": "Culture of ancient Rome",
+      "source": "Simple English Wikipedia",
+      "sourceUrl": "https://simple.wikipedia.org/wiki/Culture_of_ancient_Rome",
+      "licenseNote": "Introductory excerpt from Simple English Wikipedia, licensed under CC BY-SA 4.0.",
+      "excerpt": "Ancient Roman culture grew through the almost 1200 years of Rome's civilization. The Romans conquered many people and brought back from their wars many things from each land. Their way of life was a mix of many…",
+      "category": "文化与语言",
+      "categoryId": "culture",
+      "keywords": [
+        "文化与语言",
+        "文化",
+        "文学",
+        "艺术"
+      ],
+      "difficulty": "中级",
+      "wordCount": 90,
+      "readingMinutes": 1,
+      "contentPath": "/content/articles/culture/wikipedia-233000.json"
+    },
+    {
+      "id": "wikipedia-186400",
+      "title": "Culture shock",
+      "source": "Simple English Wikipedia",
+      "sourceUrl": "https://simple.wikipedia.org/wiki/Culture_shock",
+      "licenseNote": "Introductory excerpt from Simple English Wikipedia, licensed under CC BY-SA 4.0.",
+      "excerpt": "Culture shock is a feeling that some people have when they are in a new place or experiencing a culture that is different from their own. It can cause confusion, feeling out of place, anxiety, and homesickness. These…",
+      "category": "文化与语言",
+      "categoryId": "culture",
+      "keywords": [
+        "文化与语言",
+        "文化"
+      ],
+      "difficulty": "高级",
+      "wordCount": 87,
+      "readingMinutes": 1,
+      "contentPath": "/content/articles/culture/wikipedia-186400.json"
+    },
+    {
+      "id": "wikipedia-82753",
+      "title": "English literature",
+      "source": "Simple English Wikipedia",
+      "sourceUrl": "https://simple.wikipedia.org/wiki/English_literature",
+      "licenseNote": "Introductory excerpt from Simple English Wikipedia, licensed under CC BY-SA 4.0.",
+      "excerpt": "The term English literature means literature written in the English language. English is a language known by many millions of people. They can read literary works from any country in an English translation.",
+      "category": "文化与语言",
+      "categoryId": "culture",
+      "keywords": [
+        "文化与语言",
+        "语言",
+        "文学"
+      ],
+      "difficulty": "中级",
+      "wordCount": 300,
+      "readingMinutes": 2,
+      "contentPath": "/content/articles/culture/wikipedia-82753.json"
+    },
+    {
+      "id": "wikipedia-497",
+      "title": "First language",
+      "source": "Simple English Wikipedia",
+      "sourceUrl": "https://simple.wikipedia.org/wiki/First_language",
+      "licenseNote": "Introductory excerpt from Simple English Wikipedia, licensed under CC BY-SA 4.0.",
+      "excerpt": "A first language (also mother language, mother tongue, native language, arterial language, or L1) often means the language that a person learns first. It helps one understand words and concepts in the style of that…",
+      "category": "文化与语言",
+      "categoryId": "culture",
+      "keywords": [
+        "文化与语言",
+        "语言",
+        "艺术"
+      ],
+      "difficulty": "高级",
+      "wordCount": 95,
+      "readingMinutes": 1,
+      "contentPath": "/content/articles/culture/wikipedia-497.json"
+    },
+    {
+      "id": "wikipedia-3346",
+      "title": "German language",
+      "source": "Simple English Wikipedia",
+      "sourceUrl": "https://simple.wikipedia.org/wiki/German_language",
+      "licenseNote": "Introductory excerpt from Simple English Wikipedia, licensed under CC BY-SA 4.0.",
+      "excerpt": "German (German: Deutsch) is a West Germanic language. It is spoken in Germany, Austria, Switzerland, Liechtenstein and Luxembourg; natively by around 100 million people. It is the most spoken first language within…",
+      "category": "文化与语言",
+      "categoryId": "culture",
+      "keywords": [
+        "文化与语言",
+        "语言",
+        "艺术"
+      ],
+      "difficulty": "高级",
+      "wordCount": 308,
+      "readingMinutes": 2,
+      "contentPath": "/content/articles/culture/wikipedia-3346.json"
+    },
+    {
+      "id": "wikipedia-4606",
+      "title": "Greek language",
+      "source": "Simple English Wikipedia",
+      "sourceUrl": "https://simple.wikipedia.org/wiki/Greek_language",
+      "licenseNote": "Introductory excerpt from Simple English Wikipedia, licensed under CC BY-SA 4.0.",
+      "excerpt": "The Greek language, also referred to as the Grecian language, is an Indo-European language that is the official language of Greece (Hellas) and Cyprus. It was first spoken in Greece and was also once spoken along the…",
+      "category": "文化与语言",
+      "categoryId": "culture",
+      "keywords": [
+        "文化与语言",
+        "语言",
+        "艺术"
+      ],
+      "difficulty": "高级",
+      "wordCount": 224,
+      "readingMinutes": 2,
+      "contentPath": "/content/articles/culture/wikipedia-4606.json"
+    },
+    {
+      "id": "wikipedia-98071",
+      "title": "Hallstatt culture",
+      "source": "Simple English Wikipedia",
+      "sourceUrl": "https://simple.wikipedia.org/wiki/Hallstatt_culture",
+      "licenseNote": "Introductory excerpt from Simple English Wikipedia, licensed under CC BY-SA 4.0.",
+      "excerpt": "The Hallstatt culture is named after Hallstatt, a city in Austria in which the first artifacts were found. It lasted from about 1200 BC to about 275 BC.",
+      "category": "文化与语言",
+      "categoryId": "culture",
+      "keywords": [
+        "文化与语言",
+        "文化",
+        "艺术"
+      ],
+      "difficulty": "中级",
+      "wordCount": 184,
+      "readingMinutes": 1,
+      "contentPath": "/content/articles/culture/wikipedia-98071.json"
+    },
+    {
+      "id": "wikipedia-8249",
+      "title": "Italian language",
+      "source": "Simple English Wikipedia",
+      "sourceUrl": "https://simple.wikipedia.org/wiki/Italian_language",
+      "licenseNote": "Introductory excerpt from Simple English Wikipedia, licensed under CC BY-SA 4.0.",
+      "excerpt": "The Italian language is a Romance language spoken in Italy. Other countries that use Italian as their official language are San Marino, Vatican City and Switzerland. Slovenia, and Croatia also use Italian as an official…",
+      "category": "文化与语言",
+      "categoryId": "culture",
+      "keywords": [
+        "文化与语言",
+        "语言",
+        "艺术"
+      ],
+      "difficulty": "高级",
+      "wordCount": 82,
+      "readingMinutes": 1,
+      "contentPath": "/content/articles/culture/wikipedia-8249.json"
+    },
+    {
+      "id": "wikipedia-419",
+      "title": "Language",
+      "source": "Simple English Wikipedia",
+      "sourceUrl": "https://simple.wikipedia.org/wiki/Language",
+      "licenseNote": "Introductory excerpt from Simple English Wikipedia, licensed under CC BY-SA 4.0.",
+      "excerpt": "Language is the normal way humans communicate. Only humans use language, though other animals communicate through other means. The study of language is called linguistics.",
+      "category": "文化与语言",
+      "categoryId": "culture",
+      "keywords": [
+        "文化与语言",
+        "语言"
+      ],
+      "difficulty": "中级",
+      "wordCount": 114,
+      "readingMinutes": 1,
+      "contentPath": "/content/articles/culture/wikipedia-419.json"
+    },
+    {
+      "id": "wikipedia-3258",
+      "title": "Language family",
+      "source": "Simple English Wikipedia",
+      "sourceUrl": "https://simple.wikipedia.org/wiki/Language_family",
+      "licenseNote": "Introductory excerpt from Simple English Wikipedia, licensed under CC BY-SA 4.0.",
+      "excerpt": "Language families are groups of languages that are related to each other because they come from a common older language. The languages in a family have similar vocabulary or structure.",
+      "category": "文化与语言",
+      "categoryId": "culture",
+      "keywords": [
+        "文化与语言",
+        "语言",
+        "艺术"
+      ],
+      "difficulty": "高级",
+      "wordCount": 141,
+      "readingMinutes": 1,
+      "contentPath": "/content/articles/culture/wikipedia-3258.json"
+    },
+    {
+      "id": "wikipedia-3887",
+      "title": "Literature",
+      "source": "Simple English Wikipedia",
+      "sourceUrl": "https://simple.wikipedia.org/wiki/Literature",
+      "licenseNote": "Introductory excerpt from Simple English Wikipedia, licensed under CC BY-SA 4.0.",
+      "excerpt": "Literature is a group of works of art that are made of words. Most are written, but some are shared by word of mouth. Literature usually means a work of poetry, theatre or narrative. There are many different kinds of…",
+      "category": "文化与语言",
+      "categoryId": "culture",
+      "keywords": [
+        "文化与语言",
+        "文化",
+        "语言",
+        "文学",
+        "艺术"
+      ],
+      "difficulty": "高级",
+      "wordCount": 220,
+      "readingMinutes": 2,
+      "contentPath": "/content/articles/culture/wikipedia-3887.json"
+    },
+    {
+      "id": "wikipedia-588478",
+      "title": "Meitei language",
+      "source": "Simple English Wikipedia",
+      "sourceUrl": "https://simple.wikipedia.org/wiki/Meitei_language",
+      "licenseNote": "Introductory excerpt from Simple English Wikipedia, licensed under CC BY-SA 4.0.",
+      "excerpt": "Meitei language, officially known as Manipuri language, is the official language, the lingua franca and the most widely spoken language of the Indian state of Manipur. It developed from the Old Meitei. It is also one of…",
+      "category": "文化与语言",
+      "categoryId": "culture",
+      "keywords": [
+        "文化与语言",
+        "文化",
+        "语言",
+        "艺术"
+      ],
+      "difficulty": "高级",
+      "wordCount": 167,
+      "readingMinutes": 1,
+      "contentPath": "/content/articles/culture/wikipedia-588478.json"
+    },
+    {
+      "id": "wikipedia-83959",
+      "title": "Modernist literature",
+      "source": "Simple English Wikipedia",
+      "sourceUrl": "https://simple.wikipedia.org/wiki/Modernist_literature",
+      "licenseNote": "Introductory excerpt from Simple English Wikipedia, licensed under CC BY-SA 4.0.",
+      "excerpt": "Modernist literature is the literary form of modernism. It does not mean \"modern\" in the sense of recent in time.",
+      "category": "文化与语言",
+      "categoryId": "culture",
+      "keywords": [
+        "文化与语言",
+        "文化",
+        "文学"
+      ],
+      "difficulty": "中级",
+      "wordCount": 174,
+      "readingMinutes": 1,
+      "contentPath": "/content/articles/culture/wikipedia-83959.json"
+    },
+    {
+      "id": "wikipedia-228215",
+      "title": "Mycenaean culture",
+      "source": "Simple English Wikipedia",
+      "sourceUrl": "https://simple.wikipedia.org/wiki/Mycenaean_culture",
+      "licenseNote": "Introductory excerpt from Simple English Wikipedia, licensed under CC BY-SA 4.0.",
+      "excerpt": "The Mycenaean culture (around 1600–1100 BC) was an early Greek culture during the Bronze Age on the Greek mainland and on Crete.",
+      "category": "文化与语言",
+      "categoryId": "culture",
+      "keywords": [
+        "文化与语言",
+        "文化",
+        "文学"
+      ],
+      "difficulty": "中级",
+      "wordCount": 93,
+      "readingMinutes": 1,
+      "contentPath": "/content/articles/culture/wikipedia-228215.json"
+    },
+    {
+      "id": "wikipedia-33767",
+      "title": "Popular culture",
+      "source": "Simple English Wikipedia",
+      "sourceUrl": "https://simple.wikipedia.org/wiki/Popular_culture",
+      "licenseNote": "Introductory excerpt from Simple English Wikipedia, licensed under CC BY-SA 4.0.",
+      "excerpt": "Popular culture is culture which interests the general masses of people. It is influenced and spread by mass media. People experience or learn popular culture by hearing popular music on the radio, watching television,…",
+      "category": "文化与语言",
+      "categoryId": "culture",
+      "keywords": [
+        "文化与语言",
+        "文化",
+        "语言",
+        "艺术",
+        "音乐"
+      ],
+      "difficulty": "高级",
+      "wordCount": 149,
+      "readingMinutes": 1,
+      "contentPath": "/content/articles/culture/wikipedia-33767.json"
+    },
+    {
+      "id": "wikipedia-9417",
+      "title": "Romance languages",
+      "source": "Simple English Wikipedia",
+      "sourceUrl": "https://simple.wikipedia.org/wiki/Romance_languages",
+      "licenseNote": "Introductory excerpt from Simple English Wikipedia, licensed under CC BY-SA 4.0.",
+      "excerpt": "The Romance languages (also sometimes called Latin languages or Neo-Latin languages) are a language family in the Indo-European languages. They started from Vulgar Latin (in Latin, vulgar is the word for \"common\" and so…",
+      "category": "文化与语言",
+      "categoryId": "culture",
+      "keywords": [
+        "文化与语言",
+        "语言",
+        "艺术"
+      ],
+      "difficulty": "高级",
+      "wordCount": 136,
+      "readingMinutes": 1,
+      "contentPath": "/content/articles/culture/wikipedia-9417.json"
+    },
+    {
+      "id": "wikipedia-25699",
+      "title": "Sign language",
+      "source": "Simple English Wikipedia",
+      "sourceUrl": "https://simple.wikipedia.org/wiki/Sign_language",
+      "licenseNote": "Introductory excerpt from Simple English Wikipedia, licensed under CC BY-SA 4.0.",
+      "excerpt": "A sign language is a way of communicating by using the hands and other parts of the body. It should not be confused with body language. Sign languages are an important way for deaf people to communicate. Deaf people…",
+      "category": "文化与语言",
+      "categoryId": "culture",
+      "keywords": [
+        "文化与语言",
+        "语言",
+        "艺术"
+      ],
+      "difficulty": "中级",
+      "wordCount": 80,
+      "readingMinutes": 1,
+      "contentPath": "/content/articles/culture/wikipedia-25699.json"
+    },
+    {
+      "id": "wikipedia-545903",
+      "title": "The Museum of Philistine Culture",
+      "source": "Simple English Wikipedia",
+      "sourceUrl": "https://simple.wikipedia.org/wiki/The_Museum_of_Philistine_Culture",
+      "licenseNote": "Introductory excerpt from Simple English Wikipedia, licensed under CC BY-SA 4.0.",
+      "excerpt": "The Corinne Mamane Museum of Philistine Culture (Hebrew: המוזיאון לתרבות הפלשתים ע\"ש קורין ממן) is an archaeological museum in Ashdod, Israel. It explores the culture of the Philistines that lived in the area of the…",
+      "category": "文化与语言",
+      "categoryId": "culture",
+      "keywords": [
+        "文化与语言",
+        "文化"
+      ],
+      "difficulty": "中级",
+      "wordCount": 116,
+      "readingMinutes": 1,
+      "contentPath": "/content/articles/culture/wikipedia-545903.json"
+    },
+    {
+      "id": "wikipedia-880976",
+      "title": "2021 United Nations Climate Change Conference",
+      "source": "Simple English Wikipedia",
+      "sourceUrl": "https://simple.wikipedia.org/wiki/2021_United_Nations_Climate_Change_Conference",
+      "licenseNote": "Introductory excerpt from Simple English Wikipedia, licensed under CC BY-SA 4.0.",
+      "excerpt": "The 2021 United Nations Climate Change Conference, also known as COP26, was the 26th United Nations Climate Change conference. It is being held in Glasgow, Scotland, United Kingdom, between 31 October and 12 November…",
+      "category": "环境与自然",
+      "categoryId": "environment",
+      "keywords": [
+        "环境与自然",
+        "气候"
+      ],
+      "difficulty": "高级",
+      "wordCount": 112,
+      "readingMinutes": 1,
+      "contentPath": "/content/articles/environment/wikipedia-880976.json"
+    },
+    {
+      "id": "wikipedia-62",
+      "title": "Animal",
+      "source": "Simple English Wikipedia",
+      "sourceUrl": "https://simple.wikipedia.org/wiki/Animal",
+      "licenseNote": "Introductory excerpt from Simple English Wikipedia, licensed under CC BY-SA 4.0.",
+      "excerpt": "Animals (or Metazoa) are living creatures with many cells that make up the kingdom Animalia.",
+      "category": "环境与自然",
+      "categoryId": "environment",
+      "keywords": [
+        "环境与自然",
+        "动物",
+        "植物",
+        "能源"
+      ],
+      "difficulty": "中级",
+      "wordCount": 135,
+      "readingMinutes": 1,
+      "contentPath": "/content/articles/environment/wikipedia-62.json"
+    },
+    {
+      "id": "wikipedia-21776",
+      "title": "Animal Farm",
+      "source": "Simple English Wikipedia",
+      "sourceUrl": "https://simple.wikipedia.org/wiki/Animal_Farm",
+      "licenseNote": "Introductory excerpt from Simple English Wikipedia, licensed under CC BY-SA 4.0.",
+      "excerpt": "Animal Farm is a short novel by George Orwell. It was written during World War II and published in 1945. It is about a group of farm animals who rebel against their farmer. They hope to create a place where the animals…",
+      "category": "环境与自然",
+      "categoryId": "environment",
+      "keywords": [
+        "环境与自然",
+        "动物"
+      ],
+      "difficulty": "中级",
+      "wordCount": 190,
+      "readingMinutes": 1,
+      "contentPath": "/content/articles/environment/wikipedia-21776.json"
+    },
+    {
+      "id": "wikipedia-19450",
+      "title": "Animal husbandry",
+      "source": "Simple English Wikipedia",
+      "sourceUrl": "https://simple.wikipedia.org/wiki/Animal_husbandry",
+      "licenseNote": "Introductory excerpt from Simple English Wikipedia, licensed under CC BY-SA 4.0.",
+      "excerpt": "Animal husbandry is the care and breeding of animals, particularly livestock. People have done this for a very long time; it is much older than agriculture. Nomadic people and people In rural areas often teach their…",
+      "category": "环境与自然",
+      "categoryId": "environment",
+      "keywords": [
+        "环境与自然",
+        "动物"
+      ],
+      "difficulty": "高级",
+      "wordCount": 117,
+      "readingMinutes": 1,
+      "contentPath": "/content/articles/environment/wikipedia-19450.json"
+    },
+    {
+      "id": "wikipedia-27285",
+      "title": "Animal rights",
+      "source": "Simple English Wikipedia",
+      "sourceUrl": "https://simple.wikipedia.org/wiki/Animal_rights",
+      "licenseNote": "Introductory excerpt from Simple English Wikipedia, licensed under CC BY-SA 4.0.",
+      "excerpt": "Animal rights is a term used for the general belief that non-human animals deserve rights. Most people that support animal rights believe that humans should not use animals in food, clothing, experimentation, and…",
+      "category": "环境与自然",
+      "categoryId": "environment",
+      "keywords": [
+        "环境与自然",
+        "动物"
+      ],
+      "difficulty": "高级",
+      "wordCount": 88,
+      "readingMinutes": 1,
+      "contentPath": "/content/articles/environment/wikipedia-27285.json"
+    },
+    {
+      "id": "wikipedia-1970",
+      "title": "Climate",
+      "source": "Simple English Wikipedia",
+      "sourceUrl": "https://simple.wikipedia.org/wiki/Climate",
+      "licenseNote": "Introductory excerpt from Simple English Wikipedia, licensed under CC BY-SA 4.0.",
+      "excerpt": "Climate means the usual condition of the temperature, humidity, atmospheric pressure, wind, rainfall, and other meteorological patterns in an area of the Earth's surface for a long time. In simple terms, climate is the…",
+      "category": "环境与自然",
+      "categoryId": "environment",
+      "keywords": [
+        "环境与自然",
+        "气候",
+        "动物",
+        "植物"
+      ],
+      "difficulty": "高级",
+      "wordCount": 288,
+      "readingMinutes": 2,
+      "contentPath": "/content/articles/environment/wikipedia-1970.json"
+    },
+    {
+      "id": "wikipedia-3622",
+      "title": "Desktop environment",
+      "source": "Simple English Wikipedia",
+      "sourceUrl": "https://simple.wikipedia.org/wiki/Desktop_environment",
+      "licenseNote": "Introductory excerpt from Simple English Wikipedia, licensed under CC BY-SA 4.0.",
+      "excerpt": "In graphical user interfaces and consoles a desktop environment is a location on a personal computer that helps the user get around on the computer. The desktop itself is a place in the operating system used for short…",
+      "category": "环境与自然",
+      "categoryId": "environment",
+      "keywords": [
+        "环境与自然",
+        "环境"
+      ],
+      "difficulty": "高级",
+      "wordCount": 180,
+      "readingMinutes": 1,
+      "contentPath": "/content/articles/environment/wikipedia-3622.json"
+    },
+    {
+      "id": "wikipedia-31600",
+      "title": "Domestication",
+      "source": "Simple English Wikipedia",
+      "sourceUrl": "https://simple.wikipedia.org/wiki/Domestication",
+      "licenseNote": "Introductory excerpt from Simple English Wikipedia, licensed under CC BY-SA 4.0.",
+      "excerpt": "Domestication is a change that happens in wild animals or plants, when they are kept by humans for a long time. The Latin term literally means \"to make it suitable for home\".",
+      "category": "环境与自然",
+      "categoryId": "environment",
+      "keywords": [
+        "环境与自然",
+        "动物",
+        "植物"
+      ],
+      "difficulty": "中级",
+      "wordCount": 154,
+      "readingMinutes": 1,
+      "contentPath": "/content/articles/environment/wikipedia-31600.json"
+    },
+    {
+      "id": "wikipedia-13637",
+      "title": "Environment",
+      "source": "Simple English Wikipedia",
+      "sourceUrl": "https://simple.wikipedia.org/wiki/Environment",
+      "licenseNote": "Introductory excerpt from Simple English Wikipedia, licensed under CC BY-SA 4.0.",
+      "excerpt": "Environment means what surrounds us. It may be living or non-living things. It includes physical, chemical and other natural forces. Living things live in their environment. They constantly interact with it and adapt…",
+      "category": "环境与自然",
+      "categoryId": "environment",
+      "keywords": [
+        "环境与自然",
+        "气候",
+        "环境",
+        "动物",
+        "植物"
+      ],
+      "difficulty": "中级",
+      "wordCount": 186,
+      "readingMinutes": 1,
+      "contentPath": "/content/articles/environment/wikipedia-13637.json"
+    },
+    {
+      "id": "wikipedia-115099",
+      "title": "Environmentalism",
+      "source": "Simple English Wikipedia",
+      "sourceUrl": "https://simple.wikipedia.org/wiki/Environmentalism",
+      "licenseNote": "Introductory excerpt from Simple English Wikipedia, licensed under CC BY-SA 4.0.",
+      "excerpt": "Environmentalism is both a philosophy and a social movement that is about protecting nature. It advocates helping to preserve, protect, and restore the natural environment from damage. Environmentalists often talk about…",
+      "category": "环境与自然",
+      "categoryId": "environment",
+      "keywords": [
+        "环境与自然",
+        "气候",
+        "环境"
+      ],
+      "difficulty": "高级",
+      "wordCount": 120,
+      "readingMinutes": 1,
+      "contentPath": "/content/articles/environment/wikipedia-115099.json"
+    },
+    {
+      "id": "wikipedia-7368",
+      "title": "Global warming",
+      "source": "Simple English Wikipedia",
+      "sourceUrl": "https://simple.wikipedia.org/wiki/Global_warming",
+      "licenseNote": "Introductory excerpt from Simple English Wikipedia, licensed under CC BY-SA 4.0.",
+      "excerpt": "Global warming or global heating is the rise in temperature of Earth’s air and oceans. It is happening mainly because humans burn coal, oil, natural gas, and cut down forests.",
+      "category": "环境与自然",
+      "categoryId": "environment",
+      "keywords": [
+        "环境与自然",
+        "气候",
+        "动物",
+        "植物"
+      ],
+      "difficulty": "中级",
+      "wordCount": 479,
+      "readingMinutes": 3,
+      "contentPath": "/content/articles/environment/wikipedia-7368.json"
+    },
+    {
+      "id": "wikipedia-429018",
+      "title": "Green Climate Fund",
+      "source": "Simple English Wikipedia",
+      "sourceUrl": "https://simple.wikipedia.org/wiki/Green_Climate_Fund",
+      "licenseNote": "Introductory excerpt from Simple English Wikipedia, licensed under CC BY-SA 4.0.",
+      "excerpt": "The Green Climate Fund (GCF) is an international fund for fighting climate change. It is part of the United Nations Framework Convention on Climate Change (UNFCCC). It was proposed at the Cancun Conference in Mexico in…",
+      "category": "环境与自然",
+      "categoryId": "environment",
+      "keywords": [
+        "环境与自然",
+        "气候"
+      ],
+      "difficulty": "中级",
+      "wordCount": 244,
+      "readingMinutes": 2,
+      "contentPath": "/content/articles/environment/wikipedia-429018.json"
+    },
+    {
+      "id": "wikipedia-461230",
+      "title": "Integrated development environment",
+      "source": "Simple English Wikipedia",
+      "sourceUrl": "https://simple.wikipedia.org/wiki/Integrated_development_environment",
+      "licenseNote": "Introductory excerpt from Simple English Wikipedia, licensed under CC BY-SA 4.0.",
+      "excerpt": "An integrated development environment, or IDE, is a computer program that makes it easier to write other computer programs. They are used by computer programmers to edit source code, and can be easier to use than other…",
+      "category": "环境与自然",
+      "categoryId": "environment",
+      "keywords": [
+        "环境与自然",
+        "环境"
+      ],
+      "difficulty": "高级",
+      "wordCount": 148,
+      "readingMinutes": 1,
+      "contentPath": "/content/articles/environment/wikipedia-461230.json"
+    },
+    {
+      "id": "wikipedia-100534",
+      "title": "Intergovernmental Panel on Climate Change",
+      "source": "Simple English Wikipedia",
+      "sourceUrl": "https://simple.wikipedia.org/wiki/Intergovernmental_Panel_on_Climate_Change",
+      "licenseNote": "Introductory excerpt from Simple English Wikipedia, licensed under CC BY-SA 4.0.",
+      "excerpt": "The Intergovernmental Panel on Climate Change (IPCC) is a group of scientists chosen by governments and other large groups from around the world who study the way that humans are making the Earth heat up unnaturally.…",
+      "category": "环境与自然",
+      "categoryId": "environment",
+      "keywords": [
+        "环境与自然",
+        "气候",
+        "环境"
+      ],
+      "difficulty": "高级",
+      "wordCount": 155,
+      "readingMinutes": 1,
+      "contentPath": "/content/articles/environment/wikipedia-100534.json"
+    },
+    {
+      "id": "wikipedia-7205",
+      "title": "KDE",
+      "source": "Simple English Wikipedia",
+      "sourceUrl": "https://simple.wikipedia.org/wiki/KDE",
+      "licenseNote": "Introductory excerpt from Simple English Wikipedia, licensed under CC BY-SA 4.0.",
+      "excerpt": "KDE is a community that makes free software, including a desktop environment called KDE Plasma for operating systems based on Linux or UNIX. This replaces the console, which is simply a black screen with text on it. KDE…",
+      "category": "环境与自然",
+      "categoryId": "environment",
+      "keywords": [
+        "环境与自然",
+        "环境"
+      ],
+      "difficulty": "中级",
+      "wordCount": 83,
+      "readingMinutes": 1,
+      "contentPath": "/content/articles/environment/wikipedia-7205.json"
+    },
+    {
+      "id": "wikipedia-47179",
+      "title": "Natural environment",
+      "source": "Simple English Wikipedia",
+      "sourceUrl": "https://simple.wikipedia.org/wiki/Natural_environment",
+      "licenseNote": "Introductory excerpt from Simple English Wikipedia, licensed under CC BY-SA 4.0.",
+      "excerpt": "The Natural environment means all living and non-living things occurring naturally. It does not include human activity. The universe is natural, but often the term \"natural environment\" only means nature on Earth.",
+      "category": "环境与自然",
+      "categoryId": "environment",
+      "keywords": [
+        "环境与自然",
+        "气候",
+        "环境",
+        "能源"
+      ],
+      "difficulty": "中级",
+      "wordCount": 100,
+      "readingMinutes": 1,
+      "contentPath": "/content/articles/environment/wikipedia-47179.json"
+    },
+    {
+      "id": "wikipedia-22082",
+      "title": "Nocturnal animals",
+      "source": "Simple English Wikipedia",
+      "sourceUrl": "https://simple.wikipedia.org/wiki/Nocturnal_animals",
+      "licenseNote": "Introductory excerpt from Simple English Wikipedia, licensed under CC BY-SA 4.0.",
+      "excerpt": "Nocturnal (Latin: nox - night, darkness) animals are animals which are mainly active during the night. They hunt or feed during the night, and sleep during the day. Diurnal animals do it the other way around.",
+      "category": "环境与自然",
+      "categoryId": "environment",
+      "keywords": [
+        "环境与自然",
+        "动物"
+      ],
+      "difficulty": "中级",
+      "wordCount": 130,
+      "readingMinutes": 1,
+      "contentPath": "/content/articles/environment/wikipedia-22082.json"
+    },
+    {
+      "id": "wikipedia-451608",
+      "title": "Oceanic climate",
+      "source": "Simple English Wikipedia",
+      "sourceUrl": "https://simple.wikipedia.org/wiki/Oceanic_climate",
+      "licenseNote": "Introductory excerpt from Simple English Wikipedia, licensed under CC BY-SA 4.0.",
+      "excerpt": "An oceanic climate, also known as a maritime climate or marine climate, has cool or mild winters and does not have dry or hot summers. Most places with this type of climate have weather that changes frequently. Most of…",
+      "category": "环境与自然",
+      "categoryId": "environment",
+      "keywords": [
+        "环境与自然",
+        "气候"
+      ],
+      "difficulty": "高级",
+      "wordCount": 133,
+      "readingMinutes": 1,
+      "contentPath": "/content/articles/environment/wikipedia-451608.json"
+    },
+    {
+      "id": "wikipedia-766418",
+      "title": "Player versus environment",
+      "source": "Simple English Wikipedia",
+      "sourceUrl": "https://simple.wikipedia.org/wiki/Player_versus_environment",
+      "licenseNote": "Introductory excerpt from Simple English Wikipedia, licensed under CC BY-SA 4.0.",
+      "excerpt": "Player versus environment, also called PvE, is a type of game. The word is used when describing online video games, especially MMORPGs, MUDs, and other online role-playing games. In PvE games, the player fights things…",
+      "category": "环境与自然",
+      "categoryId": "environment",
+      "keywords": [
+        "环境与自然",
+        "环境"
+      ],
+      "difficulty": "高级",
+      "wordCount": 81,
+      "readingMinutes": 1,
+      "contentPath": "/content/articles/environment/wikipedia-766418.json"
+    },
+    {
+      "id": "wikipedia-922669",
+      "title": "Right to a healthy environment",
+      "source": "Simple English Wikipedia",
+      "sourceUrl": "https://simple.wikipedia.org/wiki/Right_to_a_healthy_environment",
+      "licenseNote": "Introductory excerpt from Simple English Wikipedia, licensed under CC BY-SA 4.0.",
+      "excerpt": "The right to a healthy environment or the right to a supportable and healthy environment is a human right. It is openly supported by human rights organizations and environmental organizations. The purpose is to protect…",
+      "category": "环境与自然",
+      "categoryId": "environment",
+      "keywords": [
+        "环境与自然",
+        "环境"
+      ],
+      "difficulty": "中级",
+      "wordCount": 87,
+      "readingMinutes": 1,
+      "contentPath": "/content/articles/environment/wikipedia-922669.json"
+    },
+    {
+      "id": "wikipedia-66149",
+      "title": "The Animals",
+      "source": "Simple English Wikipedia",
+      "sourceUrl": "https://simple.wikipedia.org/wiki/The_Animals",
+      "licenseNote": "Introductory excerpt from Simple English Wikipedia, licensed under CC BY-SA 4.0.",
+      "excerpt": "The Animals were an English music group, who were most popular in the 1960s. They were known for their bluesy sound, and their heavy-voiced singer Eric Burdon.",
+      "category": "环境与自然",
+      "categoryId": "environment",
+      "keywords": [
+        "环境与自然",
+        "动物"
+      ],
+      "difficulty": "高级",
+      "wordCount": 290,
+      "readingMinutes": 2,
+      "contentPath": "/content/articles/environment/wikipedia-66149.json"
+    },
+    {
+      "id": "wikipedia-169387",
+      "title": "United Nations Environment Programme",
+      "source": "Simple English Wikipedia",
+      "sourceUrl": "https://simple.wikipedia.org/wiki/United_Nations_Environment_Programme",
+      "licenseNote": "Introductory excerpt from Simple English Wikipedia, licensed under CC BY-SA 4.0.",
+      "excerpt": "The UN Environment Programme (UNEP) is in charge of the United Nations environmental activities, helping developing countries in making environmentally sound policies and encouraging sustainable development through…",
+      "category": "环境与自然",
+      "categoryId": "environment",
+      "keywords": [
+        "环境与自然",
+        "气候",
+        "环境"
+      ],
+      "difficulty": "高级",
+      "wordCount": 120,
+      "readingMinutes": 1,
+      "contentPath": "/content/articles/environment/wikipedia-169387.json"
+    },
+    {
+      "id": "wikipedia-434810",
+      "title": "United Nations Framework Convention on Climate Change",
+      "source": "Simple English Wikipedia",
+      "sourceUrl": "https://simple.wikipedia.org/wiki/United_Nations_Framework_Convention_on_Climate_Change",
+      "licenseNote": "Introductory excerpt from Simple English Wikipedia, licensed under CC BY-SA 4.0.",
+      "excerpt": "The United Nation Framework Convention on Climate Change is an international treaty, that was signed on 9 May 1993 and entered into force on 21 March 1994. It wants to slow the speed at which the climate of the earth…",
+      "category": "环境与自然",
+      "categoryId": "environment",
+      "keywords": [
+        "环境与自然",
+        "气候"
+      ],
+      "difficulty": "中级",
+      "wordCount": 119,
+      "readingMinutes": 1,
+      "contentPath": "/content/articles/environment/wikipedia-434810.json"
+    },
+    {
+      "id": "wikipedia-416598",
+      "title": "Virtual learning environment",
+      "source": "Simple English Wikipedia",
+      "sourceUrl": "https://simple.wikipedia.org/wiki/Virtual_learning_environment",
+      "licenseNote": "Introductory excerpt from Simple English Wikipedia, licensed under CC BY-SA 4.0.",
+      "excerpt": "A virtual learning environment (VLE) is a kind of e-learning system placed on a website. It gives learners online access to tools and information to help them with learning something.",
+      "category": "环境与自然",
+      "categoryId": "environment",
+      "keywords": [
+        "环境与自然",
+        "环境"
+      ],
+      "difficulty": "高级",
+      "wordCount": 90,
+      "readingMinutes": 1,
+      "contentPath": "/content/articles/environment/wikipedia-416598.json"
+    },
+    {
+      "id": "wikipedia-505940",
+      "title": "World Environment Day",
+      "source": "Simple English Wikipedia",
+      "sourceUrl": "https://simple.wikipedia.org/wiki/World_Environment_Day",
+      "licenseNote": "Introductory excerpt from Simple English Wikipedia, licensed under CC BY-SA 4.0.",
+      "excerpt": "World Environment Day (WED) is celebrated every year on June 5. On this day, people are supposed to do good things for the natural environment and sustainability. These acts help to protect nature and the planet Earth.…",
+      "category": "环境与自然",
+      "categoryId": "environment",
+      "keywords": [
+        "环境与自然",
+        "环境"
+      ],
+      "difficulty": "高级",
+      "wordCount": 89,
+      "readingMinutes": 1,
+      "contentPath": "/content/articles/environment/wikipedia-505940.json"
+    },
+    {
+      "id": "wikipedia-317936",
+      "title": "Acute (medicine)",
+      "source": "Simple English Wikipedia",
+      "sourceUrl": "https://simple.wikipedia.org/wiki/Acute_(medicine)",
+      "licenseNote": "Introductory excerpt from Simple English Wikipedia, licensed under CC BY-SA 4.0.",
+      "excerpt": "In medicine, an acute disease or condition either happens for a short time, as in acute infection, or doesn't last long. The word acute may often be confused by the general public to mean 'severe'. This is different:…",
+      "category": "健康与生活",
+      "categoryId": "health",
+      "keywords": [
+        "健康与生活",
+        "健康",
+        "医学"
+      ],
+      "difficulty": "中级",
+      "wordCount": 106,
+      "readingMinutes": 1,
+      "contentPath": "/content/articles/health/wikipedia-317936.json"
+    },
+    {
+      "id": "wikipedia-55855",
+      "title": "Alternative medicine",
+      "source": "Simple English Wikipedia",
+      "sourceUrl": "https://simple.wikipedia.org/wiki/Alternative_medicine",
+      "licenseNote": "Introductory excerpt from Simple English Wikipedia, licensed under CC BY-SA 4.0.",
+      "excerpt": "Alternative medicine describes practices used instead of normal medical treatments. Some patients seek these practices along with normal medicine. When the patient's medical doctor works with an alternative medicine…",
+      "category": "健康与生活",
+      "categoryId": "health",
+      "keywords": [
+        "健康与生活",
+        "医学"
+      ],
+      "difficulty": "高级",
+      "wordCount": 83,
+      "readingMinutes": 1,
+      "contentPath": "/content/articles/health/wikipedia-55855.json"
+    },
+    {
+      "id": "wikipedia-299528",
+      "title": "Diet (nutrition)",
+      "source": "Simple English Wikipedia",
+      "sourceUrl": "https://simple.wikipedia.org/wiki/Diet_(nutrition)",
+      "licenseNote": "Introductory excerpt from Simple English Wikipedia, licensed under CC BY-SA 4.0.",
+      "excerpt": "In nutrition, diet is the sum of food that is eaten by a person or another organism. Dietary habits are the usual decisions someone or a culture makes when choosing what foods to eat.",
+      "category": "健康与生活",
+      "categoryId": "health",
+      "keywords": [
+        "健康与生活",
+        "健康",
+        "营养"
+      ],
+      "difficulty": "高级",
+      "wordCount": 439,
+      "readingMinutes": 3,
+      "contentPath": "/content/articles/health/wikipedia-299528.json"
+    },
+    {
+      "id": "wikipedia-272521",
+      "title": "Doctor of Medicine",
+      "source": "Simple English Wikipedia",
+      "sourceUrl": "https://simple.wikipedia.org/wiki/Doctor_of_Medicine",
+      "licenseNote": "Introductory excerpt from Simple English Wikipedia, licensed under CC BY-SA 4.0.",
+      "excerpt": "Doctor of Medicine (MD, from the Latin Medicinæ Doctor meaning \"Teacher of Medicine\") is a doctoral degree for physicians (medical doctors). The degree is given by medical schools.",
+      "category": "健康与生活",
+      "categoryId": "health",
+      "keywords": [
+        "健康与生活",
+        "医学"
+      ],
+      "difficulty": "高级",
+      "wordCount": 259,
+      "readingMinutes": 2,
+      "contentPath": "/content/articles/health/wikipedia-272521.json"
+    },
+    {
+      "id": "wikipedia-13324",
+      "title": "Emergency medicine",
+      "source": "Simple English Wikipedia",
+      "sourceUrl": "https://simple.wikipedia.org/wiki/Emergency_medicine",
+      "licenseNote": "Introductory excerpt from Simple English Wikipedia, licensed under CC BY-SA 4.0.",
+      "excerpt": "Emergency medicine is a part of medicine that focuses on caring for people whose life or health is in immediate danger, for example from a serious injury, heart attack, or poisoning. Emergency Medicine (abbreviation EM)…",
+      "category": "健康与生活",
+      "categoryId": "health",
+      "keywords": [
+        "健康与生活",
+        "健康",
+        "医学"
+      ],
+      "difficulty": "高级",
+      "wordCount": 260,
+      "readingMinutes": 2,
+      "contentPath": "/content/articles/health/wikipedia-13324.json"
+    },
+    {
+      "id": "wikipedia-980210",
+      "title": "Evolutionary medicine",
+      "source": "Simple English Wikipedia",
+      "sourceUrl": "https://simple.wikipedia.org/wiki/Evolutionary_medicine",
+      "licenseNote": "Introductory excerpt from Simple English Wikipedia, licensed under CC BY-SA 4.0.",
+      "excerpt": "Evolutionary medicine or Darwinian medicine is a way to think about how and why evolution changed human bodies over time to make people sick or healthy. People use Darwinian medicine to study biomolecules. It is used…",
+      "category": "健康与生活",
+      "categoryId": "health",
+      "keywords": [
+        "健康与生活",
+        "健康",
+        "医学"
+      ],
+      "difficulty": "高级",
+      "wordCount": 99,
+      "readingMinutes": 1,
+      "contentPath": "/content/articles/health/wikipedia-980210.json"
+    },
+    {
+      "id": "wikipedia-377872",
+      "title": "Factor (medicine)",
+      "source": "Simple English Wikipedia",
+      "sourceUrl": "https://simple.wikipedia.org/wiki/Factor_(medicine)",
+      "licenseNote": "Introductory excerpt from Simple English Wikipedia, licensed under CC BY-SA 4.0.",
+      "excerpt": "A risk factor in medicine is something that causes, or helps to cause, a medical condition.",
+      "category": "健康与生活",
+      "categoryId": "health",
+      "keywords": [
+        "健康与生活",
+        "医学"
+      ],
+      "difficulty": "高级",
+      "wordCount": 87,
+      "readingMinutes": 1,
+      "contentPath": "/content/articles/health/wikipedia-377872.json"
+    },
+    {
+      "id": "wikipedia-280",
+      "title": "Food",
+      "source": "Simple English Wikipedia",
+      "sourceUrl": "https://simple.wikipedia.org/wiki/Food",
+      "licenseNote": "Introductory excerpt from Simple English Wikipedia, licensed under CC BY-SA 4.0.",
+      "excerpt": "Food is what people and apes eat to live. Every organism needs energy to carry on with the process of living which comes from food. Food usually comes from animals and plants. It is eaten by living things to provide…",
+      "category": "健康与生活",
+      "categoryId": "health",
+      "keywords": [
+        "健康与生活",
+        "健康",
+        "营养"
+      ],
+      "difficulty": "中级",
+      "wordCount": 240,
+      "readingMinutes": 2,
+      "contentPath": "/content/articles/health/wikipedia-280.json"
+    },
+    {
+      "id": "wikipedia-3882",
+      "title": "Healthy diet",
+      "source": "Simple English Wikipedia",
+      "sourceUrl": "https://simple.wikipedia.org/wiki/Healthy_diet",
+      "licenseNote": "Introductory excerpt from Simple English Wikipedia, licensed under CC BY-SA 4.0.",
+      "excerpt": "A healthy diet or balanced diet is a diet that contains the right amounts of all the food groups. It includes fruits, vegetables, grains, dairy products, and protein. It does not include too much or too little of any…",
+      "category": "健康与生活",
+      "categoryId": "health",
+      "keywords": [
+        "健康与生活",
+        "健康",
+        "营养"
+      ],
+      "difficulty": "高级",
+      "wordCount": 84,
+      "readingMinutes": 1,
+      "contentPath": "/content/articles/health/wikipedia-3882.json"
+    },
+    {
+      "id": "wikipedia-157459",
+      "title": "ICD",
+      "source": "Simple English Wikipedia",
+      "sourceUrl": "https://simple.wikipedia.org/wiki/ICD",
+      "licenseNote": "Introductory excerpt from Simple English Wikipedia, licensed under CC BY-SA 4.0.",
+      "excerpt": "Specific symptoms, if it is not clear what condition is causing the symptom. (For example, if a person has a cough, but the doctor does not know why, he would just use the ICD code for \"Cough\".)",
+      "category": "健康与生活",
+      "categoryId": "health",
+      "keywords": [
+        "健康与生活",
+        "健康",
+        "医学"
+      ],
+      "difficulty": "中级",
+      "wordCount": 135,
+      "readingMinutes": 1,
+      "contentPath": "/content/articles/health/wikipedia-157459.json"
+    },
+    {
+      "id": "wikipedia-45562",
+      "title": "Mango",
+      "source": "Simple English Wikipedia",
+      "sourceUrl": "https://simple.wikipedia.org/wiki/Mango",
+      "licenseNote": "Introductory excerpt from Simple English Wikipedia, licensed under CC BY-SA 4.0.",
+      "excerpt": "A mango is a type of fruit. Specifically, it is a stone fruit. The mango tree is native to South Asia, from where it has been taken to become one of the most widely cultivated fruits in the tropics. It is harvested in…",
+      "category": "健康与生活",
+      "categoryId": "health",
+      "keywords": [
+        "健康与生活"
+      ],
+      "difficulty": "中级",
+      "wordCount": 134,
+      "readingMinutes": 1,
+      "contentPath": "/content/articles/health/wikipedia-45562.json"
+    },
+    {
+      "id": "wikipedia-338316",
+      "title": "Mass gathering medicine",
+      "source": "Simple English Wikipedia",
+      "sourceUrl": "https://simple.wikipedia.org/wiki/Mass_gathering_medicine",
+      "licenseNote": "Introductory excerpt from Simple English Wikipedia, licensed under CC BY-SA 4.0.",
+      "excerpt": "Mass Gathering Medicine is a field of medicine which deals with health effects/risks of mass gatherings, that generate a higher incidence of injury and illness, may be the subject to a catastrophic accident or attack…",
+      "category": "健康与生活",
+      "categoryId": "health",
+      "keywords": [
+        "健康与生活",
+        "健康",
+        "医学",
+        "运动"
+      ],
+      "difficulty": "高级",
+      "wordCount": 130,
+      "readingMinutes": 1,
+      "contentPath": "/content/articles/health/wikipedia-338316.json"
+    },
+    {
+      "id": "wikipedia-3793",
+      "title": "Medicine",
+      "source": "Simple English Wikipedia",
+      "sourceUrl": "https://simple.wikipedia.org/wiki/Medicine",
+      "licenseNote": "Introductory excerpt from Simple English Wikipedia, licensed under CC BY-SA 4.0.",
+      "excerpt": "Medicine is the science that treats and prevents diseases in humans. Medical workers treat injuries, infections, and sickness. Medicine also helps people with disease prevention and the best ways to not get sick from…",
+      "category": "健康与生活",
+      "categoryId": "health",
+      "keywords": [
+        "健康与生活",
+        "健康",
+        "医学"
+      ],
+      "difficulty": "中级",
+      "wordCount": 99,
+      "readingMinutes": 1,
+      "contentPath": "/content/articles/health/wikipedia-3793.json"
+    },
+    {
+      "id": "wikipedia-575569",
+      "title": "Nobel Prize in Physiology or Medicine",
+      "source": "Simple English Wikipedia",
+      "sourceUrl": "https://simple.wikipedia.org/wiki/Nobel_Prize_in_Physiology_or_Medicine",
+      "licenseNote": "Introductory excerpt from Simple English Wikipedia, licensed under CC BY-SA 4.0.",
+      "excerpt": "The Nobel Prize in Physiology or Medicine is an award given every year by the Nobel Assembly at the Karolinska Institute for discoveries in physiology or medicine. It is one of the five Nobel Prizes prizes that are…",
+      "category": "健康与生活",
+      "categoryId": "health",
+      "keywords": [
+        "健康与生活",
+        "医学"
+      ],
+      "difficulty": "高级",
+      "wordCount": 122,
+      "readingMinutes": 1,
+      "contentPath": "/content/articles/health/wikipedia-575569.json"
+    },
+    {
+      "id": "wikipedia-1056981",
+      "title": "Nutritionist",
+      "source": "Simple English Wikipedia",
+      "sourceUrl": "https://simple.wikipedia.org/wiki/Nutritionist",
+      "licenseNote": "Introductory excerpt from Simple English Wikipedia, licensed under CC BY-SA 4.0.",
+      "excerpt": "A nutritionist is someone who helps others focus on eating healthy food and have a healthy nutrition in their diets. They also talk about the impacts of what they eat and their health. There are different types of…",
+      "category": "健康与生活",
+      "categoryId": "health",
+      "keywords": [
+        "健康与生活",
+        "健康",
+        "医学",
+        "营养",
+        "运动"
+      ],
+      "difficulty": "高级",
+      "wordCount": 147,
+      "readingMinutes": 1,
+      "contentPath": "/content/articles/health/wikipedia-1056981.json"
+    },
+    {
+      "id": "wikipedia-255269",
+      "title": "Occupational safety and health",
+      "source": "Simple English Wikipedia",
+      "sourceUrl": "https://simple.wikipedia.org/wiki/Occupational_safety_and_health",
+      "licenseNote": "Introductory excerpt from Simple English Wikipedia, licensed under CC BY-SA 4.0.",
+      "excerpt": "Occupational Safety and Health is a set of laws that have been made to protect the health and the safety of people when they are working. Health and safety rules will vary a lot from one country to another. Some…",
+      "category": "健康与生活",
+      "categoryId": "health",
+      "keywords": [
+        "健康与生活",
+        "健康"
+      ],
+      "difficulty": "高级",
+      "wordCount": 336,
+      "readingMinutes": 2,
+      "contentPath": "/content/articles/health/wikipedia-255269.json"
+    },
+    {
+      "id": "wikipedia-245876",
+      "title": "Public health",
+      "source": "Simple English Wikipedia",
+      "sourceUrl": "https://simple.wikipedia.org/wiki/Public_health",
+      "licenseNote": "Introductory excerpt from Simple English Wikipedia, licensed under CC BY-SA 4.0.",
+      "excerpt": "Public health is the science dealing with prevention when there is a disease that is a threat to the overall health of a community, as well as prolonging life and promoting health. The aims are achieved through the…",
+      "category": "健康与生活",
+      "categoryId": "health",
+      "keywords": [
+        "健康与生活",
+        "健康",
+        "医学",
+        "心理"
+      ],
+      "difficulty": "高级",
+      "wordCount": 218,
+      "readingMinutes": 2,
+      "contentPath": "/content/articles/health/wikipedia-245876.json"
+    },
+    {
+      "id": "wikipedia-945185",
+      "title": "Public health emergency of international concern",
+      "source": "Simple English Wikipedia",
+      "sourceUrl": "https://simple.wikipedia.org/wiki/Public_health_emergency_of_international_concern",
+      "licenseNote": "Introductory excerpt from Simple English Wikipedia, licensed under CC BY-SA 4.0.",
+      "excerpt": "A public health emergency of international concern (PHEIC) is a formal declaration by the World Health Organization (WHO) of in which an outbreak of a disease is a public health risk that can spread between many…",
+      "category": "健康与生活",
+      "categoryId": "health",
+      "keywords": [
+        "健康与生活",
+        "健康"
+      ],
+      "difficulty": "高级",
+      "wordCount": 94,
+      "readingMinutes": 1,
+      "contentPath": "/content/articles/health/wikipedia-945185.json"
+    },
+    {
+      "id": "wikipedia-180663",
+      "title": "Residency (medicine)",
+      "source": "Simple English Wikipedia",
+      "sourceUrl": "https://simple.wikipedia.org/wiki/Residency_(medicine)",
+      "licenseNote": "Introductory excerpt from Simple English Wikipedia, licensed under CC BY-SA 4.0.",
+      "excerpt": "Residency is a level of medical training. A resident physician or resident (called senior house officer or registrar in the United Kingdom, depending on the level of training) is a person who has gotten a medical degree…",
+      "category": "健康与生活",
+      "categoryId": "health",
+      "keywords": [
+        "健康与生活",
+        "医学"
+      ],
+      "difficulty": "高级",
+      "wordCount": 130,
+      "readingMinutes": 1,
+      "contentPath": "/content/articles/health/wikipedia-180663.json"
+    },
+    {
+      "id": "wikipedia-405913",
+      "title": "Supplemental Nutrition Assistance Program",
+      "source": "Simple English Wikipedia",
+      "sourceUrl": "https://simple.wikipedia.org/wiki/Supplemental_Nutrition_Assistance_Program",
+      "licenseNote": "Introductory excerpt from Simple English Wikipedia, licensed under CC BY-SA 4.0.",
+      "excerpt": "Supplemental Nutrition Assistance Program (which is known as SNAP) is a food assistance program in the United States. It supplies food for no-income or low-income people. Hot foods, medicines, and alcoholic drinks are…",
+      "category": "健康与生活",
+      "categoryId": "health",
+      "keywords": [
+        "健康与生活",
+        "医学",
+        "营养",
+        "心理"
+      ],
+      "difficulty": "中级",
+      "wordCount": 95,
+      "readingMinutes": 1,
+      "contentPath": "/content/articles/health/wikipedia-405913.json"
+    },
+    {
+      "id": "wikipedia-402104",
+      "title": "Applied science",
+      "source": "Simple English Wikipedia",
+      "sourceUrl": "https://simple.wikipedia.org/wiki/Applied_science",
+      "licenseNote": "Introductory excerpt from Simple English Wikipedia, licensed under CC BY-SA 4.0.",
+      "excerpt": "Applied science is about using the findings of science to do something. In the natural sciences, this is done by engineering. In sciences such as psychology, this can mean using theoretical findings to improve a test…",
+      "category": "科普与自然",
+      "categoryId": "science",
+      "keywords": [
+        "科普与自然",
+        "科学"
+      ],
+      "difficulty": "高级",
+      "wordCount": 98,
+      "readingMinutes": 1,
+      "contentPath": "/content/articles/science/wikipedia-402104.json"
+    },
+    {
+      "id": "wikipedia-350758",
+      "title": "Atomic physics",
+      "source": "Simple English Wikipedia",
+      "sourceUrl": "https://simple.wikipedia.org/wiki/Atomic_physics",
+      "licenseNote": "Introductory excerpt from Simple English Wikipedia, licensed under CC BY-SA 4.0.",
+      "excerpt": "Atomic physics is the field of physics studying atoms as an isolated system of electrons and an atomic nucleus. It is primarily concerned with the arrangement of electrons within the atom and the processes by which it…",
+      "category": "科普与自然",
+      "categoryId": "science",
+      "keywords": [
+        "科普与自然",
+        "科学",
+        "物理"
+      ],
+      "difficulty": "高级",
+      "wordCount": 132,
+      "readingMinutes": 1,
+      "contentPath": "/content/articles/science/wikipedia-350758.json"
+    },
+    {
+      "id": "wikipedia-101",
+      "title": "Biology",
+      "source": "Simple English Wikipedia",
+      "sourceUrl": "https://simple.wikipedia.org/wiki/Biology",
+      "licenseNote": "Introductory excerpt from Simple English Wikipedia, licensed under CC BY-SA 4.0.",
+      "excerpt": "Biology is the science that studies life, living things, and the evolution of life. Living things include animals, plants, fungi (such as mushrooms), and microorganisms such as bacteria and archaea.",
+      "category": "科普与自然",
+      "categoryId": "science",
+      "keywords": [
+        "科普与自然",
+        "科学",
+        "生物"
+      ],
+      "difficulty": "中级",
+      "wordCount": 172,
+      "readingMinutes": 1,
+      "contentPath": "/content/articles/science/wikipedia-101.json"
+    },
+    {
+      "id": "wikipedia-693526",
+      "title": "British Science Association",
+      "source": "Simple English Wikipedia",
+      "sourceUrl": "https://simple.wikipedia.org/wiki/British_Science_Association",
+      "licenseNote": "Introductory excerpt from Simple English Wikipedia, licensed under CC BY-SA 4.0.",
+      "excerpt": "The British Science Association (BSA) promotes science. It was founded in 1831. Until 2009 it was known as the British Association for the Advancement of Science (BA). It is a charity.",
+      "category": "科普与自然",
+      "categoryId": "science",
+      "keywords": [
+        "科普与自然",
+        "科学"
+      ],
+      "difficulty": "中级",
+      "wordCount": 120,
+      "readingMinutes": 1,
+      "contentPath": "/content/articles/science/wikipedia-693526.json"
+    },
+    {
+      "id": "wikipedia-186185",
+      "title": "Cell biology",
+      "source": "Simple English Wikipedia",
+      "sourceUrl": "https://simple.wikipedia.org/wiki/Cell_biology",
+      "licenseNote": "Introductory excerpt from Simple English Wikipedia, licensed under CC BY-SA 4.0.",
+      "excerpt": "Cell biology is the study of how living cells work. This includes the structure and function of the cell organelles, and the carbon-based molecules which cells produce. Cell biology is an interdisciplinary subject, and…",
+      "category": "科普与自然",
+      "categoryId": "science",
+      "keywords": [
+        "科普与自然",
+        "生物"
+      ],
+      "difficulty": "高级",
+      "wordCount": 133,
+      "readingMinutes": 1,
+      "contentPath": "/content/articles/science/wikipedia-186185.json"
+    },
+    {
+      "id": "wikipedia-307953",
+      "title": "Chemical biology",
+      "source": "Simple English Wikipedia",
+      "sourceUrl": "https://simple.wikipedia.org/wiki/Chemical_biology",
+      "licenseNote": "Introductory excerpt from Simple English Wikipedia, licensed under CC BY-SA 4.0.",
+      "excerpt": "Chemical biology is a science that combines the fields of chemistry and biology. It involves the application of chemical techniques and tools, often compounds produced through synthetic chemistry, to the study and…",
+      "category": "科普与自然",
+      "categoryId": "science",
+      "keywords": [
+        "科普与自然",
+        "科学",
+        "生物"
+      ],
+      "difficulty": "高级",
+      "wordCount": 136,
+      "readingMinutes": 1,
+      "contentPath": "/content/articles/science/wikipedia-307953.json"
+    },
+    {
+      "id": "wikipedia-268592",
+      "title": "Classical physics",
+      "source": "Simple English Wikipedia",
+      "sourceUrl": "https://simple.wikipedia.org/wiki/Classical_physics",
+      "licenseNote": "Introductory excerpt from Simple English Wikipedia, licensed under CC BY-SA 4.0.",
+      "excerpt": "Classical physics are the physics that were made before the 20th century. This part of physics studies things like movement, light, gravity, and electricity.",
+      "category": "科普与自然",
+      "categoryId": "science",
+      "keywords": [
+        "科普与自然",
+        "物理"
+      ],
+      "difficulty": "高级",
+      "wordCount": 124,
+      "readingMinutes": 1,
+      "contentPath": "/content/articles/science/wikipedia-268592.json"
+    },
+    {
+      "id": "wikipedia-56362",
+      "title": "Crest (physics)",
+      "source": "Simple English Wikipedia",
+      "sourceUrl": "https://simple.wikipedia.org/wiki/Crest_(physics)",
+      "licenseNote": "Introductory excerpt from Simple English Wikipedia, licensed under CC BY-SA 4.0.",
+      "excerpt": "A crest is the point on a wave with the greatest positive value or upward displacement in a cycle. A trough is the opposite of a crest.",
+      "category": "科普与自然",
+      "categoryId": "science",
+      "keywords": [
+        "科普与自然",
+        "物理"
+      ],
+      "difficulty": "高级",
+      "wordCount": 95,
+      "readingMinutes": 1,
+      "contentPath": "/content/articles/science/wikipedia-56362.json"
+    },
+    {
+      "id": "wikipedia-218",
+      "title": "Earth science",
+      "source": "Simple English Wikipedia",
+      "sourceUrl": "https://simple.wikipedia.org/wiki/Earth_science",
+      "licenseNote": "Introductory excerpt from Simple English Wikipedia, licensed under CC BY-SA 4.0.",
+      "excerpt": "Earth science is an all-covering term for the sciences related to the planet Earth. Earth science may also be called geoscience. Geoscience is the study of the architecture of the Earth.",
+      "category": "科普与自然",
+      "categoryId": "science",
+      "keywords": [
+        "科普与自然",
+        "科学",
+        "生物",
+        "物理",
+        "宇宙"
+      ],
+      "difficulty": "高级",
+      "wordCount": 135,
+      "readingMinutes": 1,
+      "contentPath": "/content/articles/science/wikipedia-218.json"
+    },
+    {
+      "id": "wikipedia-34890",
+      "title": "Family (biology)",
+      "source": "Simple English Wikipedia",
+      "sourceUrl": "https://simple.wikipedia.org/wiki/Family_(biology)",
+      "licenseNote": "Introductory excerpt from Simple English Wikipedia, licensed under CC BY-SA 4.0.",
+      "excerpt": "In biology, a family is a taxonomic rank. Each family contains one or more genera. The Family is normally in beetween an order and a genus.",
+      "category": "科普与自然",
+      "categoryId": "science",
+      "keywords": [
+        "科普与自然",
+        "生物"
+      ],
+      "difficulty": "中级",
+      "wordCount": 103,
+      "readingMinutes": 1,
+      "contentPath": "/content/articles/science/wikipedia-34890.json"
+    },
+    {
+      "id": "wikipedia-54992",
+      "title": "Field (physics)",
+      "source": "Simple English Wikipedia",
+      "sourceUrl": "https://simple.wikipedia.org/wiki/Field_(physics)",
+      "licenseNote": "Introductory excerpt from Simple English Wikipedia, licensed under CC BY-SA 4.0.",
+      "excerpt": "In physics, a field means that a physical quantity is assigned to every point in space (or, more generally, spacetime). A field is seen as extending throughout a large region of space so that it influences everything.…",
+      "category": "科普与自然",
+      "categoryId": "science",
+      "keywords": [
+        "科普与自然",
+        "物理",
+        "宇宙"
+      ],
+      "difficulty": "高级",
+      "wordCount": 156,
+      "readingMinutes": 1,
+      "contentPath": "/content/articles/science/wikipedia-54992.json"
+    },
+    {
+      "id": "wikipedia-950001",
+      "title": "International Physics Olympiad",
+      "source": "Simple English Wikipedia",
+      "sourceUrl": "https://simple.wikipedia.org/wiki/International_Physics_Olympiad",
+      "licenseNote": "Introductory excerpt from Simple English Wikipedia, licensed under CC BY-SA 4.0.",
+      "excerpt": "The International Physics Olympiad (IPhO) is a physics competition for secondary school students and is one of the International Olympiads. The main aim of IPhO is to test the highest level of knowledge, critical…",
+      "category": "科普与自然",
+      "categoryId": "science",
+      "keywords": [
+        "科普与自然",
+        "物理"
+      ],
+      "difficulty": "高级",
+      "wordCount": 100,
+      "readingMinutes": 1,
+      "contentPath": "/content/articles/science/wikipedia-950001.json"
+    },
+    {
+      "id": "wikipedia-9572",
+      "title": "Marine biology",
+      "source": "Simple English Wikipedia",
+      "sourceUrl": "https://simple.wikipedia.org/wiki/Marine_biology",
+      "licenseNote": "Introductory excerpt from Simple English Wikipedia, licensed under CC BY-SA 4.0.",
+      "excerpt": "Marine biology is the study of any living plant or animal in the sea. Marine biologists study it. Like other scientists, marine biologists must know a lot about the creatures they are studying. They also must understand…",
+      "category": "科普与自然",
+      "categoryId": "science",
+      "keywords": [
+        "科普与自然",
+        "生物",
+        "地球"
+      ],
+      "difficulty": "中级",
+      "wordCount": 153,
+      "readingMinutes": 1,
+      "contentPath": "/content/articles/science/wikipedia-9572.json"
+    },
+    {
+      "id": "wikipedia-1161497",
+      "title": "Mathematical and theoretical biology",
+      "source": "Simple English Wikipedia",
+      "sourceUrl": "https://simple.wikipedia.org/wiki/Mathematical_and_theoretical_biology",
+      "licenseNote": "Introductory excerpt from Simple English Wikipedia, licensed under CC BY-SA 4.0.",
+      "excerpt": "Mathematical and theoretical biology, or biomathematics, is a part of biology that uses math and ideas to study how living things grow, behave, and are built. It is different from experimental biology, which tests ideas…",
+      "category": "科普与自然",
+      "categoryId": "science",
+      "keywords": [
+        "科普与自然",
+        "生物"
+      ],
+      "difficulty": "高级",
+      "wordCount": 150,
+      "readingMinutes": 1,
+      "contentPath": "/content/articles/science/wikipedia-1161497.json"
+    },
+    {
+      "id": "wikipedia-275301",
+      "title": "National Science Foundation",
+      "source": "Simple English Wikipedia",
+      "sourceUrl": "https://simple.wikipedia.org/wiki/National_Science_Foundation",
+      "licenseNote": "Introductory excerpt from Simple English Wikipedia, licensed under CC BY-SA 4.0.",
+      "excerpt": "The National Science Foundation (NSF) is a United States government agency where discoveries begin and supports fundamental research and education in all the non-medical fields of science and engineering. Its medical…",
+      "category": "科普与自然",
+      "categoryId": "science",
+      "keywords": [
+        "科普与自然",
+        "科学"
+      ],
+      "difficulty": "高级",
+      "wordCount": 152,
+      "readingMinutes": 1,
+      "contentPath": "/content/articles/science/wikipedia-275301.json"
+    },
+    {
+      "id": "wikipedia-29348",
+      "title": "Nuclear physics",
+      "source": "Simple English Wikipedia",
+      "sourceUrl": "https://simple.wikipedia.org/wiki/Nuclear_physics",
+      "licenseNote": "Introductory excerpt from Simple English Wikipedia, licensed under CC BY-SA 4.0.",
+      "excerpt": "Nuclear physics is the part of physics that studies the nucleus of the atom. Everything on the earth is made up of atoms; they are the smallest part of a chemical element that still has the properties of that specific…",
+      "category": "科普与自然",
+      "categoryId": "science",
+      "keywords": [
+        "科普与自然",
+        "生物",
+        "物理",
+        "地球"
+      ],
+      "difficulty": "高级",
+      "wordCount": 88,
+      "readingMinutes": 1,
+      "contentPath": "/content/articles/science/wikipedia-29348.json"
+    },
+    {
+      "id": "wikipedia-591",
+      "title": "Physics",
+      "source": "Simple English Wikipedia",
+      "sourceUrl": "https://simple.wikipedia.org/wiki/Physics",
+      "licenseNote": "Introductory excerpt from Simple English Wikipedia, licensed under CC BY-SA 4.0.",
+      "excerpt": "Physics is the science of how things move in space and time and how the universe works. It studies matter and forces.",
+      "category": "科普与自然",
+      "categoryId": "science",
+      "keywords": [
+        "科普与自然",
+        "科学",
+        "生物",
+        "物理",
+        "宇宙"
+      ],
+      "difficulty": "高级",
+      "wordCount": 160,
+      "readingMinutes": 1,
+      "contentPath": "/content/articles/science/wikipedia-591.json"
+    },
+    {
+      "id": "wikipedia-6732",
+      "title": "Plasma (physics)",
+      "source": "Simple English Wikipedia",
+      "sourceUrl": "https://simple.wikipedia.org/wiki/Plasma_(physics)",
+      "licenseNote": "Introductory excerpt from Simple English Wikipedia, licensed under CC BY-SA 4.0.",
+      "excerpt": "Plasma is created by adding energy to a gas so that some of its electrons leave their atoms. This is ionization. It results in negatively charged electrons, and positively charged ions. Unlike the other states of…",
+      "category": "科普与自然",
+      "categoryId": "science",
+      "keywords": [
+        "科普与自然",
+        "物理",
+        "宇宙",
+        "地球"
+      ],
+      "difficulty": "中级",
+      "wordCount": 283,
+      "readingMinutes": 2,
+      "contentPath": "/content/articles/science/wikipedia-6732.json"
+    },
+    {
+      "id": "wikipedia-1178455",
+      "title": "Quantum biology",
+      "source": "Simple English Wikipedia",
+      "sourceUrl": "https://simple.wikipedia.org/wiki/Quantum_biology",
+      "licenseNote": "Introductory excerpt from Simple English Wikipedia, licensed under CC BY-SA 4.0.",
+      "excerpt": "Quantum biology is the study of quantum mechanics, theoretical chemistry, and biology. This study cannot be explained by classical physics. This is why quantum mechanics must be used.",
+      "category": "科普与自然",
+      "categoryId": "science",
+      "keywords": [
+        "科普与自然",
+        "生物",
+        "物理"
+      ],
+      "difficulty": "中级",
+      "wordCount": 170,
+      "readingMinutes": 1,
+      "contentPath": "/content/articles/science/wikipedia-1178455.json"
+    },
+    {
+      "id": "wikipedia-700",
+      "title": "Science",
+      "source": "Simple English Wikipedia",
+      "sourceUrl": "https://simple.wikipedia.org/wiki/Science",
+      "licenseNote": "Introductory excerpt from Simple English Wikipedia, licensed under CC BY-SA 4.0.",
+      "excerpt": "Science is what we do to find out about the natural world. There are different kinds of science. Natural sciences study nature and the physical world. They include biology, chemistry, geology, astronomy, and physics.…",
+      "category": "科普与自然",
+      "categoryId": "science",
+      "keywords": [
+        "科普与自然",
+        "科学",
+        "生物",
+        "物理",
+        "宇宙"
+      ],
+      "difficulty": "中级",
+      "wordCount": 378,
+      "readingMinutes": 2,
+      "contentPath": "/content/articles/science/wikipedia-700.json"
+    },
+    {
+      "id": "wikipedia-17651",
+      "title": "Science fiction",
+      "source": "Simple English Wikipedia",
+      "sourceUrl": "https://simple.wikipedia.org/wiki/Science_fiction",
+      "licenseNote": "Introductory excerpt from Simple English Wikipedia, licensed under CC BY-SA 4.0.",
+      "excerpt": "Science fiction (often shortened to sci-fi or SF) is a genre of speculative fiction which deals with imaginative and futuristic concepts such as advanced science and technology, space exploration, interstellar travel,…",
+      "category": "科普与自然",
+      "categoryId": "science",
+      "keywords": [
+        "科普与自然",
+        "科学",
+        "宇宙"
+      ],
+      "difficulty": "高级",
+      "wordCount": 205,
+      "readingMinutes": 2,
+      "contentPath": "/content/articles/science/wikipedia-17651.json"
+    },
+    {
+      "id": "wikipedia-48767",
+      "title": "Social sciences",
+      "source": "Simple English Wikipedia",
+      "sourceUrl": "https://simple.wikipedia.org/wiki/Social_sciences",
+      "licenseNote": "Introductory excerpt from Simple English Wikipedia, licensed under CC BY-SA 4.0.",
+      "excerpt": "The social sciences are a group of academic disciplines that study human aspects of the world. Social Sciences includes anthropology, archaeology, economics, geography, political science, psychology, social philosophy…",
+      "category": "科普与自然",
+      "categoryId": "science",
+      "keywords": [
+        "科普与自然",
+        "科学"
+      ],
+      "difficulty": "高级",
+      "wordCount": 130,
+      "readingMinutes": 1,
+      "contentPath": "/content/articles/science/wikipedia-48767.json"
+    },
+    {
+      "id": "wikipedia-87050",
+      "title": "Space (physics)",
+      "source": "Simple English Wikipedia",
+      "sourceUrl": "https://simple.wikipedia.org/wiki/Space_(physics)",
+      "licenseNote": "Introductory excerpt from Simple English Wikipedia, licensed under CC BY-SA 4.0.",
+      "excerpt": "Space, in everyday language, is something that we all know. It is measured in the three dimensions of distance: length, width, and height.",
+      "category": "科普与自然",
+      "categoryId": "science",
+      "keywords": [
+        "科普与自然",
+        "物理",
+        "宇宙"
+      ],
+      "difficulty": "高级",
+      "wordCount": 124,
+      "readingMinutes": 1,
+      "contentPath": "/content/articles/science/wikipedia-87050.json"
+    },
+    {
+      "id": "wikipedia-657136",
+      "title": "Statistical physics",
+      "source": "Simple English Wikipedia",
+      "sourceUrl": "https://simple.wikipedia.org/wiki/Statistical_physics",
+      "licenseNote": "Introductory excerpt from Simple English Wikipedia, licensed under CC BY-SA 4.0.",
+      "excerpt": "Statistical physics is a branch of physics. It uses probability theory, statistics, and mathematical tools to solve certain physical problems. It can describe fields where objects or events seem to be random. It can be…",
+      "category": "科普与自然",
+      "categoryId": "science",
+      "keywords": [
+        "科普与自然",
+        "科学",
+        "生物",
+        "物理"
+      ],
+      "difficulty": "高级",
+      "wordCount": 115,
+      "readingMinutes": 1,
+      "contentPath": "/content/articles/science/wikipedia-657136.json"
+    },
+    {
+      "id": "wikipedia-1182155",
+      "title": "Systems biology",
+      "source": "Simple English Wikipedia",
+      "sourceUrl": "https://simple.wikipedia.org/wiki/Systems_biology",
+      "licenseNote": "Introductory excerpt from Simple English Wikipedia, licensed under CC BY-SA 4.0.",
+      "excerpt": "Systems biology is a field of biology. It uses computers, math, and models to study how parts of living systems work together. It does not focus on individual parts like in traditional biology. It looks at the whole…",
+      "category": "科普与自然",
+      "categoryId": "science",
+      "keywords": [
+        "科普与自然",
+        "生物"
+      ],
+      "difficulty": "中级",
+      "wordCount": 99,
+      "readingMinutes": 1,
+      "contentPath": "/content/articles/science/wikipedia-1182155.json"
+    },
+    {
+      "id": "wikipedia-135563",
+      "title": "Abnormal psychology",
+      "source": "Simple English Wikipedia",
+      "sourceUrl": "https://simple.wikipedia.org/wiki/Abnormal_psychology",
+      "licenseNote": "Introductory excerpt from Simple English Wikipedia, licensed under CC BY-SA 4.0.",
+      "excerpt": "Abnormal psychology is a part of psychology which studies the minds of people who have a mental disorder. Abnormal behaviour is when someone is not able to change how they behave to fit different settings. This is often…",
+      "category": "教育与成长",
+      "categoryId": "society",
+      "keywords": [
+        "教育与成长",
+        "心理",
+        "社会"
+      ],
+      "difficulty": "高级",
+      "wordCount": 96,
+      "readingMinutes": 1,
+      "contentPath": "/content/articles/society/wikipedia-135563.json"
+    },
+    {
+      "id": "wikipedia-13958",
+      "title": "Brown v. Board of Education",
+      "source": "Simple English Wikipedia",
+      "sourceUrl": "https://simple.wikipedia.org/wiki/Brown_v._Board_of_Education",
+      "licenseNote": "Introductory excerpt from Simple English Wikipedia, licensed under CC BY-SA 4.0.",
+      "excerpt": "Brown v. Board of Education of Topeka, 347 U.S. 483 (1954) was a landmark decision by the Supreme Court of the United States rejecting racial segregation in public schools.",
+      "category": "教育与成长",
+      "categoryId": "society",
+      "keywords": [
+        "教育与成长",
+        "教育",
+        "学习",
+        "社会"
+      ],
+      "difficulty": "中级",
+      "wordCount": 358,
+      "readingMinutes": 2,
+      "contentPath": "/content/articles/society/wikipedia-13958.json"
+    },
+    {
+      "id": "wikipedia-305910",
+      "title": "Chemistry education",
+      "source": "Simple English Wikipedia",
+      "sourceUrl": "https://simple.wikipedia.org/wiki/Chemistry_education",
+      "licenseNote": "Introductory excerpt from Simple English Wikipedia, licensed under CC BY-SA 4.0.",
+      "excerpt": "Chemistry education is the study of the teaching and learning of chemistry. Topics in chemistry education include understanding how students learn chemistry and how best to teach chemistry. Researchers in chemistry…",
+      "category": "教育与成长",
+      "categoryId": "society",
+      "keywords": [
+        "教育与成长",
+        "教育",
+        "学习",
+        "社会",
+        "大学"
+      ],
+      "difficulty": "高级",
+      "wordCount": 106,
+      "readingMinutes": 1,
+      "contentPath": "/content/articles/society/wikipedia-305910.json"
+    },
+    {
+      "id": "wikipedia-517158",
+      "title": "Co-education",
+      "source": "Simple English Wikipedia",
+      "sourceUrl": "https://simple.wikipedia.org/wiki/Co-education",
+      "licenseNote": "Introductory excerpt from Simple English Wikipedia, licensed under CC BY-SA 4.0.",
+      "excerpt": "Co-education is the education of males and females in the same schools. The practice has been different in different countries and at different times.",
+      "category": "教育与成长",
+      "categoryId": "society",
+      "keywords": [
+        "教育与成长",
+        "教育",
+        "社会"
+      ],
+      "difficulty": "高级",
+      "wordCount": 340,
+      "readingMinutes": 2,
+      "contentPath": "/content/articles/society/wikipedia-517158.json"
+    },
+    {
+      "id": "wikipedia-135547",
+      "title": "Cognitive psychology",
+      "source": "Simple English Wikipedia",
+      "sourceUrl": "https://simple.wikipedia.org/wiki/Cognitive_psychology",
+      "licenseNote": "Introductory excerpt from Simple English Wikipedia, licensed under CC BY-SA 4.0.",
+      "excerpt": "Cognitive psychology is a branch of psychology that looks at basic actions of the mind. These are aspects of the higher brain, such as thought, feeling, problem solving, memory, and language. Cognitive psychologists…",
+      "category": "教育与成长",
+      "categoryId": "society",
+      "keywords": [
+        "教育与成长",
+        "心理",
+        "大学"
+      ],
+      "difficulty": "高级",
+      "wordCount": 122,
+      "readingMinutes": 1,
+      "contentPath": "/content/articles/society/wikipedia-135547.json"
+    },
+    {
+      "id": "wikipedia-2113",
+      "title": "Education",
+      "source": "Simple English Wikipedia",
+      "sourceUrl": "https://simple.wikipedia.org/wiki/Education",
+      "licenseNote": "Introductory excerpt from Simple English Wikipedia, licensed under CC BY-SA 4.0.",
+      "excerpt": "Education is about learning skills and knowledge. It also means helping people to learn how to do things and support them to think about what they learn. It is also important for educators to teach ways to find and use…",
+      "category": "教育与成长",
+      "categoryId": "society",
+      "keywords": [
+        "教育与成长",
+        "教育",
+        "学习",
+        "社会",
+        "大学"
+      ],
+      "difficulty": "高级",
+      "wordCount": 117,
+      "readingMinutes": 1,
+      "contentPath": "/content/articles/society/wikipedia-2113.json"
+    },
+    {
+      "id": "wikipedia-197127",
+      "title": "Flat Earth Society",
+      "source": "Simple English Wikipedia",
+      "sourceUrl": "https://simple.wikipedia.org/wiki/Flat_Earth_Society",
+      "licenseNote": "Introductory excerpt from Simple English Wikipedia, licensed under CC BY-SA 4.0.",
+      "excerpt": "The Flat Earth Society (or the International Flat Earth Research Society) is a global organization claiming that the Earth is flat. It was started by Samuel Shenton in 1956. Charles K. Johnson was the leader and made…",
+      "category": "教育与成长",
+      "categoryId": "society",
+      "keywords": [
+        "教育与成长",
+        "社会",
+        "大学"
+      ],
+      "difficulty": "高级",
+      "wordCount": 115,
+      "readingMinutes": 1,
+      "contentPath": "/content/articles/society/wikipedia-197127.json"
+    },
+    {
+      "id": "wikipedia-102258",
+      "title": "Home education",
+      "source": "Simple English Wikipedia",
+      "sourceUrl": "https://simple.wikipedia.org/wiki/Home_education",
+      "licenseNote": "Introductory excerpt from Simple English Wikipedia, licensed under CC BY-SA 4.0.",
+      "excerpt": "Home education or homeschooling is a form of education where the parent or guardian is the teacher. The reason for this form of education is usually that the guardian is not happy with the nearby schools, or sometimes…",
+      "category": "教育与成长",
+      "categoryId": "society",
+      "keywords": [
+        "教育与成长",
+        "教育",
+        "社会"
+      ],
+      "difficulty": "高级",
+      "wordCount": 182,
+      "readingMinutes": 1,
+      "contentPath": "/content/articles/society/wikipedia-102258.json"
+    },
+    {
+      "id": "wikipedia-561766",
+      "title": "Humane Society of the United States",
+      "source": "Simple English Wikipedia",
+      "sourceUrl": "https://simple.wikipedia.org/wiki/Humane_Society_of_the_United_States",
+      "licenseNote": "Introductory excerpt from Simple English Wikipedia, licensed under CC BY-SA 4.0.",
+      "excerpt": "The Humane Society of the United States (HSUS), based in Washington, D.C., is an American nonprofit organization that does activism against animal cruelty. It was founded in 1954. They do this by organizing campaigns to…",
+      "category": "教育与成长",
+      "categoryId": "society",
+      "keywords": [
+        "教育与成长",
+        "教育",
+        "社会",
+        "大学"
+      ],
+      "difficulty": "中级",
+      "wordCount": 96,
+      "readingMinutes": 1,
+      "contentPath": "/content/articles/society/wikipedia-561766.json"
+    },
+    {
+      "id": "wikipedia-967118",
+      "title": "Justice Society of America",
+      "source": "Simple English Wikipedia",
+      "sourceUrl": "https://simple.wikipedia.org/wiki/Justice_Society_of_America",
+      "licenseNote": "Introductory excerpt from Simple English Wikipedia, licensed under CC BY-SA 4.0.",
+      "excerpt": "The Justice Society of America (JSA) is a superhero team appearing in American comic books published by DC Comics. The team was conceived by editor Sheldon Mayer and writer Gardner Fox during the Golden Age of Comic…",
+      "category": "教育与成长",
+      "categoryId": "society",
+      "keywords": [
+        "教育与成长",
+        "社会"
+      ],
+      "difficulty": "高级",
+      "wordCount": 81,
+      "readingMinutes": 1,
+      "contentPath": "/content/articles/society/wikipedia-967118.json"
+    },
+    {
+      "id": "wikipedia-222194",
+      "title": "Linnean Society of London",
+      "source": "Simple English Wikipedia",
+      "sourceUrl": "https://simple.wikipedia.org/wiki/Linnean_Society_of_London",
+      "licenseNote": "Introductory excerpt from Simple English Wikipedia, licensed under CC BY-SA 4.0.",
+      "excerpt": "The Linnean Society of London is the world's biggest society for the study and discussion of taxonomy and natural history. It publishes a Zoological Journal, as well as Botanical and Biological Journals. It also prints…",
+      "category": "教育与成长",
+      "categoryId": "society",
+      "keywords": [
+        "教育与成长",
+        "学习",
+        "社会"
+      ],
+      "difficulty": "高级",
+      "wordCount": 218,
+      "readingMinutes": 2,
+      "contentPath": "/content/articles/society/wikipedia-222194.json"
+    },
+    {
+      "id": "wikipedia-417449",
+      "title": "Lunar Society of Birmingham",
+      "source": "Simple English Wikipedia",
+      "sourceUrl": "https://simple.wikipedia.org/wiki/Lunar_Society_of_Birmingham",
+      "licenseNote": "Introductory excerpt from Simple English Wikipedia, licensed under CC BY-SA 4.0.",
+      "excerpt": "The Lunar Society was an important club in the Midlands of 18th century England. It was a dinner club, and a learned society. Its members were industrialists and inventors, natural philosophers (scientists), and other…",
+      "category": "教育与成长",
+      "categoryId": "society",
+      "keywords": [
+        "教育与成长",
+        "社会"
+      ],
+      "difficulty": "中级",
+      "wordCount": 227,
+      "readingMinutes": 2,
+      "contentPath": "/content/articles/society/wikipedia-417449.json"
+    },
+    {
+      "id": "wikipedia-277532",
+      "title": "National Geographic Society",
+      "source": "Simple English Wikipedia",
+      "sourceUrl": "https://simple.wikipedia.org/wiki/National_Geographic_Society",
+      "licenseNote": "Introductory excerpt from Simple English Wikipedia, licensed under CC BY-SA 4.0.",
+      "excerpt": "The National Geographic Society is one of the world's largest nonprofit scientific and educational organizations. Founded in January 27, 1888 to \"increase and diffuse geographic knowledge,\" the Society works to inspire…",
+      "category": "教育与成长",
+      "categoryId": "society",
+      "keywords": [
+        "教育与成长",
+        "教育",
+        "社会",
+        "大学"
+      ],
+      "difficulty": "高级",
+      "wordCount": 85,
+      "readingMinutes": 1,
+      "contentPath": "/content/articles/society/wikipedia-277532.json"
+    },
+    {
+      "id": "wikipedia-93069",
+      "title": "Physical education",
+      "source": "Simple English Wikipedia",
+      "sourceUrl": "https://simple.wikipedia.org/wiki/Physical_education",
+      "licenseNote": "Introductory excerpt from Simple English Wikipedia, licensed under CC BY-SA 4.0.",
+      "excerpt": "Physical Education (PE for short) is a physical subject that is taught in school. Students do many different sports, exercises, and activities using their body. Many types of physical fitness are involved. It utilizes…",
+      "category": "教育与成长",
+      "categoryId": "society",
+      "keywords": [
+        "教育与成长",
+        "教育",
+        "学习"
+      ],
+      "difficulty": "高级",
+      "wordCount": 150,
+      "readingMinutes": 1,
+      "contentPath": "/content/articles/society/wikipedia-93069.json"
+    },
+    {
+      "id": "wikipedia-54827",
+      "title": "Psyche (psychology)",
+      "source": "Simple English Wikipedia",
+      "sourceUrl": "https://simple.wikipedia.org/wiki/Psyche_(psychology)",
+      "licenseNote": "Introductory excerpt from Simple English Wikipedia, licensed under CC BY-SA 4.0.",
+      "excerpt": "The psyche is the human mind, conscious and unconscious. The word has a long history, going back to the ancient Greek philosophers such as Heraclitus and Plato.",
+      "category": "教育与成长",
+      "categoryId": "society",
+      "keywords": [
+        "教育与成长",
+        "心理"
+      ],
+      "difficulty": "中级",
+      "wordCount": 81,
+      "readingMinutes": 1,
+      "contentPath": "/content/articles/society/wikipedia-54827.json"
+    },
+    {
+      "id": "wikipedia-6204",
+      "title": "Psychology",
+      "source": "Simple English Wikipedia",
+      "sourceUrl": "https://simple.wikipedia.org/wiki/Psychology",
+      "licenseNote": "Introductory excerpt from Simple English Wikipedia, licensed under CC BY-SA 4.0.",
+      "excerpt": "Psychology is the study of the mind and brain. It studies thoughts, feelings, and behaviors in humans and animals. Psychology aims to explain how the mind works. It also looks at how our actions relate to how we think.",
+      "category": "教育与成长",
+      "categoryId": "society",
+      "keywords": [
+        "教育与成长",
+        "教育",
+        "学习",
+        "心理",
+        "社会"
+      ],
+      "difficulty": "中级",
+      "wordCount": 185,
+      "readingMinutes": 1,
+      "contentPath": "/content/articles/society/wikipedia-6204.json"
+    },
+    {
+      "id": "wikipedia-5522",
+      "title": "Quakers",
+      "source": "Simple English Wikipedia",
+      "sourceUrl": "https://simple.wikipedia.org/wiki/Quakers",
+      "licenseNote": "Introductory excerpt from Simple English Wikipedia, licensed under CC BY-SA 4.0.",
+      "excerpt": "The Religious Society of Friends is a group with Christian roots that began in England in the 1650s. The group's formal title is the Society of Friends, or the Religious Society of Friends.",
+      "category": "教育与成长",
+      "categoryId": "society",
+      "keywords": [
+        "教育与成长",
+        "社会"
+      ],
+      "difficulty": "高级",
+      "wordCount": 85,
+      "readingMinutes": 1,
+      "contentPath": "/content/articles/society/wikipedia-5522.json"
+    },
+    {
+      "id": "wikipedia-265424",
+      "title": "Right to education",
+      "source": "Simple English Wikipedia",
+      "sourceUrl": "https://simple.wikipedia.org/wiki/Right_to_education",
+      "licenseNote": "Introductory excerpt from Simple English Wikipedia, licensed under CC BY-SA 4.0.",
+      "excerpt": "The right to education is one of the human rights, but it is not used by everyone. It is thought that all children should go to school for primary education from the age of three years, to the age of ten years.",
+      "category": "教育与成长",
+      "categoryId": "society",
+      "keywords": [
+        "教育与成长",
+        "教育"
+      ],
+      "difficulty": "高级",
+      "wordCount": 182,
+      "readingMinutes": 1,
+      "contentPath": "/content/articles/society/wikipedia-265424.json"
+    },
+    {
+      "id": "wikipedia-289591",
+      "title": "Royal Society of Arts",
+      "source": "Simple English Wikipedia",
+      "sourceUrl": "https://simple.wikipedia.org/wiki/Royal_Society_of_Arts",
+      "licenseNote": "Introductory excerpt from Simple English Wikipedia, licensed under CC BY-SA 4.0.",
+      "excerpt": "The Royal Society for the encouragement of Arts, Manufactures and Commerce (RSA) is a British multi-disciplinary institution, based in London. It is often called the Royal Society of Arts instead of by its long formal…",
+      "category": "教育与成长",
+      "categoryId": "society",
+      "keywords": [
+        "教育与成长",
+        "社会"
+      ],
+      "difficulty": "高级",
+      "wordCount": 107,
+      "readingMinutes": 1,
+      "contentPath": "/content/articles/society/wikipedia-289591.json"
+    },
+    {
+      "id": "wikipedia-103207",
+      "title": "Society of Jesus",
+      "source": "Simple English Wikipedia",
+      "sourceUrl": "https://simple.wikipedia.org/wiki/Society_of_Jesus",
+      "licenseNote": "Introductory excerpt from Simple English Wikipedia, licensed under CC BY-SA 4.0.",
+      "excerpt": "The Society of Jesus (Latin: Societas Iesu, S.J. and S.I. or SJ, SI ) is a Roman Catholic Church religious order whose members are called Jesuits, Soldiers of Christ, and Foot soldiers of the Pope, because the founder,…",
+      "category": "教育与成长",
+      "categoryId": "society",
+      "keywords": [
+        "教育与成长",
+        "学习",
+        "社会"
+      ],
+      "difficulty": "中级",
+      "wordCount": 149,
+      "readingMinutes": 1,
+      "contentPath": "/content/articles/society/wikipedia-103207.json"
+    },
+    {
+      "id": "wikipedia-101520",
+      "title": "Society of St. John the Evangelist",
+      "source": "Simple English Wikipedia",
+      "sourceUrl": "https://simple.wikipedia.org/wiki/Society_of_St._John_the_Evangelist",
+      "licenseNote": "Introductory excerpt from Simple English Wikipedia, licensed under CC BY-SA 4.0.",
+      "excerpt": "The Society of St. John the Evangelist is an Anglican order. The monks make a vow: They say they want to live in poverty and that they will not marry anyone. The order was founded by Father Richard Meux Benson, an…",
+      "category": "教育与成长",
+      "categoryId": "society",
+      "keywords": [
+        "教育与成长",
+        "社会"
+      ],
+      "difficulty": "中级",
+      "wordCount": 152,
+      "readingMinutes": 1,
+      "contentPath": "/content/articles/society/wikipedia-101520.json"
+    },
+    {
+      "id": "wikipedia-224739",
+      "title": "Special education",
+      "source": "Simple English Wikipedia",
+      "sourceUrl": "https://simple.wikipedia.org/wiki/Special_education",
+      "licenseNote": "Introductory excerpt from Simple English Wikipedia, licensed under CC BY-SA 4.0.",
+      "excerpt": "Some children are disabled, or they have learning difficulties. Special education is about teaching these children. Some of them can be educated with other children of the same age who are not disabled. Others must go…",
+      "category": "教育与成长",
+      "categoryId": "society",
+      "keywords": [
+        "教育与成长",
+        "教育",
+        "学习",
+        "心理",
+        "社会"
+      ],
+      "difficulty": "中级",
+      "wordCount": 169,
+      "readingMinutes": 1,
+      "contentPath": "/content/articles/society/wikipedia-224739.json"
+    },
+    {
+      "id": "wikipedia-314556",
+      "title": "Undergraduate education",
+      "source": "Simple English Wikipedia",
+      "sourceUrl": "https://simple.wikipedia.org/wiki/Undergraduate_education",
+      "licenseNote": "Introductory excerpt from Simple English Wikipedia, licensed under CC BY-SA 4.0.",
+      "excerpt": "Undergraduate education is a level of education wherein a student completes their first degree. The first degree of an undergraduate degree is normally named a bachelor's degree. Therefore, for many subjects in many…",
+      "category": "教育与成长",
+      "categoryId": "society",
+      "keywords": [
+        "教育与成长",
+        "教育",
+        "学习",
+        "大学"
+      ],
+      "difficulty": "高级",
+      "wordCount": 112,
+      "readingMinutes": 1,
+      "contentPath": "/content/articles/society/wikipedia-314556.json"
+    },
+    {
+      "id": "wikipedia-137043",
+      "title": "United States Secretary of Education",
+      "source": "Simple English Wikipedia",
+      "sourceUrl": "https://simple.wikipedia.org/wiki/United_States_Secretary_of_Education",
+      "licenseNote": "Introductory excerpt from Simple English Wikipedia, licensed under CC BY-SA 4.0.",
+      "excerpt": "The United States Secretary of Education is the head of the Department of Education. The Secretary is a member of the President's Cabinet, and 16th in line of United States presidential line of succession. The United…",
+      "category": "教育与成长",
+      "categoryId": "society",
+      "keywords": [
+        "教育与成长",
+        "教育"
+      ],
+      "difficulty": "高级",
+      "wordCount": 80,
+      "readingMinutes": 1,
+      "contentPath": "/content/articles/society/wikipedia-137043.json"
+    },
+    {
+      "id": "wikipedia-330381",
+      "title": "Watch Tower Bible and Tract Society of Pennsylvania",
+      "source": "Simple English Wikipedia",
+      "sourceUrl": "https://simple.wikipedia.org/wiki/Watch_Tower_Bible_and_Tract_Society_of_Pennsylvania",
+      "licenseNote": "Introductory excerpt from Simple English Wikipedia, licensed under CC BY-SA 4.0.",
+      "excerpt": "The Watch Tower Bible and Tract Society of Pennsylvania is the main legal body used around the world by Jehovah's Witnesses to organize the religion and also to decide on its official list of beliefs. Members of…",
+      "category": "教育与成长",
+      "categoryId": "society",
+      "keywords": [
+        "教育与成长",
+        "学习",
+        "社会"
+      ],
+      "difficulty": "高级",
+      "wordCount": 221,
+      "readingMinutes": 2,
+      "contentPath": "/content/articles/society/wikipedia-330381.json"
+    },
+    {
+      "id": "wikipedia-637293",
+      "title": "Analogue computer",
+      "source": "Simple English Wikipedia",
+      "sourceUrl": "https://simple.wikipedia.org/wiki/Analogue_computer",
+      "licenseNote": "Introductory excerpt from Simple English Wikipedia, licensed under CC BY-SA 4.0.",
+      "excerpt": "Analogue computers are mechanical or electronic devices which solve problems. some are used to control machines. They were once the only way a machine could be controlled, and are still used in cases where digital…",
+      "category": "科技与 AI",
+      "categoryId": "technology",
+      "keywords": [
+        "科技与 AI",
+        "计算机",
+        "创新",
+        "数字生活"
+      ],
+      "difficulty": "中级",
+      "wordCount": 281,
+      "readingMinutes": 2,
+      "contentPath": "/content/articles/technology/wikipedia-637293.json"
+    },
+    {
+      "id": "wikipedia-1237152",
+      "title": "Appropriate technology",
+      "source": "Simple English Wikipedia",
+      "sourceUrl": "https://simple.wikipedia.org/wiki/Appropriate_technology",
+      "licenseNote": "Introductory excerpt from Simple English Wikipedia, licensed under CC BY-SA 4.0.",
+      "excerpt": "Appropriate technology is a movement and type of technology that focuses on solutions that are small-scale, affordable, labor-intensive, energy-efficient, environmentally friendly, and locally controlled. It was first…",
+      "category": "科技与 AI",
+      "categoryId": "technology",
+      "keywords": [
+        "科技与 AI",
+        "创新"
+      ],
+      "difficulty": "高级",
+      "wordCount": 202,
+      "readingMinutes": 2,
+      "contentPath": "/content/articles/technology/wikipedia-1237152.json"
+    },
+    {
+      "id": "wikipedia-1151730",
+      "title": "Artificial general intelligence",
+      "source": "Simple English Wikipedia",
+      "sourceUrl": "https://simple.wikipedia.org/wiki/Artificial_general_intelligence",
+      "licenseNote": "Introductory excerpt from Simple English Wikipedia, licensed under CC BY-SA 4.0.",
+      "excerpt": "Artificial general intelligence (AGI) is when a computer can do many different kinds of tasks as well as a human, or even better. Currently some tasks can only be done by humans, who can use learning, thinking, and…",
+      "category": "科技与 AI",
+      "categoryId": "technology",
+      "keywords": [
+        "科技与 AI",
+        "人工智能",
+        "计算机"
+      ],
+      "difficulty": "高级",
+      "wordCount": 159,
+      "readingMinutes": 1,
+      "contentPath": "/content/articles/technology/wikipedia-1151730.json"
+    },
+    {
+      "id": "wikipedia-6360",
+      "title": "Artificial intelligence",
+      "source": "Simple English Wikipedia",
+      "sourceUrl": "https://simple.wikipedia.org/wiki/Artificial_intelligence",
+      "licenseNote": "Introductory excerpt from Simple English Wikipedia, licensed under CC BY-SA 4.0.",
+      "excerpt": "Artificial intelligence (AI or A.I.) is a computer program or a machine that is able to learn and mimic human thinking. Sometimes the word AI is used to talk about neural networks or deep learning.",
+      "category": "科技与 AI",
+      "categoryId": "technology",
+      "keywords": [
+        "科技与 AI",
+        "人工智能",
+        "计算机",
+        "互联网",
+        "数字生活"
+      ],
+      "difficulty": "高级",
+      "wordCount": 96,
+      "readingMinutes": 1,
+      "contentPath": "/content/articles/technology/wikipedia-6360.json"
+    },
+    {
+      "id": "wikipedia-27303",
+      "title": "California Institute of Technology",
+      "source": "Simple English Wikipedia",
+      "sourceUrl": "https://simple.wikipedia.org/wiki/California_Institute_of_Technology",
+      "licenseNote": "Introductory excerpt from Simple English Wikipedia, licensed under CC BY-SA 4.0.",
+      "excerpt": "The California Institute of Technology (called \"Caltech\" for short) is a major American research university in the city of Pasadena in the state of California. Caltech specializes - is especially good, or especially…",
+      "category": "科技与 AI",
+      "categoryId": "technology",
+      "keywords": [
+        "科技与 AI",
+        "计算机",
+        "创新"
+      ],
+      "difficulty": "高级",
+      "wordCount": 176,
+      "readingMinutes": 1,
+      "contentPath": "/content/articles/technology/wikipedia-27303.json"
+    },
+    {
+      "id": "wikipedia-112",
+      "title": "Computer",
+      "source": "Simple English Wikipedia",
+      "sourceUrl": "https://simple.wikipedia.org/wiki/Computer",
+      "licenseNote": "Introductory excerpt from Simple English Wikipedia, licensed under CC BY-SA 4.0.",
+      "excerpt": "A computer is a machine that uses electronics to input, process, store, and output data. Data is information such as numbers, words, and lists. Input of data means to read information from a keyboard, a storage device…",
+      "category": "科技与 AI",
+      "categoryId": "technology",
+      "keywords": [
+        "科技与 AI",
+        "计算机",
+        "互联网",
+        "数字生活"
+      ],
+      "difficulty": "高级",
+      "wordCount": 181,
+      "readingMinutes": 1,
+      "contentPath": "/content/articles/technology/wikipedia-112.json"
+    },
+    {
+      "id": "wikipedia-24970",
+      "title": "Computer engineering",
+      "source": "Simple English Wikipedia",
+      "sourceUrl": "https://simple.wikipedia.org/wiki/Computer_engineering",
+      "licenseNote": "Introductory excerpt from Simple English Wikipedia, licensed under CC BY-SA 4.0.",
+      "excerpt": "Computer engineering is the practice of making computers and their parts. Computer engineers are always trying to make new parts smaller and better. They can also work on software, especially software for embedded…",
+      "category": "科技与 AI",
+      "categoryId": "technology",
+      "keywords": [
+        "科技与 AI",
+        "计算机",
+        "创新",
+        "数字生活"
+      ],
+      "difficulty": "高级",
+      "wordCount": 209,
+      "readingMinutes": 2,
+      "contentPath": "/content/articles/technology/wikipedia-24970.json"
+    },
+    {
+      "id": "wikipedia-82076",
+      "title": "Computer memory",
+      "source": "Simple English Wikipedia",
+      "sourceUrl": "https://simple.wikipedia.org/wiki/Computer_memory",
+      "licenseNote": "Introductory excerpt from Simple English Wikipedia, licensed under CC BY-SA 4.0.",
+      "excerpt": "A computer memory is a temporary storage area. It holds the data and instructions that the Central Processing Unit (CPU) needs. Before a program can run, the program is load from storage into the memory. This allows the…",
+      "category": "科技与 AI",
+      "categoryId": "technology",
+      "keywords": [
+        "科技与 AI",
+        "计算机",
+        "数字生活"
+      ],
+      "difficulty": "中级",
+      "wordCount": 185,
+      "readingMinutes": 1,
+      "contentPath": "/content/articles/technology/wikipedia-82076.json"
+    },
+    {
+      "id": "wikipedia-143432",
+      "title": "Computer model",
+      "source": "Simple English Wikipedia",
+      "sourceUrl": "https://simple.wikipedia.org/wiki/Computer_model",
+      "licenseNote": "Introductory excerpt from Simple English Wikipedia, licensed under CC BY-SA 4.0.",
+      "excerpt": "A computer-based predictive model is a computer program that is designed to simulate what might or what did happen in a situation. They are used in many ways including in astronomy, economics and sciences such as…",
+      "category": "科技与 AI",
+      "categoryId": "technology",
+      "keywords": [
+        "科技与 AI",
+        "计算机"
+      ],
+      "difficulty": "高级",
+      "wordCount": 101,
+      "readingMinutes": 1,
+      "contentPath": "/content/articles/technology/wikipedia-143432.json"
+    },
+    {
+      "id": "wikipedia-9192",
+      "title": "Computer monitor",
+      "source": "Simple English Wikipedia",
+      "sourceUrl": "https://simple.wikipedia.org/wiki/Computer_monitor",
+      "licenseNote": "Introductory excerpt from Simple English Wikipedia, licensed under CC BY-SA 4.0.",
+      "excerpt": "A computer monitor is an electronic device that shows a viewer what is currently being displayed on a computer. Monitors often look like smaller televisions. The main difference between a monitor and a television is…",
+      "category": "科技与 AI",
+      "categoryId": "technology",
+      "keywords": [
+        "科技与 AI",
+        "计算机",
+        "数字生活"
+      ],
+      "difficulty": "高级",
+      "wordCount": 279,
+      "readingMinutes": 2,
+      "contentPath": "/content/articles/technology/wikipedia-9192.json"
+    },
+    {
+      "id": "wikipedia-316702",
+      "title": "Computer network",
+      "source": "Simple English Wikipedia",
+      "sourceUrl": "https://simple.wikipedia.org/wiki/Computer_network",
+      "licenseNote": "Introductory excerpt from Simple English Wikipedia, licensed under CC BY-SA 4.0.",
+      "excerpt": "A computer network is a group of two or more computers that are linked together. Networks are usually used to share resources, to exchange files, or to communicate with others.",
+      "category": "科技与 AI",
+      "categoryId": "technology",
+      "keywords": [
+        "科技与 AI",
+        "计算机",
+        "互联网",
+        "数字生活"
+      ],
+      "difficulty": "中级",
+      "wordCount": 318,
+      "readingMinutes": 2,
+      "contentPath": "/content/articles/technology/wikipedia-316702.json"
+    },
+    {
+      "id": "wikipedia-2957",
+      "title": "Computer program",
+      "source": "Simple English Wikipedia",
+      "sourceUrl": "https://simple.wikipedia.org/wiki/Computer_program",
+      "licenseNote": "Introductory excerpt from Simple English Wikipedia, licensed under CC BY-SA 4.0.",
+      "excerpt": "A computer program is a list of instructions that tell a computer what to do. Everything a computer does is done by the instructions of a program. The first computers were made with only one built-in program, but…",
+      "category": "科技与 AI",
+      "categoryId": "technology",
+      "keywords": [
+        "科技与 AI",
+        "计算机",
+        "数字生活"
+      ],
+      "difficulty": "高级",
+      "wordCount": 283,
+      "readingMinutes": 2,
+      "contentPath": "/content/articles/technology/wikipedia-2957.json"
+    },
+    {
+      "id": "wikipedia-12549",
+      "title": "Computer virus",
+      "source": "Simple English Wikipedia",
+      "sourceUrl": "https://simple.wikipedia.org/wiki/Computer_virus",
+      "licenseNote": "Introductory excerpt from Simple English Wikipedia, licensed under CC BY-SA 4.0.",
+      "excerpt": "A computer virus is a harmful software designed to duplicate itself and spread from one device to another. Often, computer viruses are run as a part of other programs. Any program that is affected by the virus is…",
+      "category": "科技与 AI",
+      "categoryId": "technology",
+      "keywords": [
+        "科技与 AI",
+        "计算机",
+        "数字生活"
+      ],
+      "difficulty": "中级",
+      "wordCount": 213,
+      "readingMinutes": 2,
+      "contentPath": "/content/articles/technology/wikipedia-12549.json"
+    },
+    {
+      "id": "wikipedia-355411",
+      "title": "Computer-generated imagery",
+      "source": "Simple English Wikipedia",
+      "sourceUrl": "https://simple.wikipedia.org/wiki/Computer-generated_imagery",
+      "licenseNote": "Introductory excerpt from Simple English Wikipedia, licensed under CC BY-SA 4.0.",
+      "excerpt": "Computer-generated imagery (CGI) is using computer graphics, especially in movies. These images are used for special effects, simulation, and commercials, amongst others. Sometimes the technology is used to produce a…",
+      "category": "科技与 AI",
+      "categoryId": "technology",
+      "keywords": [
+        "科技与 AI",
+        "计算机"
+      ],
+      "difficulty": "高级",
+      "wordCount": 106,
+      "readingMinutes": 1,
+      "contentPath": "/content/articles/technology/wikipedia-355411.json"
+    },
+    {
+      "id": "wikipedia-826892",
+      "title": "Financial technology",
+      "source": "Simple English Wikipedia",
+      "sourceUrl": "https://simple.wikipedia.org/wiki/Financial_technology",
+      "licenseNote": "Introductory excerpt from Simple English Wikipedia, licensed under CC BY-SA 4.0.",
+      "excerpt": "Financial technologies (FinTech) are technologies which people use in financial services to help companies manage the financial aspects of their business. Nowadays fintech is the basis for all online transactions –…",
+      "category": "科技与 AI",
+      "categoryId": "technology",
+      "keywords": [
+        "科技与 AI",
+        "互联网"
+      ],
+      "difficulty": "高级",
+      "wordCount": 142,
+      "readingMinutes": 1,
+      "contentPath": "/content/articles/technology/wikipedia-826892.json"
+    },
+    {
+      "id": "wikipedia-1129462",
+      "title": "Generative artificial intelligence",
+      "source": "Simple English Wikipedia",
+      "sourceUrl": "https://simple.wikipedia.org/wiki/Generative_artificial_intelligence",
+      "licenseNote": "Introductory excerpt from Simple English Wikipedia, licensed under CC BY-SA 4.0.",
+      "excerpt": "Generative artificial intelligence or generative AI is a type of artificial intelligence that is designed to create new things. This can include writing words, creating pictures, videos, and music. A generative AI model…",
+      "category": "科技与 AI",
+      "categoryId": "technology",
+      "keywords": [
+        "科技与 AI",
+        "人工智能",
+        "数字生活"
+      ],
+      "difficulty": "高级",
+      "wordCount": 112,
+      "readingMinutes": 1,
+      "contentPath": "/content/articles/technology/wikipedia-1129462.json"
+    },
+    {
+      "id": "wikipedia-45320",
+      "title": "Georgia Institute of Technology",
+      "source": "Simple English Wikipedia",
+      "sourceUrl": "https://simple.wikipedia.org/wiki/Georgia_Institute_of_Technology",
+      "licenseNote": "Introductory excerpt from Simple English Wikipedia, licensed under CC BY-SA 4.0.",
+      "excerpt": "The Georgia Institute of Technology is a public university (school for after high school) in Atlanta, Georgia. It is also known as Georgia Tech.",
+      "category": "科技与 AI",
+      "categoryId": "technology",
+      "keywords": [
+        "科技与 AI",
+        "计算机",
+        "创新"
+      ],
+      "difficulty": "高级",
+      "wordCount": 120,
+      "readingMinutes": 1,
+      "contentPath": "/content/articles/technology/wikipedia-45320.json"
+    },
+    {
+      "id": "wikipedia-837364",
+      "title": "Harvard–MIT Program in Health Sciences and Technology",
+      "source": "Simple English Wikipedia",
+      "sourceUrl": "https://simple.wikipedia.org/wiki/Harvard%E2%80%93MIT_Program_in_Health_Sciences_and_Technology",
+      "licenseNote": "Introductory excerpt from Simple English Wikipedia, licensed under CC BY-SA 4.0.",
+      "excerpt": "Harvard–MIT Program in Health Sciences and Technology, or HST, is a biomedical engineering and physician-scientist training programs in the United States. It was established in 1970 and is the collaborative program…",
+      "category": "科技与 AI",
+      "categoryId": "technology",
+      "keywords": [
+        "科技与 AI",
+        "计算机",
+        "创新"
+      ],
+      "difficulty": "高级",
+      "wordCount": 88,
+      "readingMinutes": 1,
+      "contentPath": "/content/articles/technology/wikipedia-837364.json"
+    },
+    {
+      "id": "wikipedia-21869",
+      "title": "Kernel (computer science)",
+      "source": "Simple English Wikipedia",
+      "sourceUrl": "https://simple.wikipedia.org/wiki/Kernel_(computer_science)",
+      "licenseNote": "Introductory excerpt from Simple English Wikipedia, licensed under CC BY-SA 4.0.",
+      "excerpt": "A kernel is the central part of an operating system. It manages the operations of the computer and the hardware, most notably memory and CPU time. Kernels also provide services which programs can use through system…",
+      "category": "科技与 AI",
+      "categoryId": "technology",
+      "keywords": [
+        "科技与 AI",
+        "计算机"
+      ],
+      "difficulty": "中级",
+      "wordCount": 98,
+      "readingMinutes": 1,
+      "contentPath": "/content/articles/technology/wikipedia-21869.json"
+    },
+    {
+      "id": "wikipedia-101477",
+      "title": "Keyboard (computer)",
+      "source": "Simple English Wikipedia",
+      "sourceUrl": "https://simple.wikipedia.org/wiki/Keyboard_(computer)",
+      "licenseNote": "Introductory excerpt from Simple English Wikipedia, licensed under CC BY-SA 4.0.",
+      "excerpt": "A computer keyboard is an input device that allows a person to enter letters, numbers, and other symbols (together, called characters) into a computer. It is one of the most used input devices for computers. Using a…",
+      "category": "科技与 AI",
+      "categoryId": "technology",
+      "keywords": [
+        "科技与 AI",
+        "计算机"
+      ],
+      "difficulty": "高级",
+      "wordCount": 250,
+      "readingMinutes": 2,
+      "contentPath": "/content/articles/technology/wikipedia-101477.json"
+    },
+    {
+      "id": "wikipedia-67684",
+      "title": "Massachusetts Institute of Technology",
+      "source": "Simple English Wikipedia",
+      "sourceUrl": "https://simple.wikipedia.org/wiki/Massachusetts_Institute_of_Technology",
+      "licenseNote": "Introductory excerpt from Simple English Wikipedia, licensed under CC BY-SA 4.0.",
+      "excerpt": "The Massachusetts Institute of Technology (MIT) is a private university in Cambridge, Massachusetts. MIT has five schools and one college, and it has 32 academic departments, and gives much importance to scientific and…",
+      "category": "科技与 AI",
+      "categoryId": "technology",
+      "keywords": [
+        "科技与 AI",
+        "创新"
+      ],
+      "difficulty": "中级",
+      "wordCount": 125,
+      "readingMinutes": 1,
+      "contentPath": "/content/articles/technology/wikipedia-67684.json"
+    },
+    {
+      "id": "wikipedia-112634",
+      "title": "Swarm intelligence",
+      "source": "Simple English Wikipedia",
+      "sourceUrl": "https://simple.wikipedia.org/wiki/Swarm_intelligence",
+      "licenseNote": "Introductory excerpt from Simple English Wikipedia, licensed under CC BY-SA 4.0.",
+      "excerpt": "Swarm Intelligence is a field of Computer science. It is a form of self-organization and artificial intelligence. Some animals, mostly insects like ants, or bees form large colonies. These colonies are made of many…",
+      "category": "科技与 AI",
+      "categoryId": "technology",
+      "keywords": [
+        "科技与 AI",
+        "人工智能",
+        "计算机"
+      ],
+      "difficulty": "中级",
+      "wordCount": 82,
+      "readingMinutes": 1,
+      "contentPath": "/content/articles/technology/wikipedia-112634.json"
+    },
+    {
+      "id": "wikipedia-15232",
+      "title": "Technology",
+      "source": "Simple English Wikipedia",
+      "sourceUrl": "https://simple.wikipedia.org/wiki/Technology",
+      "licenseNote": "Introductory excerpt from Simple English Wikipedia, licensed under CC BY-SA 4.0.",
+      "excerpt": "Technology is the skills, methods, and processes used to achieve goals. The word has been in use since the 17th century.",
+      "category": "科技与 AI",
+      "categoryId": "technology",
+      "keywords": [
+        "科技与 AI",
+        "互联网",
+        "创新"
+      ],
+      "difficulty": "中级",
+      "wordCount": 144,
+      "readingMinutes": 1,
+      "contentPath": "/content/articles/technology/wikipedia-15232.json"
+    },
+    {
+      "id": "wikipedia-654895",
+      "title": "Technology company",
+      "source": "Simple English Wikipedia",
+      "sourceUrl": "https://simple.wikipedia.org/wiki/Technology_company",
+      "licenseNote": "Introductory excerpt from Simple English Wikipedia, licensed under CC BY-SA 4.0.",
+      "excerpt": "A technology company (often tech company) is a type of business that focuses primarily on the development and manufacturing of technology, or providing technology as a service. This can include, for example, business…",
+      "category": "科技与 AI",
+      "categoryId": "technology",
+      "keywords": [
+        "科技与 AI",
+        "计算机",
+        "互联网",
+        "创新",
+        "数字生活"
+      ],
+      "difficulty": "高级",
+      "wordCount": 133,
+      "readingMinutes": 1,
+      "contentPath": "/content/articles/technology/wikipedia-654895.json"
+    },
+    {
+      "id": "wikipedia-933532",
+      "title": "The Singularity Is Near",
+      "source": "Simple English Wikipedia",
+      "sourceUrl": "https://simple.wikipedia.org/wiki/The_Singularity_Is_Near",
+      "licenseNote": "Introductory excerpt from Simple English Wikipedia, licensed under CC BY-SA 4.0.",
+      "excerpt": "The Singularity is Near: When Humans Transcend Biology (2005) is a book about artificial intelligence (AI) by Ray Kurzweil. He describes his law of accelerating returns. This predicts an exponential increase in the…",
+      "category": "科技与 AI",
+      "categoryId": "technology",
+      "keywords": [
+        "科技与 AI",
+        "人工智能",
+        "计算机",
+        "创新",
+        "数字生活"
+      ],
+      "difficulty": "高级",
+      "wordCount": 112,
+      "readingMinutes": 1,
+      "contentPath": "/content/articles/technology/wikipedia-933532.json"
+    },
+    {
+      "id": "wikipedia-4570",
+      "title": "A Brief History of Time",
+      "source": "Simple English Wikipedia",
+      "sourceUrl": "https://simple.wikipedia.org/wiki/A_Brief_History_of_Time",
+      "licenseNote": "Introductory excerpt from Simple English Wikipedia, licensed under CC BY-SA 4.0.",
+      "excerpt": "A Brief History of Time (1988) is a book written by the scientist and mathematician Stephen Hawking. The subject of the book is cosmology, the story of the universe.",
+      "category": "世界与人物",
+      "categoryId": "world",
+      "keywords": [
+        "世界与人物",
+        "历史",
+        "人物"
+      ],
+      "difficulty": "中级",
+      "wordCount": 108,
+      "readingMinutes": 1,
+      "contentPath": "/content/articles/world/wikipedia-4570.json"
+    },
+    {
+      "id": "wikipedia-26891",
+      "title": "Ancient history",
+      "source": "Simple English Wikipedia",
+      "sourceUrl": "https://simple.wikipedia.org/wiki/Ancient_history",
+      "licenseNote": "Introductory excerpt from Simple English Wikipedia, licensed under CC BY-SA 4.0.",
+      "excerpt": "Ancient history is all the events we know about between the invention of writing and the start of the Middle Ages.",
+      "category": "世界与人物",
+      "categoryId": "world",
+      "keywords": [
+        "世界与人物",
+        "历史",
+        "城市"
+      ],
+      "difficulty": "中级",
+      "wordCount": 111,
+      "readingMinutes": 1,
+      "contentPath": "/content/articles/world/wikipedia-26891.json"
+    },
+    {
+      "id": "wikipedia-12984",
+      "title": "FIFA World Cup",
+      "source": "Simple English Wikipedia",
+      "sourceUrl": "https://simple.wikipedia.org/wiki/FIFA_World_Cup",
+      "licenseNote": "Introductory excerpt from Simple English Wikipedia, licensed under CC BY-SA 4.0.",
+      "excerpt": "The finals tournament is held every four years. In the other years there are only qualifiers (qualifying tournaments) in the six FIFA world regions. These amazing games help to decide which teams will move on. Over 160…",
+      "category": "世界与人物",
+      "categoryId": "world",
+      "keywords": [
+        "世界与人物",
+        "地理",
+        "世界"
+      ],
+      "difficulty": "中级",
+      "wordCount": 144,
+      "readingMinutes": 1,
+      "contentPath": "/content/articles/world/wikipedia-12984.json"
+    },
+    {
+      "id": "wikipedia-92288",
+      "title": "Geographic coordinate system",
+      "source": "Simple English Wikipedia",
+      "sourceUrl": "https://simple.wikipedia.org/wiki/Geographic_coordinate_system",
+      "licenseNote": "Introductory excerpt from Simple English Wikipedia, licensed under CC BY-SA 4.0.",
+      "excerpt": "A geographical coordinate system is a coordinate system. This means that every place can be specified by three sets of three numbers, called coordinates.",
+      "category": "世界与人物",
+      "categoryId": "world",
+      "keywords": [
+        "世界与人物",
+        "历史"
+      ],
+      "difficulty": "中级",
+      "wordCount": 217,
+      "readingMinutes": 2,
+      "contentPath": "/content/articles/world/wikipedia-92288.json"
+    },
+    {
+      "id": "wikipedia-192442",
+      "title": "Geographical pole",
+      "source": "Simple English Wikipedia",
+      "sourceUrl": "https://simple.wikipedia.org/wiki/Geographical_pole",
+      "licenseNote": "Introductory excerpt from Simple English Wikipedia, licensed under CC BY-SA 4.0.",
+      "excerpt": "A geographical pole is either of two points on the surface of a rotating planet where the axis of rotation meets the surface of the planet. The north geographical pole of a body is 90 degrees north of the equator. The…",
+      "category": "世界与人物",
+      "categoryId": "world",
+      "keywords": [
+        "世界与人物"
+      ],
+      "difficulty": "高级",
+      "wordCount": 99,
+      "readingMinutes": 1,
+      "contentPath": "/content/articles/world/wikipedia-192442.json"
+    },
+    {
+      "id": "wikipedia-296",
+      "title": "Geography",
+      "source": "Simple English Wikipedia",
+      "sourceUrl": "https://simple.wikipedia.org/wiki/Geography",
+      "licenseNote": "Introductory excerpt from Simple English Wikipedia, licensed under CC BY-SA 4.0.",
+      "excerpt": "Geography (from Greek: γεωγραφία, geographia, literally \"earth description\") is the study of earth and its people. It is one of the social sciences. Its features are things like continents, seas, rivers and mountains.…",
+      "category": "世界与人物",
+      "categoryId": "world",
+      "keywords": [
+        "世界与人物",
+        "地理",
+        "世界"
+      ],
+      "difficulty": "中级",
+      "wordCount": 183,
+      "readingMinutes": 1,
+      "contentPath": "/content/articles/world/wikipedia-296.json"
+    },
+    {
+      "id": "wikipedia-230064",
+      "title": "Geography of the United States",
+      "source": "Simple English Wikipedia",
+      "sourceUrl": "https://simple.wikipedia.org/wiki/Geography_of_the_United_States",
+      "licenseNote": "Introductory excerpt from Simple English Wikipedia, licensed under CC BY-SA 4.0.",
+      "excerpt": "The United States is the third or fourth biggest country in the world. Only Russia and Canada are bigger. If you do not count the area of the Great Lakes, China is also bigger. Its geography varies a lot. The area is…",
+      "category": "世界与人物",
+      "categoryId": "world",
+      "keywords": [
+        "世界与人物",
+        "地理",
+        "世界"
+      ],
+      "difficulty": "中级",
+      "wordCount": 96,
+      "readingMinutes": 1,
+      "contentPath": "/content/articles/world/wikipedia-230064.json"
+    },
+    {
+      "id": "wikipedia-17361",
+      "title": "Guinness World Records",
+      "source": "Simple English Wikipedia",
+      "sourceUrl": "https://simple.wikipedia.org/wiki/Guinness_World_Records",
+      "licenseNote": "Introductory excerpt from Simple English Wikipedia, licensed under CC BY-SA 4.0.",
+      "excerpt": "Guinness World Records is a reference book published each year. It has a collection of world records, both human achievements and the extremes of the natural world. The book itself holds a world record, as the…",
+      "category": "世界与人物",
+      "categoryId": "world",
+      "keywords": [
+        "世界与人物",
+        "世界"
+      ],
+      "difficulty": "中级",
+      "wordCount": 83,
+      "readingMinutes": 1,
+      "contentPath": "/content/articles/world/wikipedia-17361.json"
+    },
+    {
+      "id": "wikipedia-324",
+      "title": "History",
+      "source": "Simple English Wikipedia",
+      "sourceUrl": "https://simple.wikipedia.org/wiki/History",
+      "licenseNote": "Introductory excerpt from Simple English Wikipedia, licensed under CC BY-SA 4.0.",
+      "excerpt": "History is the study of past events. People know what happened in the past by looking at things from the past including sources (like books, newspapers, scripts and letters), buildings and different types of artifacts…",
+      "category": "世界与人物",
+      "categoryId": "world",
+      "keywords": [
+        "世界与人物",
+        "历史",
+        "世界"
+      ],
+      "difficulty": "高级",
+      "wordCount": 285,
+      "readingMinutes": 2,
+      "contentPath": "/content/articles/world/wikipedia-324.json"
+    },
+    {
+      "id": "wikipedia-52479",
+      "title": "History of Armenia",
+      "source": "Simple English Wikipedia",
+      "sourceUrl": "https://simple.wikipedia.org/wiki/History_of_Armenia",
+      "licenseNote": "Introductory excerpt from Simple English Wikipedia, licensed under CC BY-SA 4.0.",
+      "excerpt": "The history of Armenia and Armenians is very ancient and goes back to at least 2000 BC. Archaeologists say that the Shulaveri-Shomu culture of the central Transcaucasus region and Armenia, as the earliest known…",
+      "category": "世界与人物",
+      "categoryId": "world",
+      "keywords": [
+        "世界与人物",
+        "历史"
+      ],
+      "difficulty": "中级",
+      "wordCount": 95,
+      "readingMinutes": 1,
+      "contentPath": "/content/articles/world/wikipedia-52479.json"
+    },
+    {
+      "id": "wikipedia-342",
+      "title": "History of Australia",
+      "source": "Simple English Wikipedia",
+      "sourceUrl": "https://simple.wikipedia.org/wiki/History_of_Australia",
+      "licenseNote": "Introductory excerpt from Simple English Wikipedia, licensed under CC BY-SA 4.0.",
+      "excerpt": "People have lived in Australia for over 65,000 years. The first people who arrived in Australia were the Aboriginals and the Torres Strait Islanders. They lived in all parts of Australia. They lived by hunting, fishing…",
+      "category": "世界与人物",
+      "categoryId": "world",
+      "keywords": [
+        "世界与人物",
+        "历史",
+        "地理",
+        "世界"
+      ],
+      "difficulty": "高级",
+      "wordCount": 333,
+      "readingMinutes": 2,
+      "contentPath": "/content/articles/world/wikipedia-342.json"
+    },
+    {
+      "id": "wikipedia-99996",
+      "title": "History of Europe",
+      "source": "Simple English Wikipedia",
+      "sourceUrl": "https://simple.wikipedia.org/wiki/History_of_Europe",
+      "licenseNote": "Introductory excerpt from Simple English Wikipedia, licensed under CC BY-SA 4.0.",
+      "excerpt": "The history of Europe means all the time since the beginning of written records in the European continent up to the present day. It is traditionally divided into ancient (before the fall of the Western Roman Empire)…",
+      "category": "世界与人物",
+      "categoryId": "world",
+      "keywords": [
+        "世界与人物",
+        "历史",
+        "地理",
+        "世界",
+        "人物"
+      ],
+      "difficulty": "高级",
+      "wordCount": 793,
+      "readingMinutes": 4,
+      "contentPath": "/content/articles/world/wikipedia-99996.json"
+    },
+    {
+      "id": "wikipedia-699631",
+      "title": "History of Kansas",
+      "source": "Simple English Wikipedia",
+      "sourceUrl": "https://simple.wikipedia.org/wiki/History_of_Kansas",
+      "licenseNote": "Introductory excerpt from Simple English Wikipedia, licensed under CC BY-SA 4.0.",
+      "excerpt": "The first people who lived in Kansas were Native Americans who were nomadic (people who don't live in one place for very long). They hunted American bison. In the 1500s, Spanish conquistadores came to explore the place.…",
+      "category": "世界与人物",
+      "categoryId": "world",
+      "keywords": [
+        "世界与人物",
+        "历史",
+        "城市"
+      ],
+      "difficulty": "中级",
+      "wordCount": 219,
+      "readingMinutes": 2,
+      "contentPath": "/content/articles/world/wikipedia-699631.json"
+    },
+    {
+      "id": "wikipedia-101169",
+      "title": "History of the United States",
+      "source": "Simple English Wikipedia",
+      "sourceUrl": "https://simple.wikipedia.org/wiki/History_of_the_United_States",
+      "licenseNote": "Introductory excerpt from Simple English Wikipedia, licensed under CC BY-SA 4.0.",
+      "excerpt": "History of the United States is what happened in the past in the United States, a country in North America.",
+      "category": "世界与人物",
+      "categoryId": "world",
+      "keywords": [
+        "世界与人物",
+        "历史",
+        "地理",
+        "世界",
+        "城市"
+      ],
+      "difficulty": "高级",
+      "wordCount": 458,
+      "readingMinutes": 3,
+      "contentPath": "/content/articles/world/wikipedia-101169.json"
+    },
+    {
+      "id": "wikipedia-597343",
+      "title": "Human geography",
+      "source": "Simple English Wikipedia",
+      "sourceUrl": "https://simple.wikipedia.org/wiki/Human_geography",
+      "licenseNote": "Introductory excerpt from Simple English Wikipedia, licensed under CC BY-SA 4.0.",
+      "excerpt": "Human geography is a branch of geography. It studies how people and environment have an effect on each other.",
+      "category": "世界与人物",
+      "categoryId": "world",
+      "keywords": [
+        "世界与人物",
+        "地理"
+      ],
+      "difficulty": "中级",
+      "wordCount": 110,
+      "readingMinutes": 1,
+      "contentPath": "/content/articles/world/wikipedia-597343.json"
+    },
+    {
+      "id": "wikipedia-448790",
+      "title": "International Geographical Union",
+      "source": "Simple English Wikipedia",
+      "sourceUrl": "https://simple.wikipedia.org/wiki/International_Geographical_Union",
+      "licenseNote": "Introductory excerpt from Simple English Wikipedia, licensed under CC BY-SA 4.0.",
+      "excerpt": "The International Geographical Union (IGU; French: Union Géographique Internationale, UGI) is an international association of geographical organizations around the world. The organization was established in 1922 in…",
+      "category": "世界与人物",
+      "categoryId": "world",
+      "keywords": [
+        "世界与人物",
+        "地理",
+        "世界",
+        "城市"
+      ],
+      "difficulty": "中级",
+      "wordCount": 87,
+      "readingMinutes": 1,
+      "contentPath": "/content/articles/world/wikipedia-448790.json"
+    },
+    {
+      "id": "wikipedia-183483",
+      "title": "Modern history",
+      "source": "Simple English Wikipedia",
+      "sourceUrl": "https://simple.wikipedia.org/wiki/Modern_history",
+      "licenseNote": "Introductory excerpt from Simple English Wikipedia, licensed under CC BY-SA 4.0.",
+      "excerpt": "Modern history is the history of the world beginning after the Middle Ages. Generally the term \"modern history\" refers to the history of the world since the advent of the Age of Reason (the Age of Enlightenment) in the…",
+      "category": "世界与人物",
+      "categoryId": "world",
+      "keywords": [
+        "世界与人物",
+        "历史",
+        "世界"
+      ],
+      "difficulty": "高级",
+      "wordCount": 196,
+      "readingMinutes": 1,
+      "contentPath": "/content/articles/world/wikipedia-183483.json"
+    },
+    {
+      "id": "wikipedia-528004",
+      "title": "National Geographic (magazine)",
+      "source": "Simple English Wikipedia",
+      "sourceUrl": "https://simple.wikipedia.org/wiki/National_Geographic_(magazine)",
+      "licenseNote": "Introductory excerpt from Simple English Wikipedia, licensed under CC BY-SA 4.0.",
+      "excerpt": "The National Geographic, formerly The National Geographic Magazine, is the official magazine of the National Geographic Society. It has been published since the first issue in 1888. This was nine months after the…",
+      "category": "世界与人物",
+      "categoryId": "world",
+      "keywords": [
+        "世界与人物",
+        "历史",
+        "地理",
+        "世界"
+      ],
+      "difficulty": "中级",
+      "wordCount": 162,
+      "readingMinutes": 1,
+      "contentPath": "/content/articles/world/wikipedia-528004.json"
+    },
+    {
+      "id": "wikipedia-22002",
+      "title": "New World",
+      "source": "Simple English Wikipedia",
+      "sourceUrl": "https://simple.wikipedia.org/wiki/New_World",
+      "licenseNote": "Introductory excerpt from Simple English Wikipedia, licensed under CC BY-SA 4.0.",
+      "excerpt": "The New World is a name used for the western hemisphere. It specifically refers to the Americas. It can also refer to certain Atlantic and Pacific islands (like Bermuda) plus sometimes Oceania and Antarctica. The name…",
+      "category": "世界与人物",
+      "categoryId": "world",
+      "keywords": [
+        "世界与人物",
+        "历史",
+        "地理",
+        "世界"
+      ],
+      "difficulty": "中级",
+      "wordCount": 97,
+      "readingMinutes": 1,
+      "contentPath": "/content/articles/world/wikipedia-22002.json"
+    },
+    {
+      "id": "wikipedia-101427",
+      "title": "Universal history",
+      "source": "Simple English Wikipedia",
+      "sourceUrl": "https://simple.wikipedia.org/wiki/Universal_history",
+      "licenseNote": "Introductory excerpt from Simple English Wikipedia, licensed under CC BY-SA 4.0.",
+      "excerpt": "Universal history, world history or global history examines history from a global perspective.",
+      "category": "世界与人物",
+      "categoryId": "world",
+      "keywords": [
+        "世界与人物",
+        "历史",
+        "世界"
+      ],
+      "difficulty": "高级",
+      "wordCount": 165,
+      "readingMinutes": 1,
+      "contentPath": "/content/articles/world/wikipedia-101427.json"
+    },
+    {
+      "id": "wikipedia-19455",
+      "title": "Walt Disney World",
+      "source": "Simple English Wikipedia",
+      "sourceUrl": "https://simple.wikipedia.org/wiki/Walt_Disney_World",
+      "licenseNote": "Introductory excerpt from Simple English Wikipedia, licensed under CC BY-SA 4.0.",
+      "excerpt": "The Walt Disney World Resort, also called Walt Disney World or Disney World, is an entertainment complex near Orlando, Florida. It opened on October 1, 1971 with only the Magic Kingdom theme park. It has since added…",
+      "category": "世界与人物",
+      "categoryId": "world",
+      "keywords": [
+        "世界与人物",
+        "世界"
+      ],
+      "difficulty": "高级",
+      "wordCount": 191,
+      "readingMinutes": 1,
+      "contentPath": "/content/articles/world/wikipedia-19455.json"
+    },
+    {
+      "id": "wikipedia-6369",
+      "title": "World",
+      "source": "Simple English Wikipedia",
+      "sourceUrl": "https://simple.wikipedia.org/wiki/World",
+      "licenseNote": "Introductory excerpt from Simple English Wikipedia, licensed under CC BY-SA 4.0.",
+      "excerpt": "When people say \"the world\" they usually mean Earth, especially in a cultural and geopolitical sense. Humans and all other known living things live in this world. Sometimes \"world\" means another planet.",
+      "category": "世界与人物",
+      "categoryId": "world",
+      "keywords": [
+        "世界与人物",
+        "历史",
+        "世界"
+      ],
+      "difficulty": "中级",
+      "wordCount": 80,
+      "readingMinutes": 1,
+      "contentPath": "/content/articles/world/wikipedia-6369.json"
+    },
+    {
+      "id": "wikipedia-59632",
+      "title": "World Heavyweight Championship (WWE)",
+      "source": "Simple English Wikipedia",
+      "sourceUrl": "https://simple.wikipedia.org/wiki/World_Heavyweight_Championship_(WWE)",
+      "licenseNote": "Introductory excerpt from Simple English Wikipedia, licensed under CC BY-SA 4.0.",
+      "excerpt": "The World Heavyweight Championship was one of the top professional wrestling championships in WWE, along with the WWE Championship. It was created on Raw to match SmackDown's WWE Championship in August 2002. Some of the…",
+      "category": "世界与人物",
+      "categoryId": "world",
+      "keywords": [
+        "世界与人物",
+        "历史",
+        "世界"
+      ],
+      "difficulty": "高级",
+      "wordCount": 197,
+      "readingMinutes": 1,
+      "contentPath": "/content/articles/world/wikipedia-59632.json"
+    },
+    {
+      "id": "wikipedia-29360",
+      "title": "World Heritage Site",
+      "source": "Simple English Wikipedia",
+      "sourceUrl": "https://simple.wikipedia.org/wiki/World_Heritage_Site",
+      "licenseNote": "Introductory excerpt from Simple English Wikipedia, licensed under CC BY-SA 4.0.",
+      "excerpt": "World Heritage Sites are places in the world which are very important from a cultural or natural point of view. A part of the United Nations called UNESCO selects these sites.",
+      "category": "世界与人物",
+      "categoryId": "world",
+      "keywords": [
+        "世界与人物",
+        "地理",
+        "世界",
+        "城市"
+      ],
+      "difficulty": "中级",
+      "wordCount": 186,
+      "readingMinutes": 1,
+      "contentPath": "/content/articles/world/wikipedia-29360.json"
+    },
+    {
+      "id": "wikipedia-905",
+      "title": "World Wide Web",
+      "source": "Simple English Wikipedia",
+      "sourceUrl": "https://simple.wikipedia.org/wiki/World_Wide_Web",
+      "licenseNote": "Introductory excerpt from Simple English Wikipedia, licensed under CC BY-SA 4.0.",
+      "excerpt": "The World Wide Web (\"WWW\" or \"the Web\", \"the Webspace\") is the part of the Internet that contains websites and webpages. It was invented in 1989 by Tim Berners-Lee at CERN, Geneva, Switzerland. Sir Tim Berners-Lee…",
+      "category": "世界与人物",
+      "categoryId": "world",
+      "keywords": [
+        "世界与人物",
+        "世界"
+      ],
+      "difficulty": "中级",
+      "wordCount": 115,
+      "readingMinutes": 1,
+      "contentPath": "/content/articles/world/wikipedia-905.json"
+    }
+  ]
+}

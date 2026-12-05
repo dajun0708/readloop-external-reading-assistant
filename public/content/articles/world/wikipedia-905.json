@@ -1,0 +1,16 @@
+{
+  "id": "wikipedia-905",
+  "title": "World Wide Web",
+  "source": "Simple English Wikipedia",
+  "sourceUrl": "https://simple.wikipedia.org/wiki/World_Wide_Web",
+  "licenseNote": "Introductory excerpt from Simple English Wikipedia, licensed under CC BY-SA 4.0.",
+  "body": "The World Wide Web (\"WWW\" or \"the Web\", \"the Webspace\") is the part of the Internet that contains websites and webpages. It was invented in 1989 by Tim Berners-Lee at CERN, Geneva, Switzerland. Sir Tim Berners-Lee created a new markup language called HTML. Each Website is a group of pages linked by hypertext links that are written in HTML.\n\nThe software to see the World Wide Web is called a web browser. To access the World Wide Web, one also needs a connection to the Internet.\n\nMany companies nowadays offer website hosting allowing one to make websites that can be displayed on the World Wide Web, including a custom domain (www.stuff.com) site.",
+  "category": "世界与人物",
+  "categoryId": "world",
+  "keywords": [
+    "世界与人物",
+    "世界"
+  ],
+  "wordCount": 115,
+  "readingMinutes": 1
+}

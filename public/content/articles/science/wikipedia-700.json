@@ -1,0 +1,19 @@
+{
+  "id": "wikipedia-700",
+  "title": "Science",
+  "source": "Simple English Wikipedia",
+  "sourceUrl": "https://simple.wikipedia.org/wiki/Science",
+  "licenseNote": "Introductory excerpt from Simple English Wikipedia, licensed under CC BY-SA 4.0.",
+  "body": "Science is what we do to find out about the natural world. There are different kinds of science. Natural sciences study nature and the physical world. They include biology, chemistry, geology, astronomy, and physics. Social sciences study people and how societies work. They include, psychology, sociology, and economics. Applied sciences use the things we learn from science to solve problems. They include, engineering and medicine. Science uses mathematics, computer science and logic, which are sometimes called \"formal sciences\". Science makes observations and experiments. Science produces correct facts, scientific laws, and theories. 'Science' also refers to the large amount of knowledge that has been found using this process.\n\nResearch uses the scientific method. Scientific research uses hypotheses based on ideas or earlier knowledge, which can be categorized through different topics. Then those hypotheses are tested by experiments. People who study and research science and try to find out everything about it are called scientists. Scientists study things by looking at them very carefully, by measuring them, and by doing experiments and tests. Scientists try to explain why things act the way they do, and predict what will happen.\n\nThe history of science is thousands of years old. The beginnings of modern science can be found in ancient Egypt and Mesopotamia (around 3000–1200 BCE). They developed early ideas in math, astronomy, and medicine. They influenced the Greeks, who tried to explain what happened in our world using natural causes. Later, during India’s Golden Age, more progress was made. This included the creation of the Hindu–Arabic number system.\n\nAfter the Western Roman Empire fell during the Early Middle Ages (400–1000 CE), scientific progress in Europe slowed down. But progress started up again during certain periods. In the Islamic world, scholars kept, studied, and made Greek science better during the Islamic Golden Age. Later, when the Byzantine Empire got weaker, its scholars took Greek books to Western Europe, helping start the Renaissance.\n\nFrom the 10th to 13th centuries, Europe re-learned Greek and Islamic science. This helped cause the scientific revolution in the 16th century. Science began to change a lot. New discoveries removed old ideas. The scientific method became more important. By the 19th century, science became more professional and organized. Instead of calling it “natural philosophy”, it was called “natural science”.",
+  "category": "科普与自然",
+  "categoryId": "science",
+  "keywords": [
+    "科普与自然",
+    "科学",
+    "生物",
+    "物理",
+    "宇宙"
+  ],
+  "wordCount": 378,
+  "readingMinutes": 2
+}

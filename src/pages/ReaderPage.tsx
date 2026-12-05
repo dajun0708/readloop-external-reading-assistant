@@ -139,6 +139,16 @@ export function ReaderPage({ articleId }: { articleId: string }) {
           {estimateReadingMinutes(article.body)} 分钟
         </p>
         <p>{article.licenseNote}</p>
+        {article.sourceUrl && (
+          <a
+            className="reader-origin-link"
+            href={article.sourceUrl}
+            rel="noreferrer"
+            target="_blank"
+          >
+            查看原文与来源
+          </a>
+        )}
       </header>
 
       <ReaderToolbar

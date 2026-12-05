@@ -1,0 +1,16 @@
+{
+  "id": "wikipedia-101477",
+  "title": "Keyboard (computer)",
+  "source": "Simple English Wikipedia",
+  "sourceUrl": "https://simple.wikipedia.org/wiki/Keyboard_(computer)",
+  "licenseNote": "Introductory excerpt from Simple English Wikipedia, licensed under CC BY-SA 4.0.",
+  "body": "A computer keyboard is an input device that allows a person to enter letters, numbers, and other symbols (together, called characters) into a computer. It is one of the most used input devices for computers. Using a keyboard is often called typing.\n\nA keyboard contains many mechanical switches or push-buttons called \"keys\". When one of these is pushed, an electrical circuit is closed, and the keyboard sends a signal to the computer that tells it what letter, number, or symbol it would like to be shown on the screen. The computer then shows the character on the screen, usually at the place where the flashing text cursor is.\n\nBesides entering characters, computer keyboards also have special keys that change the symbol (such as shift or caps lock or give the computer special commands (such as the arrow keys, CTRL and ALT). Different computer operating system use different special keys or use them differently. Special commands can also be activated through combinations of keys, called keyboard shortcuts. Some of the most common shortcuts on Windows programs are: Ctrl + C, to copy some text or a picture; Ctrl + V, to paste what was copied; and Ctrl + F, to find a certain word on a document or web page.\n\nA keyboard can be joined to a computer using a wire, but can also be wireless (like those that use Bluetooth). Most wired 21st-century keyboards connect to a USB socket on the computer, but older ones use a round, purple DIN connector.",
+  "category": "科技与 AI",
+  "categoryId": "technology",
+  "keywords": [
+    "科技与 AI",
+    "计算机"
+  ],
+  "wordCount": 250,
+  "readingMinutes": 2
+}

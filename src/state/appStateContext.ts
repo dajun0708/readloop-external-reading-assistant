@@ -18,6 +18,7 @@ export interface AppStateContextValue {
   aiApiKey: string;
   setAiApiKey: (value: string) => void;
   addArticle: (input: ArticleInput) => AddArticleResult;
+  addBundledArticle: (article: Article) => AddArticleResult;
   addSampleArticle: (article: Article) => AddArticleResult;
   saveWord: (
     term: string,

@@ -1,0 +1,17 @@
+{
+  "id": "wikipedia-112634",
+  "title": "Swarm intelligence",
+  "source": "Simple English Wikipedia",
+  "sourceUrl": "https://simple.wikipedia.org/wiki/Swarm_intelligence",
+  "licenseNote": "Introductory excerpt from Simple English Wikipedia, licensed under CC BY-SA 4.0.",
+  "body": "Swarm Intelligence is a field of Computer science. It is a form of self-organization and artificial intelligence. Some animals, mostly insects like ants, or bees form large colonies. These colonies are made of many animals that communicate with each other. Each animal is relatively simple, but by working together with other animals it is able to solve complex tasks.\n\nSwarm intelligence wants to obtain similar behaviour than that observed with these animals. Instead of the animals, so called agents are used.",
+  "category": "科技与 AI",
+  "categoryId": "technology",
+  "keywords": [
+    "科技与 AI",
+    "人工智能",
+    "计算机"
+  ],
+  "wordCount": 82,
+  "readingMinutes": 1
+}

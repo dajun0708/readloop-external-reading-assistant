@@ -1,0 +1,16 @@
+{
+  "id": "wikipedia-21869",
+  "title": "Kernel (computer science)",
+  "source": "Simple English Wikipedia",
+  "sourceUrl": "https://simple.wikipedia.org/wiki/Kernel_(computer_science)",
+  "licenseNote": "Introductory excerpt from Simple English Wikipedia, licensed under CC BY-SA 4.0.",
+  "body": "A kernel is the central part of an operating system. It manages the operations of the computer and the hardware, most notably memory and CPU time. Kernels also provide services which programs can use through system calls.\n\nA monolithic kernel - A kernel which contains many device drivers. The Linux kernel is an example of a monolithic kernel.\n\nHybrid Kernel - The Microsoft Windows NT kernel is an example of a hybrid kernel.\n\nA typical computer user never interacts directly with the kernel. It runs behind the scenes and cannot be seen, except for the text logs that it prints.",
+  "category": "科技与 AI",
+  "categoryId": "technology",
+  "keywords": [
+    "科技与 AI",
+    "计算机"
+  ],
+  "wordCount": 98,
+  "readingMinutes": 1
+}

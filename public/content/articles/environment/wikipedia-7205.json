@@ -1,0 +1,16 @@
+{
+  "id": "wikipedia-7205",
+  "title": "KDE",
+  "source": "Simple English Wikipedia",
+  "sourceUrl": "https://simple.wikipedia.org/wiki/KDE",
+  "licenseNote": "Introductory excerpt from Simple English Wikipedia, licensed under CC BY-SA 4.0.",
+  "body": "KDE is a community that makes free software, including a desktop environment called KDE Plasma for operating systems based on Linux or UNIX. This replaces the console, which is simply a black screen with text on it. KDE Plasma is a popular piece of software for users of Linux and UNIX.\n\nPlasma uses the X Window System and Wayland, which runs on many UNIX-like operating systems, most notably Linux.\n\nSince KDE SC 4.0, many KDE programs also run on Microsoft Windows and MacOS.",
+  "category": "环境与自然",
+  "categoryId": "environment",
+  "keywords": [
+    "环境与自然",
+    "环境"
+  ],
+  "wordCount": 83,
+  "readingMinutes": 1
+}

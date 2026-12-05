@@ -67,7 +67,7 @@ export function AppStateProvider({ children }: { children: ReactNode }) {
     [state.articles],
   );
 
-  const addSampleArticle = useCallback(
+  const addBundledArticle = useCallback(
     (article: Article): AddArticleResult => {
       const existing = state.articles.find((item) => item.id === article.id);
       if (existing) {
@@ -198,7 +198,8 @@ export function AppStateProvider({ children }: { children: ReactNode }) {
       aiApiKey,
       setAiApiKey,
       addArticle,
-      addSampleArticle,
+      addBundledArticle,
+      addSampleArticle: addBundledArticle,
       saveWord,
       updateWordMastery,
       deleteWord,
@@ -213,7 +214,7 @@ export function AppStateProvider({ children }: { children: ReactNode }) {
       state,
       aiApiKey,
       addArticle,
-      addSampleArticle,
+      addBundledArticle,
       saveWord,
       updateWordMastery,
       deleteWord,

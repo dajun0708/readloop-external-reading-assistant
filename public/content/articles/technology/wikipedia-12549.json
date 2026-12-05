@@ -1,0 +1,17 @@
+{
+  "id": "wikipedia-12549",
+  "title": "Computer virus",
+  "source": "Simple English Wikipedia",
+  "sourceUrl": "https://simple.wikipedia.org/wiki/Computer_virus",
+  "licenseNote": "Introductory excerpt from Simple English Wikipedia, licensed under CC BY-SA 4.0.",
+  "body": "A computer virus is a harmful software designed to duplicate itself and spread from one device to another. Often, computer viruses are run as a part of other programs. Any program that is affected by the virus is \"infected\". Biological viruses also work that way, as they copy themselves as part of other organisms. This is how the computer virus got its name.\n\nIn addition to copying itself, a computer virus may perform harmful actions that damage systems or steal data.For this reason, computer viruses affect security. They are part of malware.\n\nVery often, the term is also used for other kinds of malware, such as trojan horses and worms. Even though this is wrong, it may be difficult to tell the difference between different kinds of malware; they often occur together, and only an expert may be able to tell them apart. Such programs also fit more than one category.\n\nComputer viruses are created for a cause, sometimes they are created to spread political messages and they are also created to hack some system files.\n\nComputer viruses are spread through many ways. Some of the common ways of spreading are through downloads, email attachments, removable hardwares, and so on. Many viruses are extremely harmful, often causing data loss or disabling systems.",
+  "category": "科技与 AI",
+  "categoryId": "technology",
+  "keywords": [
+    "科技与 AI",
+    "计算机",
+    "数字生活"
+  ],
+  "wordCount": 213,
+  "readingMinutes": 2
+}

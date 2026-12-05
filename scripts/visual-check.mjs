@@ -20,6 +20,7 @@ const clickTexts = process.env.CLICK_TEXTS
     );
 const clickAriaLabel = process.env.CLICK_ARIA_LABEL ?? "";
 const waitAfterClicks = Number(process.env.WAIT_AFTER_CLICKS_MS ?? 400);
+const scrollY = Number(process.env.SCROLL_Y ?? 0);
 const screenshotName =
   process.env.SCREENSHOT_NAME ?? `home-${width}x${height}.png`;
 const seedStateFile = process.env.SEED_STATE_FILE ?? "";
@@ -235,6 +236,14 @@ try {
   if (process.env.RELOAD_AFTER_CLICKS === "true") {
     await client.send("Page.reload");
     await waitForApp(client);
+    await sleep(250);
+  }
+
+  if (scrollY > 0) {
+    await client.send("Runtime.evaluate", {
+      expression: `window.scrollTo({ top: ${scrollY}, behavior: "instant" })`,
+      awaitPromise: true,
+    });
     await sleep(250);
   }
 

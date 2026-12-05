@@ -20,6 +20,7 @@ const defaultSettings: AppSettings = {
   theme: "warm",
   aiEndpoint: DEFAULT_AI_ENDPOINT,
   aiModel: DEFAULT_AI_MODEL,
+  preferredKeywords: [],
 };
 
 const masteries = new Set<Mastery>(["unknown", "fuzzy", "known"]);
@@ -67,6 +68,12 @@ function sanitizeArticle(value: unknown): Article | null {
     sourceUrl: readString(value.sourceUrl) || undefined,
     licenseNote: readString(value.licenseNote, "未注明许可信息"),
     body,
+    category: readString(value.category) || undefined,
+    keywords: Array.isArray(value.keywords)
+      ? value.keywords.filter(
+          (keyword): keyword is string => typeof keyword === "string",
+        )
+      : undefined,
     createdAt: readString(value.createdAt, new Date(0).toISOString()),
     lastReadAt: readNullableString(value.lastReadAt),
     readingProgress: readNumber(value.readingProgress, 0, 0, 1),
@@ -154,6 +161,16 @@ function sanitizeSettings(value: unknown): AppSettings {
     aiEndpoint:
       readString(value.aiEndpoint).trim() || defaultSettings.aiEndpoint,
     aiModel: readString(value.aiModel).trim() || defaultSettings.aiModel,
+    preferredKeywords: Array.isArray(value.preferredKeywords)
+      ? [
+          ...new Set(
+            value.preferredKeywords.filter(
+              (keyword): keyword is string =>
+                typeof keyword === "string" && Boolean(keyword.trim()),
+            ),
+          ),
+        ].slice(0, 12)
+      : [],
   };
 }
 

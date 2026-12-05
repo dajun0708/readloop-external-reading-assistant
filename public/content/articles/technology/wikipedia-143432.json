@@ -1,0 +1,16 @@
+{
+  "id": "wikipedia-143432",
+  "title": "Computer model",
+  "source": "Simple English Wikipedia",
+  "sourceUrl": "https://simple.wikipedia.org/wiki/Computer_model",
+  "licenseNote": "Introductory excerpt from Simple English Wikipedia, licensed under CC BY-SA 4.0.",
+  "body": "A computer-based predictive model is a computer program that is designed to simulate what might or what did happen in a situation. They are used in many ways including in astronomy, economics and sciences such as physics and biology. Computer models are used in fields such as earthquake performance simulation and making models of buildings.\n\nComputer modelling often uses numerical analysis to approximate the real solution of the problem. Simulation techniques are then used to get values. Numerical weather predictions are too inaccurate to give a good local prediction of the weather, so other methods are used to adjust them.",
+  "category": "科技与 AI",
+  "categoryId": "technology",
+  "keywords": [
+    "科技与 AI",
+    "计算机"
+  ],
+  "wordCount": 101,
+  "readingMinutes": 1
+}
