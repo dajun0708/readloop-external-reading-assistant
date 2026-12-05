@@ -3,8 +3,8 @@ $projectRoot = Split-Path -Parent $PSScriptRoot
 $artifactDir = Join-Path $projectRoot "artifacts"
 $pptxPath = Join-Path $artifactDir "ReadLoop-demo.pptx"
 $videoPath = Join-Path $artifactDir "ReadLoop-demo.mp4"
-$homeImage = Join-Path $projectRoot "docs\images\dashboard-mobile.png"
-$wordImage = Join-Path $projectRoot "docs\images\reader-word-card.png"
+$homeImage = Join-Path $projectRoot "docs\images\dashboard-desktop.png"
+$wordImage = Join-Path $projectRoot "docs\images\reader-word-card-desktop.png"
 $calendarImage = Join-Path $projectRoot "docs\images\learning-calendar.png"
 $reviewImage = Join-Path $projectRoot "docs\images\review-complete.png"
 

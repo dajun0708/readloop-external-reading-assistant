@@ -19,11 +19,11 @@ ReadLoop 是一个本地优先的外刊学习工具，把真实英文文章、�
 
 ### 学习仪表盘
 
-![ReadLoop 学习仪表盘](docs/images/dashboard-mobile.png)
+![ReadLoop 学习仪表盘桌面端](docs/images/dashboard-desktop.png)
 
 ### 阅读与语境查词
 
-![ReadLoop 阅读与单词卡](docs/images/reader-word-card.png)
+![ReadLoop 阅读与单词卡桌面端](docs/images/reader-word-card-desktop.png)
 
 ### 两阶段复习
 
