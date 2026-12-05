@@ -1,4 +1,4 @@
-$ErrorActionPreference = "Stop"
+﻿$ErrorActionPreference = "Stop"
 $projectRoot = Split-Path -Parent $PSScriptRoot
 $artifactDir = Join-Path $projectRoot "artifacts"
 $pptxPath = Join-Path $artifactDir "ReadLoop-demo.pptx"
@@ -37,7 +37,7 @@ function Add-Text(
   [double]$fontSize,
   [int]$color,
   [int]$bold = 0,
-  [string]$fontName = "Microsoft YaHei"
+  [string]$fontName = "Microsoft YaHei UI"
 ) {
   $shape = $slide.Shapes.AddTextbox(1, $left, $top, $width, $height)
   $shape.TextFrame.WordWrap = -1
@@ -121,13 +121,13 @@ try {
   $presentation.PageSetup.SlideWidth = 960
   $presentation.PageSetup.SlideHeight = 540
 
-  $script:canvas = To-Bgr 245 241 232
-  $script:surface = To-Bgr 255 253 248
-  $script:ink = To-Bgr 23 62 62
-  $script:softInk = To-Bgr 82 100 97
+  $script:canvas = To-Bgr 246 247 245
+  $script:surface = To-Bgr 255 255 255
+  $script:ink = To-Bgr 24 24 24
+  $script:softInk = To-Bgr 80 86 81
   $script:accent = To-Bgr 31 107 97
-  $script:warm = To-Bgr 210 154 69
-  $script:border = To-Bgr 216 210 197
+  $script:warm = To-Bgr 154 103 0
+  $script:border = To-Bgr 226 231 227
 
   $slide = $presentation.Slides.Add(1, 12)
   $slide.Background.Fill.ForeColor.RGB = $script:canvas
@@ -135,7 +135,7 @@ try {
   $coverPicture = $slide.Shapes.AddPicture($homeImage, 0, -1, 710, 0, 250, 540)
   $coverPicture.Line.Visible = 0
   Add-Text $slide "READLOOP" 64 86 360 24 12 $script:accent 1 | Out-Null
-  Add-Text $slide "ReadLoop" 60 126 520 72 44 $script:ink 1 "Georgia" | Out-Null
+  Add-Text $slide "ReadLoop" 60 126 520 72 44 $script:ink 1 "Microsoft YaHei UI" | Out-Null
   Add-Text $slide "外刊阅读与复习助手" 64 204 480 46 25 $script:ink 0 | Out-Null
   Add-Text $slide (
     "从真实文章中的查词开始，把值得记住的表达保存下来，" +
@@ -252,12 +252,12 @@ try {
   $background = $slide.Shapes.AddShape(1, 0, 0, 960, 540)
   $background.Fill.ForeColor.RGB = $script:accent
   $background.Line.Visible = 0
-  Add-Text $slide "ReadLoop" 64 112 620 80 48 $script:surface 1 "Georgia" | Out-Null
+  Add-Text $slide "ReadLoop" 64 112 620 80 48 $script:surface 1 "Microsoft YaHei UI" | Out-Null
   Add-Text $slide "让阅读留下可以继续复习的内容" 68 210 620 48 24 $script:surface 0 | Out-Null
   Add-Text $slide (
     "React 19 · TypeScript · Vite`r`n" +
     "EdgeOne Functions · Blob`r`n" +
-    "18 个测试文件 · 72 个测试"
+    "18 个测试文件 · 73 个测试"
   ) 68 298 460 118 16 $script:surface 0 | Out-Null
   Add-Text $slide "完整源码、产品规格、AI 声明和演示脚本均在开源仓库中。" 68 454 760 28 12 $script:surface 0 | Out-Null
   Add-SpeakerNotes $slide (

@@ -13,6 +13,7 @@
 | 名称 | 用途 | 许可证 |
 |---|---|---|
 | React / React DOM | 用户界面与状态渲染 | MIT |
+| Phosphor Icons for React | 导航与操作图标 | MIT |
 | Mammoth | 在浏览器中提取 Word `.docx` 正文 | BSD-2-Clause |
 | Vite | 开发服务器与生产构建 | MIT |
 | TypeScript | 类型检查与编译 | Apache-2.0 |
@@ -32,7 +33,8 @@
 
 - 两篇内置英文文章为 ReadLoop 项目原创教育示例。
 - 少量演示词条为项目编写；通用离线英汉释义来自 ECDICT，并按 MIT License 使用。
-- 项目未内置第三方图片、字体文件、付费文章或数据集。
+- Geist 可变字体来自 Vercel Geist Font，按 SIL Open Font License 1.1 使用。
+- 项目未内置第三方图片、付费文章或数据集。
 
 ### ECDICT 离线词典
 
@@ -44,6 +46,14 @@
 - 精简脚本：`scripts/build-dictionary.mjs`
 - 生成文件：`public/data/ecdict-core.json`
 - 许可证原文：`public/data/ECDICT_LICENSE.txt`
+
+### Geist Font
+
+- 项目：Geist Font
+- 作者：Vercel
+- 来源：https://github.com/vercel/geist-font
+- 许可证：SIL Open Font License 1.1
+- 使用方式：作为全站唯一的拉丁文字体，文件和许可证位于 `public/fonts/`
 
 ## AI 服务
 
