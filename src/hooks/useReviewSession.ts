@@ -1,4 +1,4 @@
-import { useMemo, useState } from "react";
+import { useMemo, useRef, useState } from "react";
 import type { Article, Mastery, WordEntry } from "../domain/types";
 import type { ReviewContextItem } from "../components/ReviewContextCard";
 import {
@@ -73,6 +73,8 @@ export function useReviewSession() {
   );
   const [newTerms, setNewTerms] = useState<string[]>([]);
   const [isSelectingWord, setIsSelectingWord] = useState(false);
+  const pendingPassageTerm = useRef<string | null>(null);
+  const selectionRequestId = useRef(0);
 
   const aiConfig = {
     endpoint: state.settings.aiEndpoint,
@@ -162,15 +164,37 @@ export function useReviewSession() {
 
   const selectPassageWord = async (term: string, sentence: string) => {
     const normalizedTerm = normalizeWord(term);
-    if (!normalizedTerm || reviewedTerms.has(normalizedTerm)) {
+    if (!normalizedTerm) {
       return;
     }
 
     const clickedForms = new Set(wordFormCandidates(term));
+    const activeForms = activePassageWord
+      ? new Set(wordFormCandidates(activePassageWord.item.term))
+      : null;
+    const pendingForms = pendingPassageTerm.current
+      ? new Set(wordFormCandidates(pendingPassageTerm.current))
+      : null;
+    const cancelsCurrentSelection =
+      (activeForms !== null &&
+        [...clickedForms].some((form) => activeForms.has(form))) ||
+      (pendingForms !== null &&
+        [...clickedForms].some((form) => pendingForms.has(form)));
+
+    if (cancelsCurrentSelection) {
+      selectionRequestId.current += 1;
+      pendingPassageTerm.current = null;
+      setActivePassageWord(null);
+      setIsSelectingWord(false);
+      return;
+    }
+
     const existing = state.words.find((word) =>
       wordFormCandidates(word.term).some((form) => clickedForms.has(form)),
     );
     if (existing) {
+      pendingPassageTerm.current = null;
+      setIsSelectingWord(false);
       setActivePassageWord({
         item: {
           term: existing.term,
@@ -181,14 +205,20 @@ export function useReviewSession() {
         },
         wordId: existing.id,
         normalizedTerm: existing.normalizedTerm,
-        isNew: false,
+        isNew: newTerms.includes(existing.normalizedTerm),
       });
       return;
     }
 
+    pendingPassageTerm.current = normalizedTerm;
+    const requestId = selectionRequestId.current + 1;
+    selectionRequestId.current = requestId;
     setIsSelectingWord(true);
     try {
       const lexicon = await lookupOfflineDictionary(term);
+      if (selectionRequestId.current !== requestId) {
+        return;
+      }
       const saved = saveWord(
         term,
         sentence,
@@ -198,6 +228,9 @@ export function useReviewSession() {
         ),
         lexicon,
       );
+      if (selectionRequestId.current !== requestId) {
+        return;
+      }
       setNewTerms((current) =>
         current.includes(saved.normalizedTerm)
           ? current
@@ -217,7 +250,10 @@ export function useReviewSession() {
         isNew: true,
       });
     } finally {
-      setIsSelectingWord(false);
+      if (selectionRequestId.current === requestId) {
+        pendingPassageTerm.current = null;
+        setIsSelectingWord(false);
+      }
     }
   };
 

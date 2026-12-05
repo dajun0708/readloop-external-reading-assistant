@@ -102,9 +102,20 @@ describe("ReviewPage two-stage review", () => {
     ).toBeInTheDocument();
     expect(requestReviewPassage).toHaveBeenCalledOnce();
 
-    await user.click(
-      screen.getByRole("button", { name: "选择单词 attention" }),
-    );
+    const attentionButton = screen.getByRole("button", {
+      name: "选择单词 attention",
+    });
+    await user.click(attentionButton);
+    expect(
+      screen.getByRole("complementary", { name: "情境单词复查" }),
+    ).toBeInTheDocument();
+
+    await user.click(attentionButton);
+    expect(
+      screen.queryByRole("complementary", { name: "情境单词复查" }),
+    ).not.toBeInTheDocument();
+
+    await user.click(attentionButton);
     const contextDrawer = screen.getByRole("complementary", {
       name: "情境单词复查",
     });
@@ -117,6 +128,18 @@ describe("ReviewPage two-stage review", () => {
       ),
     ).toBeInTheDocument();
     await user.click(screen.getByRole("button", { name: "有点模糊" }));
+    const reviewedAttentionButton = screen.getByRole("button", {
+      name: "选择单词 attention",
+    });
+    expect(reviewedAttentionButton).toBeEnabled();
+    await user.click(reviewedAttentionButton);
+    expect(
+      screen.getByRole("complementary", { name: "情境单词复查" }),
+    ).toBeInTheDocument();
+    await user.click(reviewedAttentionButton);
+    expect(
+      screen.queryByRole("complementary", { name: "情境单词复查" }),
+    ).not.toBeInTheDocument();
 
     await user.click(
       screen.getByRole("button", { name: "选择单词 structure" }),

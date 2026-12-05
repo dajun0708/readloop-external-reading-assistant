@@ -7,23 +7,31 @@ export function ReviewPassage({
   onSelect,
   passage,
   reviewedTerms,
+  selectedTerm,
 }: {
   onComplete: () => void;
   onSelect: (term: string, sentence: string) => void;
   passage: ReviewPassageData;
   reviewedTerms: Set<string>;
+  selectedTerm?: string;
 }) {
   const isReviewed = (term: string) =>
     wordFormCandidates(term).some((form) => reviewedTerms.has(form));
+  const isSelected = (term: string) =>
+    Boolean(
+      selectedTerm &&
+        wordFormCandidates(term).some((form) =>
+          wordFormCandidates(selectedTerm).includes(form),
+        ),
+    );
 
   return (
     <section aria-labelledby="review-passage-title" className="review-passage">
       <div className="review-passage-heading">
         <div>
-          <p className="eyebrow">TRANSFER REVIEW</p>
           <h2 id="review-passage-title">AI 情境复习</h2>
         </div>
-        <span>点击你仍不认识的单词</span>
+        <span>点击单词打开复查，再点一次取消</span>
       </div>
 
       <article className="review-passage-text" lang="en">
@@ -32,15 +40,17 @@ export function ReviewPassage({
             {tokenizeEnglishText(paragraph.text).map((token) =>
               token.type === "word" ? (
                 <button
-                  aria-label={`选择单词 ${token.value}`}
-                  aria-pressed={isReviewed(token.value)}
+                  aria-label={`${
+                    isSelected(token.value) ? "取消选择单词" : "选择单词"
+                  } ${token.value}`}
+                  aria-pressed={isSelected(token.value)}
                   className={[
                     "review-passage-word",
+                    isSelected(token.value) ? "is-selected" : "",
                     isReviewed(token.value) ? "is-reviewed" : "",
                   ]
                     .filter(Boolean)
                     .join(" ")}
-                  disabled={isReviewed(token.value)}
                   key={`${paragraphIndex}-${token.offset}`}
                   onClick={() =>
                     onSelect(

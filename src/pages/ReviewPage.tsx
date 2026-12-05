@@ -34,7 +34,6 @@ export function ReviewPage() {
     <main className="review-page app-main">
       <header className="review-heading">
         <div>
-          <p className="eyebrow">DAILY REVIEW</p>
           <h1>今日复习</h1>
         </div>
         {stage === "words" && queueIds.length > 0 && (
@@ -95,7 +94,6 @@ export function ReviewPage() {
       ) : stage === "word-summary" ? (
         <section className="review-complete review-stage-summary">
           <span aria-hidden="true">1</span>
-          <p className="eyebrow">CONTEXT CHECK COMPLETE</p>
           <h2>原始语境复习完成</h2>
           <p>
             已完成 {queueIds.length} 个单词的原始语境判断。下一步把这些词放进
@@ -129,7 +127,6 @@ export function ReviewPage() {
           aria-busy="true"
           className="review-complete review-stage-summary"
         >
-          <p className="eyebrow">GENERATING CONTEXT</p>
           <h2>正在生成新的阅读情境</h2>
           <p>AI 会把本轮单词编成短文，完成后即可点击不认识的词。</p>
         </section>
@@ -140,6 +137,7 @@ export function ReviewPage() {
             onSelect={selectPassageWord}
             passage={passage}
             reviewedTerms={reviewedTerms}
+            selectedTerm={activePassageWord?.item.term}
           />
           {isSelectingWord && (
             <p className="review-passage-loading" role="status">
@@ -174,7 +172,6 @@ export function ReviewPage() {
       ) : stage === "complete" ? (
         <section className="review-complete">
           <span aria-hidden="true">✓</span>
-          <p className="eyebrow">SESSION COMPLETE</p>
           <h2>本轮复习完成</h2>
           <p>
             完成 {queueIds.length} 个原始语境判断
