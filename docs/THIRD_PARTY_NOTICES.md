@@ -32,6 +32,7 @@
 ## 内容资源
 
 - 两篇内置英文文章为 ReadLoop 项目原创教育示例。
+- 195 篇开放阅读材料来自 Simple English Wikipedia，并按 CC BY-SA 4.0 使用。
 - 少量演示词条为项目编写；通用离线英汉释义来自 ECDICT，并按 MIT License 使用。
 - Geist 可变字体来自 Vercel Geist Font，按 SIL Open Font License 1.1 使用。
 - 项目未内置第三方图片、付费文章或数据集。
@@ -54,6 +55,17 @@
 - 来源：https://github.com/vercel/geist-font
 - 许可证：SIL Open Font License 1.1
 - 使用方式：作为全站唯一的拉丁文字体，文件和许可证位于 `public/fonts/`
+
+### Simple English Wikipedia
+
+- 来源：https://simple.wikipedia.org
+- 许可证：Creative Commons Attribution-ShareAlike 4.0
+- 许可证原文：https://creativecommons.org/licenses/by-sa/4.0/
+- 使用方式：选择适合阅读的导语内容，统一转换为纯文本、估计难度并添加中文兴趣关键词。
+- 改编说明：原内容经过篇幅筛选和格式整理，用于英语阅读练习，不代表对原条目含义的修改。
+- 存储位置：`public/content/articles/`
+- 同步脚本：`scripts/sync-wikipedia-articles.mjs`
+- 每篇数据均保留原始页面链接、来源名称和许可证说明。
 
 ## AI 服务
 

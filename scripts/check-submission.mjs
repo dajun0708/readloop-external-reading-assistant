@@ -16,6 +16,7 @@ const requiredFiles = [
   "submission/ReadLoop-demo.pptx",
   "submission/README.md",
   "docs/images/dashboard-desktop.png",
+  "docs/images/content-library.png",
   "docs/images/learning-calendar.png",
   "docs/images/reader-word-card-desktop.png",
   "docs/images/review-complete.png",
