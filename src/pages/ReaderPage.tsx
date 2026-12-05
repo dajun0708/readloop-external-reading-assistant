@@ -94,7 +94,6 @@ export function ReaderPage({ articleId }: { articleId: string }) {
   if (!article) {
     return (
       <main className="placeholder-page app-main">
-        <p className="eyebrow">READER</p>
         <h1>找不到这篇文章</h1>
         <p>它可能尚未加入文章库，或者本地数据已经被清除。</p>
         <button
@@ -134,11 +133,11 @@ export function ReaderPage({ articleId }: { articleId: string }) {
         >
           ← 返回文章库
         </button>
-        <p className="eyebrow">
-          {article.source} · {difficulty.label} · 约{" "}
+        <h1>{article.title}</h1>
+        <p className="reader-meta">
+          {article.source}，{difficulty.label}，约{" "}
           {estimateReadingMinutes(article.body)} 分钟
         </p>
-        <h1>{article.title}</h1>
         <p>{article.licenseNote}</p>
       </header>
 

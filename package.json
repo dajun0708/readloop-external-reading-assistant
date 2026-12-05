@@ -17,6 +17,7 @@
     "check:submission": "node scripts/check-submission.mjs"
   },
   "dependencies": {
+    "@phosphor-icons/react": "^2.1.10",
     "mammoth": "^1.13.0",
     "react": "^19.3.1",
     "react-dom": "^19.3.1"

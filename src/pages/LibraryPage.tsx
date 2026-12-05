@@ -46,7 +46,7 @@ function ArticleCard({
           {estimateReadingMinutes(article.body)} 分钟
         </span>
         <button className="text-button" onClick={onOpen} type="button">
-          {progress > 0 ? "继续阅读" : "开始阅读"} →
+          {progress > 0 ? "继续阅读" : "开始阅读"}
         </button>
       </div>
     </article>
@@ -82,7 +82,6 @@ export function LibraryPage() {
     <main className="library-page app-main">
       <header className="page-heading">
         <div>
-          <p className="eyebrow">READING LIBRARY</p>
           <h1>文章库</h1>
           <p>从一篇真实文章开始，把注意力放在理解而不是完成任务。</p>
         </div>

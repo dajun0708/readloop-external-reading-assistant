@@ -29,7 +29,6 @@ export function ConfirmDialog({
         ref={dialogRef}
         role="alertdialog"
       >
-        <p className="eyebrow">PLEASE CONFIRM</p>
         <h2 id="confirm-title">{title}</h2>
         <p>{description}</p>
         <div className="dialog-actions">

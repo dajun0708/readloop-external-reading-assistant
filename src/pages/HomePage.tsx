@@ -40,7 +40,6 @@ export function HomePage() {
       <main className="dashboard-page app-main">
         <header className="dashboard-heading">
           <div>
-            <p className="eyebrow">TODAY'S LOOP</p>
             <h1>今天，读一点。</h1>
             <p>
               {new Intl.DateTimeFormat("zh-CN", {
@@ -108,7 +107,7 @@ export function HomePage() {
                 onClick={() => navigate("review")}
                 type="button"
               >
-                {dueWords.length ? "开始复习" : "查看复习"} →
+                {dueWords.length ? "开始复习" : "查看复习"}
               </button>
             </article>
             <article className="metric-card">
@@ -120,7 +119,7 @@ export function HomePage() {
                 onClick={() => navigate("vocabulary")}
                 type="button"
               >
-                打开生词本 →
+                打开生词本
               </button>
             </article>
           </div>
@@ -173,7 +172,7 @@ export function HomePage() {
                   className="text-button"
                   onClick={() => navigate("library")}
                 >
-                  去文章库 →
+                  去文章库
                 </button>
               </div>
             )}

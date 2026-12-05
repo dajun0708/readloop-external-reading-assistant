@@ -22,7 +22,6 @@ export function SettingsPage() {
     <main className="settings-page app-main">
       <header className="page-heading">
         <div>
-          <p className="eyebrow">PREFERENCES & PRIVACY</p>
           <h1>设置</h1>
           <p>阅读偏好保存在本地；比赛版默认使用共享 AI 体验额度。</p>
         </div>

@@ -15,6 +15,7 @@ playwright-report/
 artifacts/
 *.log
 .DS_Store
+.hallmark/
 
 # Tencent Cloud EdgeOne
 .edgeone/*

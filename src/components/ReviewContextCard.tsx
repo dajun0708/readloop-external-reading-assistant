@@ -70,7 +70,6 @@ export function ReviewContextCard({
 
   return (
     <section aria-label={`复习单词 ${item.term}`} className="review-card">
-      <p className="eyebrow">CONTEXT CHECK</p>
       <div className="review-context-labels">
         <span>{item.sourceLabel}</span>
         {item.isNew && <span>已加入生词本</span>}

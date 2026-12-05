@@ -89,7 +89,6 @@ export function WordCard({
   return (
     <aside aria-label={`单词 ${term}`} className="word-drawer">
       <div className="word-card-content">
-        <p className="eyebrow">CONTEXT WORD</p>
         <div className="word-card-title">
           <h2>{lexicon?.term ?? term}</h2>
           {lexicon?.phonetic && <span>{lexicon.phonetic}</span>}

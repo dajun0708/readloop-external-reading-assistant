@@ -45,8 +45,13 @@ function RoutedApp() {
 
   return (
     <div className="app-shell">
+      <a className="skip-link" href="#main-content">
+        跳到主要内容
+      </a>
       <AppNavigation route={route} />
-      <div className="app-content">{content}</div>
+      <div className="app-content" id="main-content" tabIndex={-1}>
+        {content}
+      </div>
     </div>
   );
 }

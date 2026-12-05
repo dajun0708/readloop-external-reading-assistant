@@ -73,7 +73,6 @@ export function LearningHistoryDialog({
       >
         <div className="dialog-heading">
           <div>
-            <p className="eyebrow">LEARNING HISTORY</p>
             <h2 id={titleId}>学习记录</h2>
             <p className="learning-history-intro">
               按月份回看阅读、复习和打卡留下的每一步。
@@ -97,7 +96,7 @@ export function LearningHistoryDialog({
             onClick={() => chooseYear(year - 1)}
             type="button"
           >
-            ‹
+            上
           </button>
           <div>
             <strong>{year}</strong>
@@ -110,7 +109,7 @@ export function LearningHistoryDialog({
             onClick={() => chooseYear(year + 1)}
             type="button"
           >
-            ›
+            下
           </button>
         </div>
 
@@ -163,7 +162,6 @@ export function LearningHistoryDialog({
         >
           <div className="learning-history-month-heading">
             <div>
-              <p className="eyebrow">MONTHLY REVIEW</p>
               <h3 id="learning-history-month-title">
                 {year} 年 {selectedMonth} 月
               </h3>

@@ -115,7 +115,6 @@ export function ImportDialog({ onClose, onSubmit }: ImportDialogProps) {
       >
         <div className="dialog-heading">
           <div>
-            <p className="eyebrow">NEW READING</p>
             <h2 id="import-title">导入一篇文章</h2>
           </div>
           <button

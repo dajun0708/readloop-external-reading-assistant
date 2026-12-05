@@ -18,6 +18,7 @@ const clickTexts = process.env.CLICK_TEXTS
   : [clickText, clickTextAfter, clickTextAfter2, clickTextAfter3].filter(
       Boolean,
     );
+const clickAriaLabel = process.env.CLICK_ARIA_LABEL ?? "";
 const waitAfterClicks = Number(process.env.WAIT_AFTER_CLICKS_MS ?? 400);
 const screenshotName =
   process.env.SCREENSHOT_NAME ?? `home-${width}x${height}.png`;
@@ -193,6 +194,20 @@ try {
           (item) => item.textContent?.includes(${JSON.stringify(label)})
         );
         if (!button) throw new Error("Button not found: ${label}");
+        button.click();
+      })()`,
+      awaitPromise: true,
+    });
+    await sleep(waitAfterClicks);
+  }
+
+  if (clickAriaLabel) {
+    await client.send("Runtime.evaluate", {
+      expression: `(() => {
+        const button = Array.from(document.querySelectorAll("button")).find(
+          (item) => item.getAttribute("aria-label") === ${JSON.stringify(clickAriaLabel)}
+        );
+        if (!button) throw new Error("Button not found: ${clickAriaLabel}");
         button.click();
       })()`,
       awaitPromise: true,

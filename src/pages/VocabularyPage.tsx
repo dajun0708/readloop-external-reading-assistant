@@ -95,7 +95,6 @@ export function VocabularyPage() {
     <main className="vocabulary-page app-main">
       <header className="page-heading">
         <div>
-          <p className="eyebrow">PERSONAL LEXICON</p>
           <h1>生词本</h1>
           <p>保留让你停顿的句子，再让这些词在未来重新出现。</p>
         </div>

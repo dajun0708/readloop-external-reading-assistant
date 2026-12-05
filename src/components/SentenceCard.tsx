@@ -38,7 +38,6 @@ export function SentenceCard({
   return (
     <aside aria-label="选中的英文句子" className="word-drawer sentence-drawer">
       <div className="word-card-content">
-        <p className="eyebrow">SELECTED SENTENCE</p>
         <blockquote className="selected-sentence">{sentence}</blockquote>
         <button
           className="button button--primary word-save-button"
