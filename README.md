@@ -183,6 +183,10 @@ npm run check:submission
 │   ├── SUBMISSION_INFO.md
 │   ├── THIRD_PARTY_NOTICES.md
 │   └── images/
+├── submission/
+│   ├── ReadLoop-demo.mp4
+│   ├── ReadLoop-demo.pptx
+│   └── README.md
 ├── scripts/
 │   ├── check-submission.mjs
 │   ├── set-deepseek-secret.ps1

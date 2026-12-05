@@ -37,7 +37,7 @@ AI 编程工具在本项目中承担辅助编码、测试生成和文档整理�
 | AI 使用声明 | [AI_USAGE.md](AI_USAGE.md) | 已完成 |
 | 第三方资源声明 | [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) | 已完成 |
 | 成员分工 | 本文件 | 已完成 |
-| 演示视频 | `artifacts/ReadLoop-demo.mp4` | 已按最终界面重新生成，待上传平台 |
+| 演示视频 | `submission/ReadLoop-demo.mp4` | 已按最终界面重新生成并纳入仓库 |
 | 在线体验地址 | EdgeOne 预览链接 | 部署已验证，提交时通过控制台刷新链接 |
 
 ## 演示视频录制要求
