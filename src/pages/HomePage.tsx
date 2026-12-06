@@ -1,4 +1,3 @@
-import { PlayCircle } from "@phosphor-icons/react";
 import { useCallback, useMemo, useState } from "react";
 import { ActivityCalendar } from "../components/ActivityCalendar";
 import { CatalogArticleCard } from "../components/CatalogArticleCard";
@@ -16,9 +15,6 @@ import {
 import { buildReviewQueue } from "../services/reviewService";
 import { calculateCurrentStreak } from "../services/statsService";
 import { useAppState } from "../state/useAppState";
-
-const DEMO_VIDEO_URL =
-  "https://github.com/dajun0708/readloop-external-reading-assistant/blob/main/submission/ReadLoop-demo.mp4";
 
 export function HomePage() {
   const {
@@ -164,24 +160,12 @@ export function HomePage() {
                 )}{" "}
                 分钟
               </span>
-              <div className="continue-card-actions">
-                <a
-                  className="button"
-                  href={DEMO_VIDEO_URL}
-                  rel="noreferrer"
-                  target="_blank"
-                >
-                  <PlayCircle aria-hidden="true" size={18} />
-                  观看演示视频
-                </a>
-                <button
-                  className="button button--primary"
-                  onClick={handleQuickStart}
-                  type="button"
-                >
-                  {activeArticle ? "继续阅读" : "开始第一篇"}
-                </button>
-              </div>
+              <button
+                className="button button--primary"
+                onClick={handleQuickStart}
+              >
+                {activeArticle ? "继续阅读" : "开始第一篇"}
+              </button>
             </div>
           </article>
 

@@ -16,6 +16,7 @@ const requiredFiles = [
   "submission/README.md",
   "docs/images/dashboard-desktop.png",
   "docs/images/content-library.png",
+  "docs/images/demo-video-preview.png",
   "docs/images/learning-calendar.png",
   "docs/images/reader-word-card-desktop.png",
   "docs/images/review-complete.png",

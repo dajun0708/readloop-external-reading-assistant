@@ -84,14 +84,6 @@
   margin-top: var(--space-md);
 }
 
-.continue-card-actions {
-  display: flex;
-  flex-wrap: wrap;
-  gap: var(--space-xs);
-  align-items: center;
-  justify-content: flex-end;
-}
-
 .metric-stack {
   display: grid;
   min-width: 0;
@@ -2312,20 +2304,6 @@
 
   .continue-card h2 {
     font-size: var(--text-3xl);
-  }
-
-  .continue-card-footer {
-    align-items: flex-start;
-    flex-direction: column;
-  }
-
-  .continue-card-actions {
-    width: 100%;
-    justify-content: stretch;
-  }
-
-  .continue-card-actions .button {
-    flex: 1 1 auto;
   }
 
   .metric-stack {
