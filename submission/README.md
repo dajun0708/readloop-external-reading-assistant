@@ -2,6 +2,7 @@
 
 - 演示视频：`ReadLoop-demo.mp4`，最终版，4 分 07 秒
 - 开放文章目录：`public/content/articles/`
+- 视频入口：ReadLoop 首页主阅读卡片中的“观看演示视频”
 - 源码仓库：https://github.com/dajun0708/readloop-external-reading-assistant
 - 项目说明：[../README.md](../README.md)
 - 参赛信息与成员分工：[../docs/SUBMISSION_INFO.md](../docs/SUBMISSION_INFO.md)
