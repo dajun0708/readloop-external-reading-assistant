@@ -460,7 +460,6 @@ readloop/
 │   └── images/
 ├── submission/
 │   ├── ReadLoop-demo.mp4
-│   ├── ReadLoop-demo.pptx
 │   └── README.md
 ├── public/
 │   ├── favicon.svg

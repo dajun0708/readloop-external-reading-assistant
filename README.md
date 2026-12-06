@@ -203,7 +203,6 @@ npm run check:submission
 │           └── <category>/
 ├── submission/
 │   ├── ReadLoop-demo.mp4
-│   ├── ReadLoop-demo.pptx
 │   └── README.md
 ├── scripts/
 │   ├── check-submission.mjs

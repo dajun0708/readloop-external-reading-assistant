@@ -13,7 +13,6 @@ const requiredFiles = [
   "docs/SUBMISSION_INFO.md",
   "docs/THIRD_PARTY_NOTICES.md",
   "submission/ReadLoop-demo.mp4",
-  "submission/ReadLoop-demo.pptx",
   "submission/README.md",
   "docs/images/dashboard-desktop.png",
   "docs/images/content-library.png",
