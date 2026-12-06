@@ -48,7 +48,7 @@ ReadLoop 面向希望坚持外刊阅读但容易“读完就忘”的英语学�
 | AI 使用声明 | [AI_USAGE.md](AI_USAGE.md) | 已完成 |
 | 第三方资源声明 | [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) | 已完成 |
 | 成员分工 | 本文件 | 已完成 |
-| 演示视频 | `submission/ReadLoop-demo.mp4` | 待参赛者录制最终版后替换 |
+| 演示视频 | `submission/ReadLoop-demo.mp4` | 已完成，时长 4 分 07 秒 |
 | 在线体验地址 | EdgeOne 预览链接 | 部署已验证，提交时通过控制台刷新链接 |
 
 ## 演示视频录制要求
